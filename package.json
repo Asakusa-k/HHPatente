@@ -1,0 +1,34 @@
+{
+  "name": "hhpatente",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.10.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:api": "turbo run dev --filter=@hhpatente/api",
+    "dev:web": "turbo run dev --filter=@hhpatente/web --filter=@hhpatente/api",
+    "dev:dashboard": "turbo run dev --filter=@hhpatente/dashboard --filter=@hhpatente/api",
+    "dev:mobile": "pnpm --filter @hhpatente/mobile start",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "check": "pnpm lint && pnpm typecheck && pnpm test",
+    "db:up": "docker compose up -d --wait postgres",
+    "db:down": "docker compose down",
+    "db:generate": "pnpm --filter @hhpatente/api db:generate",
+    "db:migrate": "pnpm --filter @hhpatente/api db:migrate",
+    "db:seed": "pnpm --filter @hhpatente/api db:seed",
+    "db:studio": "pnpm --filter @hhpatente/api db:studio",
+    "content:import": "pnpm --filter @hhpatente/api content:import"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.7",
+    "turbo": "^2.11.11",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,44 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+coverage/
+.turbo/
+*.tsbuildinfo
+
+# React Router
+.react-router/
+
+# Expo
+.expo/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# env files (commit only .env.example)
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.*
+
+# OS / editors
+.DS_Store
+.idea/
+
+# graph tools
+graphify-out/
+.codegraph/
+
+# Playwright MCP output (screenshots, snapshots)
+.playwright-mcp/
+
+# Better Auth CLI output, merged by hand into src/db/schema/auth.ts
+.auth-schema.generated.ts
+
+# API media and cached official PDFs (regenerate with pnpm content:import)
+apps/api/storage/
