@@ -1,5 +1,5 @@
+import { chapterShortTitle } from "@hhpatente/shared";
 import { router, useLocalSearchParams } from "expo-router";
-import { useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { AppHeader } from "@/components/app-header";
 import { LessonBody, LessonVideo } from "@/components/lesson-body";
@@ -15,14 +15,18 @@ import { colors, radius, shadow } from "@/lib/theme";
 export default function LessonScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const chapterId = Number(id);
-  const { showSubtitle } = useI18n();
+  const { locale } = usePrefs();
   const chapter = useChapters().data?.find((c) => c.id === chapterId);
 
   return (
     <Screen>
       <AppHeader
-        title={chapter ? `${chapter.position}. ${chapter.titleIt}` : ""}
-        subtitle={showSubtitle ? chapter?.title : null}
+        title={
+          chapter
+            ? `${chapter.position}. ${chapterShortTitle(chapter.slug, locale) ?? chapter.title ?? chapter.titleIt}`
+            : ""
+        }
+        subtitle={chapter?.titleIt}
       />
       <RequireLicence>
         <LessonContent chapterId={chapterId} />
@@ -35,7 +39,6 @@ function LessonContent({ chapterId }: { chapterId: number }) {
   const { t } = useI18n();
   const { locale } = usePrefs();
   const lesson = useLesson(chapterId);
-  const [showItalian, setShowItalian] = useState(false);
   const l = lesson.data;
   if (!l) return <StateView error={lesson.error} onRetry={() => lesson.refetch()} />;
 
@@ -64,32 +67,16 @@ function LessonContent({ chapterId }: { chapterId: number }) {
           <Text style={styles.muted}>{t.lessonNotReady}</Text>
         </View>
       ) : (
-        <>
-          <View style={styles.card}>
-            {local ? (
-              <LessonBody source={local} ltr={locale === "it"} />
-            ) : (
-              <>
-                <Text style={styles.note}>{t.lessonInItalian}</Text>
-                <LessonBody source={l.bodyIt ?? ""} ltr />
-              </>
-            )}
-          </View>
-          {locale !== "it" && local && l.bodyIt ? (
-            <View style={styles.card}>
-              <Pressable
-                accessibilityRole="button"
-                accessibilityState={{ expanded: showItalian }}
-                onPress={() => setShowItalian(!showItalian)}
-              >
-                <Text style={styles.toggle}>
-                  {showItalian ? "▾" : "▸"} {t.italianVersion}
-                </Text>
-              </Pressable>
-              {showItalian ? <LessonBody source={l.bodyIt} ltr /> : null}
-            </View>
-          ) : null}
-        </>
+        <View style={styles.card}>
+          {local ? (
+            <LessonBody source={local} ltr={locale === "it"} />
+          ) : (
+            <>
+              <Text style={styles.note}>{t.lessonInItalian}</Text>
+              <LessonBody source={l.bodyIt ?? ""} ltr />
+            </>
+          )}
+        </View>
       )}
       {practise}
     </ScrollView>
@@ -115,7 +102,6 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     padding: 12,
   },
-  toggle: { fontSize: 16, fontWeight: "700", color: colors.navy },
   primary: {
     backgroundColor: colors.navy,
     borderRadius: radius.button,

@@ -10,13 +10,13 @@ import { usePrefs } from "@/lib/prefs";
 import { colors, radius } from "@/lib/theme";
 
 export default function SettingsScreen() {
-  const { t, it, showSubtitle } = useI18n();
+  const { t } = useI18n();
   const { locale, licence, setLocale, setLicence } = usePrefs();
   const { user } = useAuth();
 
   return (
     <Screen>
-      <AppHeader title={it.tiles.settings} subtitle={showSubtitle ? t.tiles.settings : null} />
+      <AppHeader title={t.tiles.settings} />
       <ScrollView contentContainerStyle={styles.content}>
         <Text style={styles.section}>{t.account}</Text>
         <View style={styles.group}>

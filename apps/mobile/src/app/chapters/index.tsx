@@ -1,4 +1,5 @@
 import type { Chapter } from "@hhpatente/shared";
+import { chapterShortTitle } from "@hhpatente/shared";
 import { router } from "expo-router";
 import { SymbolView } from "expo-symbols";
 import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
@@ -13,18 +14,13 @@ import { usePrefs } from "@/lib/prefs";
 import { colors, radius } from "@/lib/theme";
 
 function ChaptersScreenContent() {
-  const { t, it, showSubtitle } = useI18n();
+  const { t } = useI18n();
   const { licence } = usePrefs();
   const chapters = useChapters();
 
   return (
     <Screen>
-      <AppHeader
-        title={it.tiles.chapters}
-        subtitle={
-          showSubtitle ? `${t.tiles.chapters} · ${t.licences[licence]}` : t.licences[licence]
-        }
-      />
+      <AppHeader title={t.tiles.chapters} subtitle={t.licences[licence]} />
       {chapters.data ? (
         <FlatList
           data={chapters.data}
@@ -40,7 +36,8 @@ function ChaptersScreenContent() {
 }
 
 function ChapterRow({ chapter }: { chapter: Chapter }) {
-  const { t, rtl, format, showSubtitle } = useI18n();
+  const { t, rtl, format } = useI18n();
+  const { locale } = usePrefs();
   return (
     <Pressable
       accessibilityRole="button"
@@ -53,16 +50,14 @@ function ChapterRow({ chapter }: { chapter: Chapter }) {
         <Text style={styles.numberText}>{chapter.position}</Text>
       </View>
       <View style={styles.texts}>
+        <Text style={styles.titleLocal} numberOfLines={1}>
+          {chapterShortTitle(chapter.slug, locale) ?? chapter.title ?? chapter.titleIt}
+        </Text>
         <Ltr>
-          <Text style={styles.titleIt} numberOfLines={2}>
+          <Text style={styles.titleIt} numberOfLines={1}>
             {chapter.titleIt}
           </Text>
         </Ltr>
-        {showSubtitle && chapter.title ? (
-          <Text style={styles.titleLocal} numberOfLines={2}>
-            {chapter.title}
-          </Text>
-        ) : null}
         <Text style={styles.count}>{format(t.questionsCount, { n: chapter.questionCount })}</Text>
       </View>
       <SymbolView
@@ -101,16 +96,16 @@ const styles = StyleSheet.create({
   },
   numberText: { fontSize: 17, fontWeight: "800", color: colors.navy },
   texts: { flex: 1, gap: 3 },
-  titleIt: { fontSize: 15, fontWeight: "700", color: colors.text, writingDirection: "ltr" },
-  titleLocal: { fontSize: 14, color: colors.navyLight },
+  titleIt: { fontSize: 13, color: colors.textMuted, writingDirection: "ltr" },
+  titleLocal: { fontSize: 16, fontWeight: "700", color: colors.text },
   count: { fontSize: 12, color: colors.textMuted },
 });
 
 /** Paid content: the screen opens once the current licence is unlocked. */
 export default function ChaptersScreen() {
-  const { t, it, showSubtitle } = useI18n();
+  const { t } = useI18n();
   return (
-    <LicenceScreen title={it.tiles.chapters} subtitle={showSubtitle ? t.tiles.chapters : null}>
+    <LicenceScreen title={t.tiles.chapters}>
       <ChaptersScreenContent />
     </LicenceScreen>
   );

@@ -8,6 +8,7 @@ import {
   Scripts,
   ScrollRestoration,
 } from "react-router";
+import { LoadingBar } from "~/components/loading-bar";
 import type { Route } from "./+types/root";
 import { PrefsProvider } from "./lib/prefs";
 import "./app.css";
@@ -21,7 +22,7 @@ export const links: Route.LinksFunction = () => [
   },
   {
     rel: "stylesheet",
-    href: "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
+    href: "https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
   },
 ];
 
@@ -48,6 +49,7 @@ export default function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <PrefsProvider>
+        <LoadingBar />
         <Outlet />
       </PrefsProvider>
     </QueryClientProvider>
@@ -55,7 +57,11 @@ export default function App() {
 }
 
 export function HydrateFallback() {
-  return <p className="p-6 text-sm text-gray-500">Caricamento…</p>;
+  return (
+    <div className="flex min-h-screen items-center justify-center">
+      <img src="/logo.svg" alt="H&H Patente" className="h-16 animate-pulse" />
+    </div>
+  );
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {

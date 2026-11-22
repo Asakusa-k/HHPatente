@@ -16,7 +16,7 @@ type Phase = "intro" | "running" | "result";
 
 /** Timed mock exam following the licence's official rules; feedback only at the end. */
 function ExamScreenContent() {
-  const { t, it, format, showSubtitle } = useI18n();
+  const { t, format } = useI18n();
   const { licence } = usePrefs();
   const rules = EXAM_RULES[licence];
 
@@ -71,8 +71,8 @@ function ExamScreenContent() {
 
   const header = (
     <AppHeader
-      title={it.tiles.exam}
-      subtitle={showSubtitle ? t.tiles.exam : t.licences[licence]}
+      title={t.tiles.exam}
+      subtitle={t.licences[licence]}
       trailing={
         phase === "running" && exam.data ? (
           <Text style={[styles.timer, remaining < 60 && styles.timerLow]}>
@@ -226,9 +226,9 @@ const styles = StyleSheet.create({
 
 /** Paid content: the screen opens once the current licence is unlocked. */
 export default function ExamScreen() {
-  const { t, it, showSubtitle } = useI18n();
+  const { t } = useI18n();
   return (
-    <LicenceScreen title={it.tiles.exam} subtitle={showSubtitle ? t.tiles.exam : null}>
+    <LicenceScreen title={t.tiles.exam}>
       <ExamScreenContent />
     </LicenceScreen>
   );

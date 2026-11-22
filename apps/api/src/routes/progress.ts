@@ -175,6 +175,7 @@ export function progressRouter(db: Db, auth: Auth) {
     const chapters = chapterList.map((c) => ({
       chapterId: c.id,
       position: c.position,
+      slug: c.slug,
       titleIt: c.titleIt,
       title: c.title,
       total: c.questionCount,

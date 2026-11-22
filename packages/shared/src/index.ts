@@ -1,5 +1,6 @@
 export * from "./access";
 export * from "./admin";
+export * from "./chapters";
 export * from "./exam";
 export * from "./health";
 export * from "./i18n";

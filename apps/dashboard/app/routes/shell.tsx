@@ -1,14 +1,27 @@
 import { LOCALE_NATIVE_NAMES, LOCALES, type Messages, OFFERED_LICENCES } from "@hhpatente/shared";
+import {
+  Car,
+  Globe,
+  Languages,
+  LayoutDashboard,
+  LogOut,
+  type LucideIcon,
+  Menu,
+  Users,
+  X,
+} from "lucide-react";
 import { useEffect, useState } from "react";
 import { Navigate, NavLink, Outlet, useLocation } from "react-router";
+import { Dropdown } from "~/components/dropdown";
 import { StateView } from "~/components/state-view";
 import { authClient, useAuth } from "~/lib/auth";
 import { useI18n } from "~/lib/i18n";
+import { TILE_ICONS } from "~/lib/icons";
 import { usePrefs } from "~/lib/prefs";
 
 type TileKey = keyof Messages["tiles"];
 
-const LEARN: { to: string; tile: TileKey | "home" }[] = [
+const LEARN: { to: string; tile: TileKey | "home" | "prices" }[] = [
   { to: "/", tile: "home" },
   { to: "/reading", tile: "reading" },
   { to: "/chapters", tile: "chapters" },
@@ -16,14 +29,15 @@ const LEARN: { to: string; tile: TileKey | "home" }[] = [
   { to: "/mistakes", tile: "mistakes" },
   { to: "/signs", tile: "signs" },
   { to: "/progress", tile: "progress" },
+  { to: "/prices", tile: "prices" },
   { to: "/settings", tile: "settings" },
 ];
 
 /** Admin pages are for the H&H team and stay in English. */
-const ADMIN = [
-  { to: "/admin", label: "Overview" },
-  { to: "/admin/translations", label: "Translations" },
-  { to: "/admin/users", label: "Users" },
+const ADMIN: { to: string; label: string; icon: LucideIcon }[] = [
+  { to: "/admin", label: "Overview", icon: LayoutDashboard },
+  { to: "/admin/translations", label: "Translations", icon: Languages },
+  { to: "/admin/users", label: "Users", icon: Users },
 ];
 
 /**
@@ -63,7 +77,7 @@ export default function Shell() {
           aria-expanded={menuOpen}
           className="flex size-10 items-center justify-center rounded-xl hover:bg-white/10"
         >
-          <MenuIcon />
+          <Menu className="size-6" aria-hidden="true" />
         </button>
         <Brand />
       </header>
@@ -84,9 +98,9 @@ export default function Shell() {
                 type="button"
                 onClick={() => setMenuOpen(false)}
                 aria-label={t.close}
-                className="flex size-10 items-center justify-center rounded-xl text-2xl hover:bg-white/10"
+                className="flex size-10 items-center justify-center rounded-xl hover:bg-white/10"
               >
-                ×
+                <X className="size-6" aria-hidden="true" />
               </button>
             </div>
             <NavItems />
@@ -117,7 +131,7 @@ export default function Shell() {
           </span>
           <SignOut />
         </header>
-        <main className="mx-auto w-full max-w-6xl flex-1 p-4 sm:p-6 lg:p-8">
+        <main className="mx-auto w-full max-w-[1440px] flex-1 p-4 sm:p-6 lg:p-8">
           <Outlet />
         </main>
       </div>
@@ -136,22 +150,23 @@ function Brand() {
 
 function NavItems() {
   const { isAdmin } = useAuth();
-  const { t, it, showSubtitle } = useI18n();
-  const label = (tile: TileKey | "home") => (tile === "home" ? t.home : it.tiles[tile]);
-  const sub = (tile: TileKey | "home") => (tile !== "home" && showSubtitle ? t.tiles[tile] : null);
+  const { t } = useI18n();
+  const label = (tile: TileKey | "home" | "prices") =>
+    tile === "home" ? t.home : tile === "prices" ? t.prices : t.tiles[tile];
   const navLink = ({ isActive }: { isActive: boolean }) =>
-    `block rounded-xl px-4 py-2.5 transition ${isActive ? "bg-white/15 text-white" : "text-white/75 hover:bg-white/10"}`;
+    `flex items-center gap-3 rounded-xl px-4 py-2.5 transition ${isActive ? "bg-white/15 text-white" : "text-white/75 hover:bg-white/10"}`;
 
   return (
     <nav className="space-y-1 px-3 pb-4">
-      {LEARN.map((item) => (
-        <NavLink key={item.to} to={item.to} end className={navLink}>
-          <span className="block font-semibold">{label(item.tile)}</span>
-          {sub(item.tile) ? (
-            <span className="block text-xs text-white/60">{sub(item.tile)}</span>
-          ) : null}
-        </NavLink>
-      ))}
+      {LEARN.map((item) => {
+        const Icon = TILE_ICONS[item.tile];
+        return (
+          <NavLink key={item.to} to={item.to} end className={navLink}>
+            <Icon className="size-5 shrink-0" aria-hidden="true" />
+            <span className="font-semibold">{label(item.tile)}</span>
+          </NavLink>
+        );
+      })}
       {isAdmin && (
         <>
           <p
@@ -162,7 +177,8 @@ function NavItems() {
           </p>
           {ADMIN.map((item) => (
             <NavLink key={item.to} to={item.to} end={item.to === "/admin"} className={navLink}>
-              <span className="block font-semibold" dir="ltr">
+              <item.icon className="size-5 shrink-0" aria-hidden="true" />
+              <span className="font-semibold" dir="ltr">
                 {item.label}
               </span>
             </NavLink>
@@ -177,35 +193,28 @@ function NavItems() {
 function PrefControls({ dark = false }: { dark?: boolean }) {
   const { t } = useI18n();
   const { locale, licence, setLocale, setLicence } = usePrefs();
-  const select = dark
-    ? "w-full rounded-lg border border-white/20 bg-white/10 px-3 py-2 text-white [&>option]:text-slate-900"
-    : "rounded-lg border border-slate-300 bg-white px-3 py-1.5";
   return (
     <>
-      <select
-        aria-label={t.licence}
+      <Dropdown
+        label={t.licence}
         value={licence}
-        onChange={(e) => setLicence(e.target.value as typeof licence)}
-        className={select}
-      >
-        {OFFERED_LICENCES.map((c) => (
-          <option key={c} value={c}>
-            {t.licences[c]}
-          </option>
-        ))}
-      </select>
-      <select
-        aria-label={t.language}
+        onChange={setLicence}
+        options={OFFERED_LICENCES.map((c) => ({ value: c, label: t.licences[c] }))}
+        icon={<Car className="size-4" />}
+        dark={dark}
+        up={dark}
+        className={dark ? "w-full" : "w-72"}
+      />
+      <Dropdown
+        label={t.language}
         value={locale}
-        onChange={(e) => setLocale(e.target.value as typeof locale)}
-        className={select}
-      >
-        {LOCALES.map((l) => (
-          <option key={l} value={l}>
-            {LOCALE_NATIVE_NAMES[l]}
-          </option>
-        ))}
-      </select>
+        onChange={setLocale}
+        options={LOCALES.map((l) => ({ value: l, label: LOCALE_NATIVE_NAMES[l] }))}
+        icon={<Globe className="size-4" />}
+        dark={dark}
+        up={dark}
+        className={dark ? "w-full" : "w-40"}
+      />
     </>
   );
 }
@@ -218,27 +227,12 @@ function SignOut({ dark = false }: { dark?: boolean }) {
       onClick={() => authClient.signOut()}
       className={
         dark
-          ? "w-full rounded-lg bg-white/10 px-3 py-2 font-semibold text-white hover:bg-white/20"
-          : "rounded-lg px-3 py-1.5 font-semibold text-brand-red hover:bg-red-50"
+          ? "flex w-full items-center justify-center gap-2 rounded-lg bg-white/10 px-3 py-2 font-semibold text-white hover:bg-white/20"
+          : "flex items-center gap-2 rounded-lg px-3 py-1.5 font-semibold text-brand-red hover:bg-red-50"
       }
     >
+      <LogOut className="size-4 rtl:-scale-x-100" aria-hidden="true" />
       {t.signOut}
     </button>
-  );
-}
-
-function MenuIcon() {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      className="size-6"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      aria-hidden="true"
-    >
-      <path d="M4 6h16M4 12h16M4 18h16" />
-    </svg>
   );
 }

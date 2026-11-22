@@ -1,3 +1,4 @@
+import { chapterShortTitle } from "@hhpatente/shared";
 import { useLocalSearchParams } from "expo-router";
 import { useMemo, useState } from "react";
 import { AppHeader } from "@/components/app-header";
@@ -7,12 +8,13 @@ import { Screen } from "@/components/screen";
 import { StateView } from "@/components/state-view";
 import { useChapterQuestions, useChapters, useRecorder } from "@/lib/api";
 import { useI18n } from "@/lib/i18n";
+import { usePrefs } from "@/lib/prefs";
 
 /** Practice one chapter: answer each statement and see right/wrong straight away. */
 function ChapterPracticeScreenContent() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const chapterId = Number(id);
-  const { showSubtitle } = useI18n();
+  const { locale } = usePrefs();
   const questions = useChapterQuestions(chapterId);
   const chapter = useChapters().data?.find((c) => c.id === chapterId);
 
@@ -30,8 +32,12 @@ function ChapterPracticeScreenContent() {
   return (
     <Screen>
       <AppHeader
-        title={chapter ? `${chapter.position}. ${chapter.titleIt}` : ""}
-        subtitle={showSubtitle ? chapter?.title : null}
+        title={
+          chapter
+            ? `${chapter.position}. ${chapterShortTitle(chapter.slug, locale) ?? chapter.title ?? chapter.titleIt}`
+            : ""
+        }
+        subtitle={chapter?.titleIt}
       />
       {question ? (
         <QuestionView
@@ -57,9 +63,9 @@ function ChapterPracticeScreenContent() {
 
 /** Paid content: the screen opens once the current licence is unlocked. */
 export default function ChapterPracticeScreen() {
-  const { t, it, showSubtitle } = useI18n();
+  const { t } = useI18n();
   return (
-    <LicenceScreen title={it.tiles.chapters} subtitle={showSubtitle ? t.tiles.chapters : null}>
+    <LicenceScreen title={t.tiles.chapters}>
       <ChapterPracticeScreenContent />
     </LicenceScreen>
   );

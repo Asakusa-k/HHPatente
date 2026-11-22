@@ -1,5 +1,5 @@
 import { ACCESS_PRODUCT_IDS, type Access, type LicenceCategory } from "@hhpatente/shared";
-import { ErrorCode, type Package, Purchases, PurchasesError } from "@revenuecat/purchases-js";
+import type { Package, Purchases } from "@revenuecat/purchases-js";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { apiFetch } from "./api";
@@ -14,8 +14,12 @@ const API_KEY = import.meta.env.VITE_REVENUECAT_WEB_API_KEY as string | undefine
 
 export const paymentsEnabled = Boolean(API_KEY);
 
-function purchases(userId: string): Purchases {
+/** The RevenueCat SDK is large (~1 MB), so it is only downloaded when a payment screen needs it. */
+const loadSdk = () => import("@revenuecat/purchases-js");
+
+async function purchases(userId: string): Promise<Purchases> {
   if (!API_KEY) throw new Error("VITE_REVENUECAT_WEB_API_KEY is not set");
+  const { Purchases } = await loadSdk();
   if (!Purchases.isConfigured()) return Purchases.configure({ apiKey: API_KEY, appUserId: userId });
   const shared = Purchases.getSharedInstance();
   if (shared.getAppUserId() !== userId) void shared.changeUser(userId);
@@ -30,7 +34,7 @@ export function useLicencePackage(licence: LicenceCategory) {
     enabled: paymentsEnabled && Boolean(user),
     staleTime: 10 * 60 * 1000,
     queryFn: async (): Promise<Package | null> => {
-      const offerings = await purchases(user?.id ?? "").getOfferings();
+      const offerings = await (await purchases(user?.id ?? "")).getOfferings();
       for (const offering of Object.values(offerings.all)) {
         const pkg = offering.availablePackages.find(
           (p) => p.webBillingProduct.identifier === ACCESS_PRODUCT_IDS[licence],
@@ -54,8 +58,9 @@ export function useBuyLicence(licence: LicenceCategory) {
     if (!user) return;
     setState("paying");
     try {
-      await purchases(user.id).purchase({ rcPackage: pkg, customerEmail: user.email });
+      await (await purchases(user.id)).purchase({ rcPackage: pkg, customerEmail: user.email });
     } catch (error) {
+      const { ErrorCode, PurchasesError } = await loadSdk();
       const cancelled =
         error instanceof PurchasesError && error.errorCode === ErrorCode.UserCancelledError;
       setState(cancelled ? "idle" : "failed");

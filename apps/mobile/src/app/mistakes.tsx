@@ -14,7 +14,7 @@ import { colors, radius } from "@/lib/theme";
 
 /** Review the questions last answered wrong; a right answer here takes them off the list. */
 function MistakesScreenContent() {
-  const { t, it, showSubtitle } = useI18n();
+  const { t } = useI18n();
   const { user, loading } = useAuth();
   const mistakes = useMistakes();
 
@@ -22,9 +22,7 @@ function MistakesScreenContent() {
   const [snapshot, setSnapshot] = useState<QuizQuestion[] | null>(null);
   if (!snapshot && mistakes.data) setSnapshot(mistakes.data);
 
-  const header = (
-    <AppHeader title={it.tiles.mistakes} subtitle={showSubtitle ? t.tiles.mistakes : null} />
-  );
+  const header = <AppHeader title={t.tiles.mistakes} />;
 
   if (!user && !loading) {
     return (
@@ -125,9 +123,9 @@ const styles = StyleSheet.create({
 
 /** Paid content: the screen opens once the current licence is unlocked. */
 export default function MistakesScreen() {
-  const { t, it, showSubtitle } = useI18n();
+  const { t } = useI18n();
   return (
-    <LicenceScreen title={it.tiles.mistakes} subtitle={showSubtitle ? t.tiles.mistakes : null}>
+    <LicenceScreen title={t.tiles.mistakes}>
       <MistakesScreenContent />
     </LicenceScreen>
   );

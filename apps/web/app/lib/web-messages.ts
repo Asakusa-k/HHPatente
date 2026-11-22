@@ -11,6 +11,7 @@ export interface WebMessages {
   nav: {
     home: string;
     italianA2: string;
+    prices: string;
     books: string;
     app: string;
     contact: string;
@@ -47,6 +48,17 @@ export interface WebMessages {
     openWeb: string;
   };
   books: { title: string; text: string };
+  prices: {
+    title: string;
+    subtitle: string;
+    popular: string;
+    whyTitle: string;
+    reasons: { title: string; text: string }[];
+    faqTitle: string;
+    faq: { q: string; a: string }[];
+    cta: string;
+    ctaTitle: string;
+  };
   italianA2: {
     title: string;
     text: string;
@@ -75,6 +87,7 @@ const en: WebMessages = {
   nav: {
     home: "Home",
     italianA2: "Italian A2",
+    prices: "Prices",
     books: "Books",
     app: "App",
     contact: "Contact",
@@ -212,6 +225,48 @@ const en: WebMessages = {
   },
   notFound: "Page not found.",
   comingSoon: "Coming soon",
+  prices: {
+    title: "Simple prices, no subscription",
+    subtitle:
+      "Choose your licence and unlock everything for 30 days. Pay once by card; nothing renews by itself.",
+    popular: "Most chosen",
+    whyTitle: "Why learners choose H&H Patente",
+    reasons: [
+      {
+        title: "Cheaper than one lesson",
+        text: "For less than a coffee you get a whole month of preparation with the real exam questions.",
+      },
+      {
+        title: "In your language",
+        text: "Every question stays in Italian, as at the exam, with the translation and explanation in your language.",
+      },
+      {
+        title: "Ready for exam day",
+        text: "Timed mock exams and your list of mistakes show you exactly what to review before the exam.",
+      },
+    ],
+    faqTitle: "Questions about paying",
+    faq: [
+      {
+        q: "Is it a subscription?",
+        a: "No. You pay once and get 30 days of access. Nothing renews by itself.",
+      },
+      {
+        q: "What if I need more time?",
+        a: "Buy again whenever you want: 30 more days are added to the days you have left.",
+      },
+      {
+        q: "How do I pay?",
+        a: "By card through Stripe's secure checkout, on the web or in the app. You get a receipt by email.",
+      },
+      {
+        q: "Does it work on my phone and computer?",
+        a: "Yes. One account works in the app and on the web, with the same progress.",
+      },
+    ],
+    cta: "Start studying",
+    ctaTitle: "Start today for less than a coffee",
+  },
 };
 
 const it: WebMessages = {
@@ -221,6 +276,7 @@ const it: WebMessages = {
   nav: {
     home: "Home",
     italianA2: "Italiano A2",
+    prices: "Prezzi",
     books: "Libri",
     app: "App",
     contact: "Contatti",
@@ -358,6 +414,48 @@ const it: WebMessages = {
   },
   notFound: "Pagina non trovata.",
   comingSoon: "Prossimamente",
+  prices: {
+    title: "Prezzi semplici, senza abbonamento",
+    subtitle:
+      "Scegli la tua patente e sblocca tutto per 30 giorni. Paghi una volta con la carta; niente si rinnova da solo.",
+    popular: "La più scelta",
+    whyTitle: "Perché scegliere H&H Patente",
+    reasons: [
+      {
+        title: "Costa meno di una lezione",
+        text: "Con meno di un caffè hai un mese intero di preparazione con i veri quiz d'esame.",
+      },
+      {
+        title: "Nella tua lingua",
+        text: "Ogni domanda resta in italiano, come all'esame, con traduzione e spiegazione nella tua lingua.",
+      },
+      {
+        title: "Pronto per l'esame",
+        text: "Simulazioni a tempo e la lista dei tuoi errori ti mostrano cosa ripassare prima dell'esame.",
+      },
+    ],
+    faqTitle: "Domande sul pagamento",
+    faq: [
+      {
+        q: "È un abbonamento?",
+        a: "No. Paghi una volta e hai 30 giorni di accesso. Niente si rinnova da solo.",
+      },
+      {
+        q: "E se mi serve più tempo?",
+        a: "Riacquista quando vuoi: altri 30 giorni si aggiungono a quelli che ti restano.",
+      },
+      {
+        q: "Come pago?",
+        a: "Con la carta, nel checkout sicuro di Stripe, sul web o nell'app. Ricevi la ricevuta via email.",
+      },
+      {
+        q: "Funziona su telefono e computer?",
+        a: "Sì. Un solo account funziona nell'app e sul web, con gli stessi progressi.",
+      },
+    ],
+    cta: "Inizia a studiare",
+    ctaTitle: "Inizia oggi con meno di un caffè",
+  },
 };
 
 const pa: WebMessages = {
@@ -367,6 +465,7 @@ const pa: WebMessages = {
   nav: {
     home: "Home",
     italianA2: "Italian A2",
+    prices: "Keemtan",
     books: "Kitaban",
     app: "App",
     contact: "Contact",
@@ -503,6 +602,48 @@ const pa: WebMessages = {
   },
   notFound: "Page nahi labheya.",
   comingSoon: "Jaldi aa reha aa",
+  prices: {
+    title: "Saadiyan keemtan, koi subscription nahi",
+    subtitle:
+      "Apna licence chuno te 30 dinan layi sab kujh kholo. Ikk vaari card naal payment; kujh vi aape renew nahi hunda.",
+    popular: "Sab ton vadh chuneya",
+    whyTitle: "Lok H&H Patente kyon chunde ne",
+    reasons: [
+      {
+        title: "Ikk class ton vi sasta",
+        text: "Ikk chaa ton ghatt paise vich asli imtihan de sawalan naal pura mahina tiyari.",
+      },
+      {
+        title: "Tuhadi boli vich",
+        text: "Har sawal imtihan wangu Italian vich, thalle tuhadi boli vich tarjuma te wazahat.",
+      },
+      {
+        title: "Imtihan layi tiyar",
+        text: "Time wale mock imtihan te ghaltiyan di list dassdi aa ke imtihan ton pehlan ki dohrauna aa.",
+      },
+    ],
+    faqTitle: "Payment bare sawal",
+    faq: [
+      {
+        q: "Ki eh subscription aa?",
+        a: "Nahi. Ikk vaari payment te 30 din di access. Kujh vi aape renew nahi hunda.",
+      },
+      {
+        q: "Je hor time chahida hove?",
+        a: "Jadon marzi pher khareedo: 30 hor din tuhade bache dinan naal jud jaange.",
+      },
+      {
+        q: "Payment kiwen karni aa?",
+        a: "Card naal, Stripe de mehfooz checkout vich, web te ya app vich. Receipt email te aa jaandi aa.",
+      },
+      {
+        q: "Ki phone te computer dohan te chalda aa?",
+        a: "Haan. Ikk account app te web dohan te chalda aa, ikko progress naal.",
+      },
+    ],
+    cta: "Parhai shuru karo",
+    ctaTitle: "Ajj hi shuru karo, ikk chaa ton vi sasta",
+  },
 };
 
 const ur: WebMessages = {
@@ -512,6 +653,7 @@ const ur: WebMessages = {
   nav: {
     home: "ہوم",
     italianA2: "اطالوی A2",
+    prices: "قیمتیں",
     books: "کتابیں",
     app: "ایپ",
     contact: "رابطہ",
@@ -643,6 +785,48 @@ const ur: WebMessages = {
   footer: { disclaimer: "سوالات اٹلی کی وزارتِ انفراسٹرکچر و ٹرانسپورٹ کی سرکاری فہرستوں سے۔" },
   notFound: "صفحہ نہیں ملا۔",
   comingSoon: "جلد آ رہا ہے",
+  prices: {
+    title: "آسان قیمتیں، کوئی سبسکرپشن نہیں",
+    subtitle:
+      "اپنا لائسنس منتخب کریں اور 30 دن کے لیے سب کچھ کھولیں۔ ایک بار کارڈ سے ادائیگی؛ کچھ بھی خود سے تجدید نہیں ہوتا۔",
+    popular: "سب سے زیادہ منتخب",
+    whyTitle: "لوگ H&H Patente کیوں منتخب کرتے ہیں",
+    reasons: [
+      {
+        title: "ایک کلاس سے بھی سستا",
+        text: "ایک چائے سے کم قیمت میں اصل امتحان کے سوالات کے ساتھ پورا مہینہ تیاری۔",
+      },
+      {
+        title: "آپ کی زبان میں",
+        text: "ہر سوال امتحان کی طرح اطالوی میں، نیچے آپ کی زبان میں ترجمہ اور وضاحت۔",
+      },
+      {
+        title: "امتحان کے لیے تیار",
+        text: "وقت والے ماک امتحان اور غلطیوں کی فہرست بتاتی ہے کہ امتحان سے پہلے کیا دہرانا ہے۔",
+      },
+    ],
+    faqTitle: "ادائیگی کے بارے میں سوالات",
+    faq: [
+      {
+        q: "کیا یہ سبسکرپشن ہے؟",
+        a: "نہیں۔ ایک بار ادائیگی اور 30 دن کی رسائی۔ کچھ بھی خود سے تجدید نہیں ہوتا۔",
+      },
+      {
+        q: "اگر مزید وقت چاہیے ہو؟",
+        a: "جب چاہیں دوبارہ خریدیں: آپ کے باقی دنوں میں 30 دن مزید شامل ہو جائیں گے۔",
+      },
+      {
+        q: "ادائیگی کیسے کروں؟",
+        a: "کارڈ سے، Stripe کے محفوظ چیک آؤٹ میں، ویب پر یا ایپ میں۔ رسید ای میل پر آتی ہے۔",
+      },
+      {
+        q: "کیا یہ فون اور کمپیوٹر دونوں پر چلتا ہے؟",
+        a: "جی ہاں۔ ایک اکاؤنٹ ایپ اور ویب دونوں پر، ایک ہی پیش رفت کے ساتھ۔",
+      },
+    ],
+    cta: "پڑھائی شروع کریں",
+    ctaTitle: "آج ہی شروع کریں، ایک چائے سے بھی کم میں",
+  },
 };
 
 const hi: WebMessages = {
@@ -652,6 +836,7 @@ const hi: WebMessages = {
   nav: {
     home: "होम",
     italianA2: "इतालवी A2",
+    prices: "कीमतें",
     books: "किताबें",
     app: "ऐप",
     contact: "संपर्क",
@@ -780,6 +965,45 @@ const hi: WebMessages = {
   footer: { disclaimer: "प्रश्न इटली के अवसंरचना और परिवहन मंत्रालय की आधिकारिक सूचियों से।" },
   notFound: "पृष्ठ नहीं मिला।",
   comingSoon: "जल्द आ रहा है",
+  prices: {
+    title: "आसान कीमतें, कोई सब्सक्रिप्शन नहीं",
+    subtitle:
+      "अपना लाइसेंस चुनें और 30 दिनों के लिए सब कुछ अनलॉक करें। एक बार कार्ड से भुगतान; कुछ भी अपने आप रिन्यू नहीं होता।",
+    popular: "सबसे ज़्यादा चुना गया",
+    whyTitle: "लोग H&H Patente क्यों चुनते हैं",
+    reasons: [
+      {
+        title: "एक क्लास से भी सस्ता",
+        text: "एक चाय से कम कीमत में असली परीक्षा के प्रश्नों के साथ पूरा महीना तैयारी।",
+      },
+      {
+        title: "आपकी भाषा में",
+        text: "हर प्रश्न परीक्षा की तरह इतालवी में, नीचे आपकी भाषा में अनुवाद और व्याख्या।",
+      },
+      {
+        title: "परीक्षा के लिए तैयार",
+        text: "समय वाले मॉक टेस्ट और गलतियों की सूची बताती है कि परीक्षा से पहले क्या दोहराना है।",
+      },
+    ],
+    faqTitle: "भुगतान के बारे में प्रश्न",
+    faq: [
+      {
+        q: "क्या यह सब्सक्रिप्शन है?",
+        a: "नहीं। एक बार भुगतान और 30 दिन की पहुँच। कुछ भी अपने आप रिन्यू नहीं होता।",
+      },
+      { q: "अगर और समय चाहिए?", a: "जब चाहें दोबारा खरीदें: आपके बचे दिनों में 30 दिन और जुड़ जाएंगे।" },
+      {
+        q: "भुगतान कैसे करूँ?",
+        a: "कार्ड से, Stripe के सुरक्षित चेकआउट में, वेब पर या ऐप में। रसीद ईमेल पर आती है।",
+      },
+      {
+        q: "क्या यह फ़ोन और कंप्यूटर दोनों पर चलता है?",
+        a: "हाँ। एक अकाउंट ऐप और वेब दोनों पर, एक ही प्रगति के साथ।",
+      },
+    ],
+    cta: "पढ़ाई शुरू करें",
+    ctaTitle: "आज ही शुरू करें, एक चाय से भी कम में",
+  },
 };
 
 const ps: WebMessages = {
@@ -789,6 +1013,7 @@ const ps: WebMessages = {
   nav: {
     home: "کور",
     italianA2: "ایټالوي A2",
+    prices: "بیې",
     books: "کتابونه",
     app: "اپ",
     contact: "اړیکه",
@@ -917,6 +1142,45 @@ const ps: WebMessages = {
   footer: { disclaimer: "پوښتنې د ایټالیا د زیربنا او ټرانسپورټ وزارت له رسمي لېستونو څخه." },
   notFound: "پاڼه ونه موندل شوه.",
   comingSoon: "ژر راځي",
+  prices: {
+    title: "ساده بیې، هېڅ ګډون نشته",
+    subtitle:
+      "خپل جواز وټاکئ او ۳۰ ورځې هر څه خلاص کړئ. یو ځل په کارت تادیه؛ هېڅ شی پخپله نه تجدیدېږي.",
+    popular: "تر ټولو ډېر ټاکل شوی",
+    whyTitle: "خلک ولې H&H Patente غوره کوي",
+    reasons: [
+      {
+        title: "له یوه درس هم ارزانه",
+        text: "د یوې چای څخه په لږه بیه د اصلي ازموینې له پوښتنو سره بشپړه میاشت چمتووالی.",
+      },
+      {
+        title: "ستاسو په ژبه",
+        text: "هره پوښتنه د ازموینې په څېر په ایټالوي کې، لاندې ستاسو په ژبه ژباړه او تشریح.",
+      },
+      {
+        title: "د ازموینې لپاره چمتو",
+        text: "وخت لرونکې ازمېښتي ازموینې او د تېروتنو لېست درښيي چې له ازموینې مخکې څه بیا وګورئ.",
+      },
+    ],
+    faqTitle: "د تادیې په اړه پوښتنې",
+    faq: [
+      { q: "ایا دا ګډون دی؟", a: "نه. یو ځل تادیه او ۳۰ ورځې لاسرسی. هېڅ شی پخپله نه تجدیدېږي." },
+      {
+        q: "که نور وخت ته اړتیا وي؟",
+        a: "هر وخت یې بیا واخلئ: ستاسو پاتې ورځو ته ۳۰ نورې ورځې زیاتېږي.",
+      },
+      {
+        q: "څنګه تادیه وکړم؟",
+        a: "په کارت، د Stripe په خوندي چیک‌آوټ کې، په ویب یا اپ کې. رسید په بریښنالیک درځي.",
+      },
+      {
+        q: "ایا په تلیفون او کمپیوټر دواړو کار کوي؟",
+        a: "هو. یو حساب په اپ او ویب دواړو، له یوې پرمختګ سره.",
+      },
+    ],
+    cta: "زده کړه پیل کړئ",
+    ctaTitle: "نن پیل وکړئ، له یوې چای هم ارزانه",
+  },
 };
 
 export const WEB_MESSAGES: Record<Locale, WebMessages> = { it, en, pa, ur, hi, ps };

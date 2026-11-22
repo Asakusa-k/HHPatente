@@ -57,8 +57,16 @@ don't matter.
   development; replace it with the Web Billing key for production.
 - Verified on 2026-11-16: a Test Store purchase from the dashboard is recorded in RevenueCat under
   the learner's H&H user id; a RevenueCat-style webhook to the local API unlocked the licence.
-- Not yet: Web Billing app (needs Stripe), App Store and Play Store apps, the webhook (needs the
-  API on a public URL).
+- **Web Billing (2026-11-22), test mode:** Stripe account "HH Patente" connected (Stripe Tax and
+  Managed Payments off; Italian VAT is handled by the accountant). RevenueCat app "H&H Patente
+  Web" (EUR) with `hh_b_30d`, `hh_c_30d`, `hh_cqc_merci_30d`, `hh_cqc_persone_30d` (Consumable,
+  €0.99), attached to the `hh_access` packages (AM and D have no web product: not offered).
+- **Webhook "H&H API"** → `https://api.hhpatente.com/v1/webhooks/revenuecat`; its Authorization
+  value lives only in the server's `deploy/api.env` (test event answered 200).
+- The dashboard is built with the Web Billing **sandbox** key (`deploy/deploy-dashboard.sh`):
+  checkout takes Stripe test cards. To take real money: activate the live Stripe account, then
+  swap in RevenueCat's production Web Billing key there and redeploy.
+- Not yet: App Store and Play Store apps.
 
 ## Setup checklist (accounts are yours to create)
 

@@ -38,6 +38,9 @@ export default function SiteLayout() {
           {SHORT[c]}
         </NavLink>
       ))}
+      <NavLink to={href("/prices")} className={link}>
+        {w.nav.prices}
+      </NavLink>
       <NavLink to={href("/italian-a2")} className={link}>
         {w.nav.italianA2}
       </NavLink>

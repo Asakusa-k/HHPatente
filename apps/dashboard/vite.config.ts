@@ -7,5 +7,7 @@ export default defineConfig({
   resolve: {
     tsconfigPaths: true,
   },
+  // Hashed files live in /static (Caddy caches them for a year, see deploy/Caddyfile).
+  build: { assetsDir: "static" },
   server: { port: 5174 },
 });

@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-/** Italian title (the exam language) with the learner's-language subtitle. */
+/** Page title with an optional line underneath (e.g. the official Italian chapter title). */
 export function PageHeader({
   title,
   subtitle,

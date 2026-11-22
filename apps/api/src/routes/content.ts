@@ -72,6 +72,7 @@ export function contentRouter(db: Db, auth: Auth) {
       chapterId,
       licence,
       position: chapter.position,
+      slug: chapter.slug,
       titleIt: chapter.titleIt,
       title: chapter.title,
       bodyIt: italian?.body ?? null,

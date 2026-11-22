@@ -10,6 +10,19 @@ import { LICENCE_CATEGORIES, type LicenceCategory, licenceCategorySchema } from 
 export const ACCESS_DAYS = 30;
 
 /**
+ * Price of one licence pass in euros, for pages that can't ask RevenueCat (the static website).
+ * The real price is set in RevenueCat and the stores; keep this in step with it.
+ */
+export const ACCESS_PRICE_EUR = 0.99;
+
+/** ACCESS_PRICE_EUR formatted for a locale, e.g. "€0.99" or "0,99 €". */
+export function formatAccessPrice(locale: string): string {
+  return new Intl.NumberFormat(locale, { style: "currency", currency: "EUR" }).format(
+    ACCESS_PRICE_EUR,
+  );
+}
+
+/**
  * Product identifiers, the same in the App Store, Google Play and RevenueCat Web Billing.
  * RevenueCat entitlements and offerings use these too; see docs/payments.md.
  */

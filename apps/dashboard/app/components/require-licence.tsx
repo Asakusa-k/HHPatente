@@ -1,8 +1,11 @@
+import { Lock } from "lucide-react";
 import type { ReactNode } from "react";
+import { Link } from "react-router";
+import { BuyButton, PassIncludes } from "~/components/licence-pass";
 import { StateView } from "~/components/state-view";
 import { useHasAccess } from "~/lib/api";
-import { paymentsEnabled, useBuyLicence, useLicencePackage } from "~/lib/billing";
 import { useI18n } from "~/lib/i18n";
+import { LICENCE_ICON } from "~/lib/licence-icons";
 import { usePrefs } from "~/lib/prefs";
 
 /** Shows `children` when the learner has unlocked the current licence; otherwise the paywall. */
@@ -17,58 +20,30 @@ export function RequireLicence({ children }: { children: ReactNode }) {
 function Paywall() {
   const { t, format } = useI18n();
   const { licence } = usePrefs();
-  const pkg = useLicencePackage(licence);
-  const { buy, state } = useBuyLicence(licence);
   const name = t.licences[licence];
-  const price = pkg.data?.webBillingProduct.currentPrice.formattedPrice;
-  const busy = state === "paying" || state === "confirming";
+  const Icon = LICENCE_ICON[licence];
 
   return (
-    <div className="mx-auto max-w-lg rounded-3xl bg-white p-8 text-center shadow-sm">
-      <span className="mx-auto mb-4 flex size-16 items-center justify-center rounded-full bg-navy text-white">
-        <LockIcon />
-      </span>
-      <h2 className="text-2xl font-bold text-navy">{format(t.lockedTitle, { licence: name })}</h2>
-      <p className="mt-3 text-slate-600">{format(t.lockedText, { licence: name })}</p>
-
-      {paymentsEnabled ? (
-        <button
-          type="button"
-          disabled={busy || !pkg.data}
-          onClick={() => pkg.data && buy(pkg.data)}
-          className="mt-6 w-full rounded-xl bg-brand-green py-3.5 text-lg font-bold text-white disabled:opacity-50"
+    <div className="mx-auto grid max-w-4xl overflow-hidden rounded-3xl bg-white shadow-sm md:grid-cols-2">
+      <div className="flex flex-col bg-gradient-to-br from-navy to-navy-light p-8 text-white">
+        <span className="flex size-14 items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/20">
+          <Lock className="size-7" aria-hidden="true" />
+        </span>
+        <h2 className="mt-5 text-2xl font-extrabold">{format(t.lockedTitle, { licence: name })}</h2>
+        <p className="mt-3 text-white/80">{format(t.lockedText, { licence: name })}</p>
+        <Icon className="mt-8 size-24 self-end opacity-10" aria-hidden="true" />
+        <BuyButton licence={licence} className="mt-auto" />
+        <Link
+          to="/prices"
+          className="mt-3 text-center text-sm font-semibold text-white/70 hover:text-white"
         >
-          {price ? format(t.unlockFor, { price }) : t.unlock}
-        </button>
-      ) : (
-        <p className="mt-6 rounded-xl bg-slate-100 py-3.5 font-semibold text-slate-500">
-          {t.paymentsSoon}
-        </p>
-      )}
-      {state === "confirming" ? (
-        <p className="mt-3 font-semibold text-brand-green">{t.confirmingPurchase}</p>
-      ) : null}
-      {state === "failed" || pkg.isError ? (
-        <p className="mt-3 text-red-700">{t.purchaseFailed}</p>
-      ) : null}
+          {t.prices}
+        </Link>
+      </div>
+      <div className="p-8">
+        <PassIncludes />
+        <p className="mt-2 text-sm text-slate-500">{t.extendNote}</p>
+      </div>
     </div>
-  );
-}
-
-function LockIcon() {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      className="size-8"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <rect x="4" y="11" width="16" height="10" rx="2" />
-      <path d="M8 11V7a4 4 0 0 1 8 0v4" />
-    </svg>
   );
 }

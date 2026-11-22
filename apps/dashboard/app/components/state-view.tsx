@@ -18,7 +18,13 @@ export function StateView({ error, onRetry }: { error?: unknown; onRetry?: () =>
           )}
         </>
       ) : (
-        <p>{t.loading}</p>
+        <>
+          <span
+            className="size-9 animate-spin rounded-full border-4 border-slate-200 border-t-navy"
+            aria-hidden="true"
+          />
+          <p className="text-sm">{t.loading}</p>
+        </>
       )}
     </div>
   );

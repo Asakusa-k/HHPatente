@@ -9,11 +9,11 @@ export function meta(_: Route.MetaArgs) {
 }
 
 export default function Settings() {
-  const { t, it, showSubtitle } = useI18n();
+  const { t } = useI18n();
   const { locale, licence, setLocale, setLicence } = usePrefs();
   return (
     <>
-      <PageHeader title={it.tiles.settings} subtitle={showSubtitle ? t.tiles.settings : null} />
+      <PageHeader title={t.tiles.settings} />
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <Group title={t.chooseLanguage}>
           {LOCALES.map((l) => (

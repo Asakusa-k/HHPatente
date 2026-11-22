@@ -57,7 +57,7 @@ const TILES: {
 ];
 
 export default function HomeScreen() {
-  const { t, it, showSubtitle } = useI18n();
+  const { t } = useI18n();
   const { licence, locale } = usePrefs();
   const { user, loading } = useAuth();
 
@@ -96,8 +96,7 @@ export default function HomeScreen() {
                 key={tile.key}
                 icon={tile.icon}
                 accent={tile.accent}
-                label={it.tiles[tile.key]}
-                subtitle={showSubtitle ? t.tiles[tile.key] : null}
+                label={t.tiles[tile.key]}
                 badge={tile.href ? undefined : t.comingSoon}
                 onPress={() =>
                   tile.href

@@ -9,11 +9,11 @@ import { colors } from "@/lib/theme";
 /** Placeholder for home tiles whose section is not built yet. */
 export default function ComingSoonScreen() {
   const { tile } = useLocalSearchParams<{ tile: keyof Messages["tiles"] }>();
-  const { t, it, showSubtitle } = useI18n();
-  const title = it.tiles[tile] ?? t.appName;
+  const { t } = useI18n();
+  const title = t.tiles[tile] ?? t.appName;
   return (
     <Screen>
-      <AppHeader title={title} subtitle={showSubtitle ? t.tiles[tile] : null} />
+      <AppHeader title={title} />
       <View style={styles.center}>
         <Text style={styles.text}>{t.comingSoon}</Text>
       </View>

@@ -1,7 +1,14 @@
-import { type Chapter, EXAM_RULES, MESSAGES } from "@hhpatente/shared";
+import {
+  type Chapter,
+  chapterIcon,
+  chapterShortTitle,
+  EXAM_RULES,
+  MESSAGES,
+} from "@hhpatente/shared";
 import { data, Link } from "react-router";
 import { AppLinks } from "~/components/app-links";
 import { apiFetch } from "~/lib/api";
+import { chapterIconFor } from "~/lib/chapter-icons";
 import { pageMeta } from "~/lib/meta";
 import { licenceFromSlug, localeFromParam, SITE } from "~/lib/site";
 import { useSite } from "~/lib/use-site";
@@ -79,24 +86,33 @@ export default function LicencePage({ loaderData }: Route.ComponentProps) {
           {format(t.questionsCount, { n: total.toLocaleString() })}
         </p>
         <ol className="grid gap-3 md:grid-cols-2">
-          {chapters.map((c) => (
-            <li key={c.id} className="flex items-center gap-4 rounded-2xl bg-white p-4 shadow-sm">
-              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-slate-100 font-extrabold text-navy">
-                {c.position}
-              </span>
-              <span className="min-w-0 flex-1">
-                <span dir="ltr" className="block text-left font-semibold">
-                  {c.titleIt}
+          {chapters.map((c) => {
+            const Icon = chapterIconFor(chapterIcon(c.slug));
+            return (
+              <li
+                key={c.id}
+                className="flex items-center gap-4 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200/70"
+              >
+                <span className="relative flex size-14 shrink-0 items-center justify-center rounded-2xl bg-navy/5 text-navy">
+                  <Icon className="size-7" strokeWidth={1.75} aria-hidden="true" />
+                  <span className="absolute -end-1.5 -top-1.5 flex size-6 items-center justify-center rounded-full bg-brand-green text-xs font-bold text-white ring-2 ring-white">
+                    {c.position}
+                  </span>
                 </span>
-                {locale !== "it" && c.title ? (
-                  <span className="block text-sm text-navy-light">{c.title}</span>
-                ) : null}
-                <span className="block text-xs text-slate-500">
-                  {format(t.questionsCount, { n: c.questionCount })}
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate font-bold text-slate-900">
+                    {chapterShortTitle(c.slug, locale) ?? c.title ?? c.titleIt}
+                  </span>
+                  <span dir="ltr" className="block truncate text-start text-sm text-slate-500">
+                    {c.titleIt}
+                  </span>
+                  <span className="block text-xs text-slate-400">
+                    {format(t.questionsCount, { n: c.questionCount })}
+                  </span>
                 </span>
-              </span>
-            </li>
-          ))}
+              </li>
+            );
+          })}
         </ol>
       </section>
 

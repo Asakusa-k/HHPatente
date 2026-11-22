@@ -71,9 +71,25 @@ export interface Messages {
   accessUntil: string;
   lessonNotReady: string;
   lessonInItalian: string;
-  italianVersion: string;
   practiseChapter: string;
   videoLesson: string;
+  noSigns: string;
+  examQuestions: string;
+  examMinutes: string;
+  examMaxErrors: string;
+  examsPassed: string;
+  seenLabel: string;
+  correctLabel: string;
+  prices: string;
+  pricesSubtitle: string;
+  for30Days: string;
+  passIncludes: string[];
+  noSubscription: string;
+  extendNote: string;
+  securePayment: string;
+  unlocked: string;
+  addDays: string;
+  included: string;
 }
 
 const it: Messages = {
@@ -156,9 +172,32 @@ const it: Messages = {
   accessUntil: "Sbloccata fino al {date}",
   lessonNotReady: "Questa lezione è in preparazione. Puoi già esercitarti con le domande.",
   lessonInItalian: "Lezione in italiano.",
-  italianVersion: "Versione italiana",
   practiseChapter: "Esercitati su questo capitolo",
   videoLesson: "Videolezione",
+  noSigns: "Per questa patente non ci sono segnali con immagine.",
+  prices: "Prezzi",
+  pricesSubtitle: "Una patente, un prezzo. Paghi una volta e studi tutto per 30 giorni.",
+  for30Days: "per 30 giorni",
+  passIncludes: [
+    "Lezioni di teoria per ogni argomento",
+    "Tutti i quiz ufficiali del Ministero, argomento per argomento",
+    "Simulazioni d'esame illimitate, a tempo come quello vero",
+    "I tuoi errori salvati per ripassarli",
+    "Traduzione e spiegazione nella tua lingua",
+    "App e web con un solo account",
+  ],
+  noSubscription: "Pagamento unico, non un abbonamento: niente si rinnova da solo.",
+  extendNote: "Puoi riacquistare quando vuoi per aggiungere altri 30 giorni.",
+  securePayment: "Pagamento sicuro con carta tramite Stripe.",
+  unlocked: "Sbloccata",
+  addDays: "Aggiungi 30 giorni",
+  included: "Cosa ottieni",
+  examQuestions: "Domande",
+  examMinutes: "Minuti",
+  examMaxErrors: "Errori ammessi",
+  examsPassed: "Esami superati",
+  seenLabel: "Domande viste",
+  correctLabel: "Risposte corrette",
 };
 
 const en: Messages = {
@@ -241,9 +280,32 @@ const en: Messages = {
   accessUntil: "Unlocked until {date}",
   lessonNotReady: "This lesson is being written. You can already practise the questions.",
   lessonInItalian: "Not translated into your language yet. Here is the Italian lesson.",
-  italianVersion: "Italian version",
   practiseChapter: "Practise this chapter",
   videoLesson: "Video lesson",
+  noSigns: "There are no road-sign pictures for this licence.",
+  prices: "Prices",
+  pricesSubtitle: "One licence, one price. Pay once and study everything for 30 days.",
+  for30Days: "for 30 days",
+  passIncludes: [
+    "Theory lessons for every chapter",
+    "All official Ministry questions, chapter by chapter",
+    "Unlimited mock exams, timed like the real one",
+    "Your mistakes saved so you can review them",
+    "Translation and explanation in your language",
+    "App and web with one account",
+  ],
+  noSubscription: "One-time payment, not a subscription: nothing renews by itself.",
+  extendNote: "Buy again at any time to add 30 more days.",
+  securePayment: "Secure card payment with Stripe.",
+  unlocked: "Unlocked",
+  addDays: "Add 30 days",
+  included: "What you get",
+  examQuestions: "Questions",
+  examMinutes: "Minutes",
+  examMaxErrors: "Mistakes allowed",
+  examsPassed: "Exams passed",
+  seenLabel: "Questions seen",
+  correctLabel: "Answered correctly",
 };
 
 const pa: Messages = {
@@ -326,9 +388,33 @@ const pa: Messages = {
   accessUntil: "{date} tak khulla",
   lessonNotReady: "Eh sabaq likheya ja reha aa. Tusi sawalan di practice hune kar sakde o.",
   lessonInItalian: "Haje tuhadi boli vich tarjuma nahi hoya. Eh Italian sabaq aa.",
-  italianVersion: "Italian version",
   practiseChapter: "Is chapter di practice karo",
   videoLesson: "Video sabaq",
+  noSigns: "Is licence layi sadak de nishanan diyan tasveeran nahi ne.",
+  prices: "Keemtan",
+  pricesSubtitle:
+    "Ikk licence, ikk keemat. Ikk vaari payment karo te 30 dinan layi sab kujh parho.",
+  for30Days: "30 dinan layi",
+  passIncludes: [
+    "Har chapter layi theory de sabaq",
+    "Ministry de saare official sawal, chapter wise",
+    "Asli imtihan wangu time wale unlimited mock imtihan",
+    "Tuhadiyan ghaltiyan save, dohraun layi",
+    "Tuhadi boli vich tarjuma te wazahat",
+    "Ikk account naal app te web",
+  ],
+  noSubscription: "Ikk vaari di payment, subscription nahi: kujh vi aape renew nahi hunda.",
+  extendNote: "Jadon marzi pher khareedo te 30 hor din jud jaange.",
+  securePayment: "Stripe naal mehfooz card payment.",
+  unlocked: "Khulla",
+  addDays: "30 din hor jodo",
+  included: "Tuhanu ki milda aa",
+  examQuestions: "Sawal",
+  examMinutes: "Minat",
+  examMaxErrors: "Allowed ghaltiyan",
+  examsPassed: "Pass hoye imtihan",
+  seenLabel: "Vekhe hoye sawal",
+  correctLabel: "Sahi jawab",
 };
 
 const ur: Messages = {
@@ -411,9 +497,32 @@ const ur: Messages = {
   accessUntil: "{date} تک اَن لاک",
   lessonNotReady: "یہ سبق لکھا جا رہا ہے۔ آپ سوالات کی مشق ابھی سے کر سکتے ہیں۔",
   lessonInItalian: "ابھی آپ کی زبان میں ترجمہ نہیں ہوا۔ یہ اطالوی سبق ہے۔",
-  italianVersion: "اطالوی ورژن",
   practiseChapter: "اس باب کی مشق کریں",
   videoLesson: "ویڈیو سبق",
+  noSigns: "اس لائسنس کے لیے سڑک کے نشانات کی تصاویر نہیں ہیں۔",
+  prices: "قیمتیں",
+  pricesSubtitle: "ایک لائسنس، ایک قیمت۔ ایک بار ادائیگی کریں اور 30 دن تک سب کچھ پڑھیں۔",
+  for30Days: "30 دن کے لیے",
+  passIncludes: [
+    "ہر باب کے لیے تھیوری کے اسباق",
+    "وزارت کے تمام سرکاری سوالات، باب وار",
+    "اصل امتحان کی طرح وقت والے لامحدود ماک امتحان",
+    "آپ کی غلطیاں محفوظ، دہرانے کے لیے",
+    "آپ کی زبان میں ترجمہ اور وضاحت",
+    "ایک اکاؤنٹ سے ایپ اور ویب",
+  ],
+  noSubscription: "ایک بار کی ادائیگی، سبسکرپشن نہیں: کچھ بھی خود سے تجدید نہیں ہوتا۔",
+  extendNote: "جب چاہیں دوبارہ خریدیں اور مزید 30 دن شامل ہو جائیں گے۔",
+  securePayment: "Stripe کے ذریعے محفوظ کارڈ ادائیگی۔",
+  unlocked: "کھلا ہوا",
+  addDays: "30 دن مزید شامل کریں",
+  included: "آپ کو کیا ملتا ہے",
+  examQuestions: "سوالات",
+  examMinutes: "منٹ",
+  examMaxErrors: "اجازت شدہ غلطیاں",
+  examsPassed: "پاس شدہ امتحان",
+  seenLabel: "دیکھے گئے سوالات",
+  correctLabel: "درست جوابات",
 };
 
 const hi: Messages = {
@@ -496,9 +605,32 @@ const hi: Messages = {
   accessUntil: "{date} तक अनलॉक",
   lessonNotReady: "यह पाठ लिखा जा रहा है। आप प्रश्नों का अभ्यास अभी से कर सकते हैं।",
   lessonInItalian: "अभी आपकी भाषा में अनुवाद नहीं हुआ है। यह इतालवी पाठ है।",
-  italianVersion: "इतालवी संस्करण",
   practiseChapter: "इस अध्याय का अभ्यास करें",
   videoLesson: "वीडियो पाठ",
+  noSigns: "इस लाइसेंस के लिए सड़क संकेतों की तस्वीरें नहीं हैं।",
+  prices: "कीमतें",
+  pricesSubtitle: "एक लाइसेंस, एक कीमत। एक बार भुगतान करें और 30 दिन तक सब कुछ पढ़ें।",
+  for30Days: "30 दिनों के लिए",
+  passIncludes: [
+    "हर अध्याय के लिए थ्योरी के पाठ",
+    "मंत्रालय के सभी आधिकारिक प्रश्न, अध्याय अनुसार",
+    "असली परीक्षा जैसे समय वाले असीमित मॉक टेस्ट",
+    "आपकी गलतियाँ सहेजी हुई, दोहराने के लिए",
+    "आपकी भाषा में अनुवाद और व्याख्या",
+    "एक अकाउंट से ऐप और वेब",
+  ],
+  noSubscription: "एक बार का भुगतान, सब्सक्रिप्शन नहीं: कुछ भी अपने आप रिन्यू नहीं होता।",
+  extendNote: "जब चाहें दोबारा खरीदें और 30 दिन और जुड़ जाएंगे।",
+  securePayment: "Stripe से सुरक्षित कार्ड भुगतान।",
+  unlocked: "अनलॉक",
+  addDays: "30 दिन और जोड़ें",
+  included: "आपको क्या मिलता है",
+  examQuestions: "प्रश्न",
+  examMinutes: "मिनट",
+  examMaxErrors: "अनुमत गलतियाँ",
+  examsPassed: "पास हुई परीक्षाएँ",
+  seenLabel: "देखे गए प्रश्न",
+  correctLabel: "सही उत्तर",
 };
 
 const ps: Messages = {
@@ -581,9 +713,32 @@ const ps: Messages = {
   accessUntil: "تر {date} پورې خلاص",
   lessonNotReady: "دا لوست لیکل کېږي. تاسو لا دمخه د پوښتنو تمرین کولی شئ.",
   lessonInItalian: "لا ستاسو په ژبه نه دی ژباړل شوی. دا ایټالوي لوست دی.",
-  italianVersion: "ایټالوي نسخه",
   practiseChapter: "د دې فصل تمرین وکړئ",
   videoLesson: "ویډیو لوست",
+  noSigns: "د دې جواز لپاره د سړک د نښو انځورونه نشته.",
+  prices: "بیې",
+  pricesSubtitle: "یو جواز، یوه بیه. یو ځل پیسې ورکړئ او ۳۰ ورځې هر څه ولولئ.",
+  for30Days: "د ۳۰ ورځو لپاره",
+  passIncludes: [
+    "د هر څپرکي لپاره د تیوري لوستونه",
+    "د وزارت ټولې رسمي پوښتنې، څپرکي په څپرکي",
+    "د اصلي ازموینې په څېر وخت لرونکې بې‌شمېره ازمېښتي ازموینې",
+    "ستاسو تېروتنې خوندي، د بیا کتنې لپاره",
+    "ستاسو په ژبه ژباړه او تشریح",
+    "په یوه حساب اپ او ویب",
+  ],
+  noSubscription: "یو ځلې تادیه، ګډون نه دی: هېڅ شی پخپله نه تجدیدېږي.",
+  extendNote: "هر وخت چې وغواړئ بیا یې واخلئ او ۳۰ نورې ورځې زیاتېږي.",
+  securePayment: "د Stripe له لارې خوندي کارت تادیه.",
+  unlocked: "خلاص",
+  addDays: "۳۰ نورې ورځې زیاتې کړئ",
+  included: "تاسو ته څه درکول کېږي",
+  examQuestions: "پوښتنې",
+  examMinutes: "دقیقې",
+  examMaxErrors: "اجازه لرونکې تېروتنې",
+  examsPassed: "بریالۍ ازموینې",
+  seenLabel: "لیدل شوې پوښتنې",
+  correctLabel: "سم ځوابونه",
 };
 
 export const MESSAGES: Record<Locale, Messages> = { it, en, pa, ur, hi, ps };

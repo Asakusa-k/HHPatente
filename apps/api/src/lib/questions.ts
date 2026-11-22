@@ -4,6 +4,7 @@ import { alias } from "drizzle-orm/pg-core";
 import type { Db } from "../db/client";
 import {
   chapterLicences,
+  chapters,
   chapterTranslations,
   questions,
   questionTranslations,
@@ -100,6 +101,7 @@ export async function listChapters(
   return db
     .select({
       id: chapterLicences.chapterId,
+      slug: chapters.slug,
       licence: chapterLicences.licence,
       position: chapterLicences.position,
       titleIt: titleIt.title,
@@ -107,6 +109,7 @@ export async function listChapters(
       questionCount: sql<number>`count(${questions.id})::int`,
     })
     .from(chapterLicences)
+    .innerJoin(chapters, eq(chapters.id, chapterLicences.chapterId))
     .innerJoin(
       titleIt,
       and(eq(titleIt.chapterId, chapterLicences.chapterId), eq(titleIt.locale, "it")),
@@ -125,6 +128,7 @@ export async function listChapters(
     .where(eq(chapterLicences.licence, licence))
     .groupBy(
       chapterLicences.chapterId,
+      chapters.slug,
       chapterLicences.licence,
       chapterLicences.position,
       titleIt.title,

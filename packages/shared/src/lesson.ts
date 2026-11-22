@@ -13,6 +13,8 @@ export const lessonSchema = z.object({
   chapterId: z.number().int(),
   licence: licenceCategorySchema,
   position: z.number().int().positive(),
+  /** Stable key, e.g. "official-b-02" (see CHAPTER_INFO). */
+  slug: z.string(),
   titleIt: z.string(),
   /** Chapter title in the requested locale; null when not translated yet. */
   title: z.string().nullable(),

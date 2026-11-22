@@ -12,6 +12,8 @@ export const chapterSchema = z.object({
   licence: licenceCategorySchema,
   /** Chapter number within this licence's syllabus. */
   position: z.number().int().positive(),
+  /** Stable key, e.g. "official-b-02" (see CHAPTER_INFO). */
+  slug: z.string(),
   /** Official Italian title. */
   titleIt: z.string(),
   /** Title in the requested locale; null when not translated yet. */
@@ -124,6 +126,8 @@ export const progressSchema = z.object({
     z.object({
       chapterId: z.number().int(),
       position: z.number().int(),
+      /** Stable key, e.g. "official-b-02" (see CHAPTER_INFO). */
+      slug: z.string(),
       titleIt: z.string(),
       title: z.string().nullable(),
       total: z.number().int(),

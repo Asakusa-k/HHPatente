@@ -7,6 +7,7 @@ const PAGES = [
   "",
   ...OFFERED_LICENCES.map((c) => `/patente/${LICENCE_SLUGS[c]}`),
   "/app",
+  "/prices",
   "/books",
   "/italian-a2",
   "/contact",

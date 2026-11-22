@@ -4,11 +4,11 @@ H&H Patente's own Contabo VPS: **169.58.127.143** (Ubuntu 24.04, 4 vCPU, 8 GB). 
 only: `ssh root@169.58.127.143`. Firewall (ufw) allows 22, 80 and 443; security updates install
 automatically.
 
-| Address                     | What                                   |
-| --------------------------- | -------------------------------------- |
-| https://api.hhpatente.com   | API (`apps/api`)                       |
-| https://app.hhpatente.com   | Web dashboard (`apps/dashboard`, static) |
-| https://hhpatente.com       | Website, still on Hostinger (see CLAUDE.md) |
+| Address                   | What                                        |
+| ------------------------- | ------------------------------------------- |
+| https://api.hhpatente.com | API (`apps/api`)                            |
+| https://app.hhpatente.com | Web dashboard (`apps/dashboard`, static)    |
+| https://hhpatente.com     | Website, still on Hostinger (see CLAUDE.md) |
 
 DNS lives at Hostinger (`hostinger dns records list hhpatente.com`).
 
@@ -40,10 +40,12 @@ ssh root@169.58.127.143 'cd /opt/hhpatente/deploy && docker compose build api \
   && docker compose run --rm -T api node --import tsx src/db/migrate.ts \
   && docker compose up -d api'
 
-# 3. Dashboard: build against the live API and upload
-VITE_API_URL=https://api.hhpatente.com pnpm --filter @hhpatente/dashboard build
-rsync -az --delete apps/dashboard/build/client/ root@169.58.127.143:/opt/hhpatente/deploy/dashboard/
+# 3. Dashboard: build against the live API, pre-compress and upload (safe order)
+sh deploy/deploy-dashboard.sh
 ```
+
+Old hashed files pile up in `deploy/dashboard/static`; clearing files older than a month now and
+then is safe (`find /opt/hhpatente/deploy/dashboard/static -mtime +30 -delete`).
 
 Other one-off jobs run the same way, e.g. lessons:
 `docker compose run --rm -T api node --import tsx src/import/lessons.ts`, or making an admin:

@@ -12,6 +12,7 @@ export default [
     route("mistakes", "routes/mistakes.tsx"),
     route("signs", "routes/signs.tsx"),
     route("progress", "routes/progress.tsx"),
+    route("prices", "routes/prices.tsx"),
     route("settings", "routes/settings.tsx"),
     route("admin", "routes/admin/overview.tsx"),
     route("admin/translations", "routes/admin/translations.tsx"),

@@ -5,6 +5,8 @@
   --font-sans:
     "Inter", ui-sans-serif, system-ui, sans-serif, "Noto Nastaliq Urdu", "Noto Sans Devanagari",
     "Apple Color Emoji", "Segoe UI Emoji";
+  /* Figures (scores, timers, prices): condensed like the lettering on Italian road signs. */
+  --font-display: "Barlow Semi Condensed", "Inter", ui-sans-serif, system-ui, sans-serif;
   --color-navy: #0f2743;
   --color-navy-light: #1f4a7a;
   --color-brand-green: #009246;
