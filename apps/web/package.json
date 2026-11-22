@@ -6,8 +6,8 @@
   "scripts": {
     "dev": "react-router dev",
     "build": "react-router build",
-    "start": "react-router-serve ./build/server/index.js",
-    "typecheck": "react-router typegen && tsc"
+    "typecheck": "react-router typegen && tsc",
+    "build:hostinger": "VITE_SITE_URL=https://hhpatente.com VITE_DASHBOARD_URL=https://app.hhpatente.com react-router build"
   },
   "dependencies": {
     "@hhpatente/shared": "workspace:*",

@@ -11,6 +11,21 @@ export const licenceCategorySchema = z.enum(LICENCE_CATEGORIES);
 
 export type LicenceCategory = z.infer<typeof licenceCategorySchema>;
 
+/**
+ * Licences learners can pick in the website, dashboard and app. AM and D are not offered for
+ * now; their content stays in the database so they can come back by adding them here.
+ */
+export const OFFERED_LICENCES = [
+  "B",
+  "C",
+  "CQC_MERCI",
+  "CQC_PERSONE",
+] as const satisfies readonly LicenceCategory[];
+
+export function isOfferedLicence(licence: LicenceCategory): boolean {
+  return (OFFERED_LICENCES as readonly LicenceCategory[]).includes(licence);
+}
+
 export interface ExamRules {
   questionCount: number;
   durationMinutes: number;
@@ -35,3 +50,12 @@ export const EXAM_RULES = {
 export function isExamPassed(category: LicenceCategory, errorCount: number): boolean {
   return errorCount <= EXAM_RULES[category].maxErrors;
 }
+
+/**
+ * How many exam questions each chapter contributes, by chapter position in the syllabus.
+ * B: from the Ministry's "scheda di sintesi" (MIT circular 19281/2024), sums to 30.
+ * Licences without an official table get a proportional draw (see the API's exam generator).
+ */
+export const EXAM_CHAPTER_QUOTAS: Partial<Record<LicenceCategory, readonly number[]>> = {
+  B: [1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 2, 1, 1, 1, 1, 2, 1, 1, 1],
+};

@@ -1,6 +1,7 @@
 import {
   type Chapter,
   EXAM_RULES,
+  examSchema,
   healthResponseSchema,
   meSchema,
   type QuizQuestion,
@@ -11,9 +12,12 @@ import { chapterLicences, chapters, chapterTranslations, questions } from "./db/
 import { createTestApp } from "./test/test-app";
 
 let ctx: Awaited<ReturnType<typeof createTestApp>>;
+/** A learner with every licence unlocked. */
+let paid: Awaited<ReturnType<typeof ctx.learner>>;
 
 beforeAll(async () => {
   ctx = await createTestApp();
+  paid = await ctx.learner("content@example.com");
 });
 
 afterAll(async () => {
@@ -66,9 +70,7 @@ describe("content", () => {
     const [chapter] = (await request(ctx.app).get("/v1/licences/B/chapters?locale=ps"))
       .body as Chapter[];
     expect(chapter?.title).toBe("عمومي تعریفونه او د سړک د کارولو دندې");
-    const res = await request(ctx.app).get(
-      `/v1/licences/B/chapters/${chapter?.id}/questions?locale=ps`,
-    );
+    const res = await paid.get(`/v1/licences/B/chapters/${chapter?.id}/questions?locale=ps`);
     expect((res.body as QuizQuestion[])[1]?.translation).toBe(
       "بانکینا (banchina) د کیرېج وې برخه ده.",
     );
@@ -86,14 +88,14 @@ describe("content", () => {
 
   it("returns a chapter's questions with the translation in the requested locale", async () => {
     const [chapter] = (await request(ctx.app).get("/v1/licences/B/chapters")).body as Chapter[];
-    const res = await request(ctx.app)
+    const res = await paid
       .get(`/v1/licences/B/chapters/${chapter?.id}/questions?locale=pa`)
       .expect(200);
     const questions = res.body as QuizQuestion[];
     expect(questions).toHaveLength(2);
     expect(questions[0]).toMatchObject({
       textIt: "La carreggiata è la parte della strada destinata allo scorrimento dei veicoli.",
-      translation: "ਕੈਰਿਜਵੇ (carreggiata) ਸੜਕ ਦਾ ਉਹ ਹਿੱਸਾ ਹੈ ਜੋ ਵਾਹਨਾਂ ਦੇ ਚੱਲਣ ਲਈ ਬਣਿਆ ਹੈ।",
+      translation: "Carreggiata sadak da oh hissa aa jo gaddiyan de chalan layi baneya aa.",
       answer: true,
     });
     expect(questions[1]?.answer).toBe(false);
@@ -101,17 +103,30 @@ describe("content", () => {
 
   it("returns 404 for a chapter outside the licence's syllabus", async () => {
     const [chapter] = (await request(ctx.app).get("/v1/licences/B/chapters")).body as Chapter[];
-    await request(ctx.app).get(`/v1/licences/D/chapters/${chapter?.id}/questions`).expect(404);
+    await paid.get(`/v1/licences/D/chapters/${chapter?.id}/questions`).expect(404);
   });
 
   it("uses the Italian explanation and no translation for locale=it", async () => {
     const [chapter] = (await request(ctx.app).get("/v1/licences/B/chapters")).body as Chapter[];
-    const res = await request(ctx.app).get(
-      `/v1/licences/B/chapters/${chapter?.id}/questions?locale=it`,
-    );
+    const res = await paid.get(`/v1/licences/B/chapters/${chapter?.id}/questions?locale=it`);
     const [first] = res.body as QuizQuestion[];
     expect(first?.translation).toBeNull();
     expect(first?.explanation).toBe("Il Codice della Strada definisce così la carreggiata.");
+  });
+});
+
+describe("mock exam", () => {
+  it("draws a B exam from the chapters, with the official rules", async () => {
+    const res = await paid.get("/v1/licences/B/exam?locale=ur").expect(200);
+    const exam = examSchema.parse(res.body);
+    expect(exam).toMatchObject({ licence: "B", ...EXAM_RULES.B });
+    // The test database has one B chapter with 2 questions, so the draw is capped at 2.
+    expect(exam.questions).toHaveLength(2);
+    expect(exam.questions[0]?.translation).toBeTruthy();
+  });
+
+  it("returns 404 when a licence has no content", async () => {
+    await paid.get("/v1/licences/AM/exam").expect(404);
   });
 });
 
@@ -144,7 +159,7 @@ describe("C/D chapters with licence-specific questions", () => {
   ])("licence %s sees only its own and shared questions", async (licence, expected) => {
     const list = await request(ctx.app).get(`/v1/licences/${licence}/chapters`).expect(200);
     expect((list.body as Chapter[])[0]?.questionCount).toBe(2);
-    const res = await request(ctx.app)
+    const res = await paid
       .get(`/v1/licences/${licence}/chapters/${chapterId}/questions`)
       .expect(200);
     expect((res.body as QuizQuestion[]).map((q) => q.textIt)).toEqual(expected);

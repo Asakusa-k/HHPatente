@@ -214,9 +214,11 @@ async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes("--dry-run");
   const only = args.find((a) => a.startsWith("--only="))?.slice("--only=".length);
-  // Inactive sources first, so a source being switched off releases its syllabus positions.
+  // Inactive sources first, so a source being switched off releases its syllabus positions;
+  // lists that borrow images from another source last, once that source is in the database.
+  const order = (s: OfficialSource) => (s.figuresFrom ? 2 : s.active ? 1 : 0);
   const sources = OFFICIAL_SOURCES.filter((s) => !only || s.key === only).sort(
-    (a, b) => Number(a.active) - Number(b.active),
+    (a, b) => order(a) - order(b),
   );
   if (sources.length === 0) throw new Error(`Unknown source: ${only}`);
 

@@ -1,0 +1,13 @@
+# H&H Patente static site on Hostinger (Apache/LiteSpeed).
+ErrorDocument 404 /en/404/index.html
+
+# Pre-rendered page data for in-site navigation.
+AddType application/json .data
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Always HTTPS, and no "www".
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^ https://hhpatente.com%{REQUEST_URI} [L,R=301]
+</IfModule>

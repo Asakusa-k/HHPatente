@@ -43,6 +43,12 @@ const envSchema = z.object({
   APPLE_PRIVATE_KEY: optional,
   /** iOS bundle identifier, needed for native Sign in with Apple. */
   APPLE_APP_BUNDLE_IDENTIFIER: optional,
+
+  /**
+   * Authorization header value RevenueCat sends with webhooks (RevenueCat dashboard >
+   * Integrations > Webhooks). Purchases are not recorded until it is set.
+   */
+  REVENUECAT_WEBHOOK_AUTH: optional,
 });
 
 export type Env = z.infer<typeof envSchema>;

@@ -1,3 +1,4 @@
+import { isRtl } from "@hhpatente/shared";
 import {
   isRouteErrorResponse,
   Links,
@@ -5,9 +6,10 @@ import {
   Outlet,
   Scripts,
   ScrollRestoration,
+  useParams,
 } from "react-router";
-
 import type { Route } from "./+types/root";
+import { localeFromParam } from "./lib/site";
 import "./app.css";
 
 export const links: Route.LinksFunction = () => [
@@ -24,11 +26,13 @@ export const links: Route.LinksFunction = () => [
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
+  const locale = localeFromParam(useParams().lang) ?? "en";
   return (
-    <html lang="it">
+    <html lang={locale} dir={isRtl(locale) ? "rtl" : "ltr"}>
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="/logo-mark.svg" type="image/svg+xml" />
         <Meta />
         <Links />
       </head>

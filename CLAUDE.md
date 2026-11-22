@@ -4,7 +4,7 @@ A learning platform for the Italian driving licence theory exam (patente B): a p
 dashboard, iOS/Android apps and one API. Code, comments and docs are in English.
 
 **Languages:** the audience is mainly South Asian and Afghan learners in Italy. The app supports
-six languages: **Italian, English, Punjabi (Gurmukhi), Urdu, Hindi (Devanagari) and Pashto**. Urdu
+six languages: **Italian, English, Punjabi (Roman letters, as Pakistani learners write it), Urdu, Hindi (Devanagari) and Pashto**. Urdu
 and Pashto are written right-to-left (`isRtl()` in `@hhpatente/shared`). Exam questions are always
 shown in Italian (that is how the real exam is set), with the translation and explanation in the
 learner's chosen language. Every UI string exists in all six. Never hard-code user-facing text in
@@ -15,15 +15,15 @@ one language, and build layouts that work right-to-left. New locales are appende
 
 pnpm workspace + Turborepo. Package names use the `@hhpatente/` scope.
 
-| Path                | Package                | What it is                                                                                       |
-| ------------------- | ---------------------- | ------------------------------------------------------------------------------------------------ |
-| `apps/api`          | `@hhpatente/api`       | Express 5 REST API (TypeScript, Zod, pino). Port 4000.                                           |
-| `apps/web`          | `@hhpatente/web`       | Public website. React Router framework mode with SSR (SEO). Port 5173.                           |
-| `apps/dashboard`    | `@hhpatente/dashboard` | Logged-in dashboard. React Router framework mode, SPA (`ssr: false`), TanStack Query. Port 5174. |
-| `apps/mobile`       | `@hhpatente/mobile`    | Expo SDK 58 app with Expo Router. Read `apps/mobile/CLAUDE.md` before touching it.               |
-| `packages/shared`   | `@hhpatente/shared`    | Zod schemas, inferred types and domain rules (e.g. `EXAM_RULES`) used by every app.              |
-| `packages/tsconfig` | `@hhpatente/tsconfig`  | Shared tsconfig presets (`base`, `node`, `react-router`).                                        |
-| `brand`             | —                      | Logo (SVG/PNG, navy + white), app icons, brand colours. See `brand/README.md`.                   |
+| Path                | Package                | What it is                                                                                               |
+| ------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------- |
+| `apps/api`          | `@hhpatente/api`       | Express 5 REST API (TypeScript, Zod, pino). Port 4000.                                                   |
+| `apps/web`          | `@hhpatente/web`       | Public website, informational only (no quizzes). React Router framework mode with SSR. Port 5173.        |
+| `apps/dashboard`    | `@hhpatente/dashboard` | Web dashboard: same features as the mobile app, plus admin. React Router SPA, TanStack Query. Port 5174. |
+| `apps/mobile`       | `@hhpatente/mobile`    | Expo SDK 58 app with Expo Router. Read `apps/mobile/CLAUDE.md` before touching it.                       |
+| `packages/shared`   | `@hhpatente/shared`    | Zod schemas, inferred types and domain rules (e.g. `EXAM_RULES`) used by every app.                      |
+| `packages/tsconfig` | `@hhpatente/tsconfig`  | Shared tsconfig presets (`base`, `node`, `react-router`).                                                |
+| `brand`             | —                      | Logo (SVG/PNG, navy + white), app icons, brand colours. See `brand/README.md`.                           |
 
 ## Commands (run from the repo root)
 
@@ -83,6 +83,10 @@ Add a dependency to one package: `pnpm --filter @hhpatente/web add <pkg>`. For t
   turns on only when its env vars are set), Expo plugin for the mobile app. Routes live under
   `/api/auth/*`, mounted before `express.json()`. Protect API routes with `requireAuth(auth)` and
   read the user with `getSession(res)`. `role` (student/admin) cannot be set by clients.
+- **Progress API** (`src/routes/progress.ts`, sign-in required): `POST /v1/sessions` starts a quiz,
+  `PUT /v1/sessions/:id/answers/:questionId` records an answer (scored on the server),
+  `POST /v1/sessions/:id/finish` closes it (unanswered = mistakes; `passed` for exams), and
+  `GET /v1/licences/:licence/mistakes` lists questions whose latest answer was wrong.
   After changing auth options, run `pnpm --filter @hhpatente/api auth:generate` and merge the
   output (`.auth-schema.generated.ts`) into `schema/auth.ts` by hand.
 - **Tests** run the real migrations on an in-memory PGlite database (`src/test/test-app.ts`), so
@@ -103,13 +107,47 @@ Add a dependency to one package: `pnpm --filter @hhpatente/web add <pkg>`. For t
 - Never copy content, media, translations or artwork from other apps (e.g. the PBK reference app);
   only the Ministry's official lists and our own material go into the database.
 
+## Website vs apps
+
+The website (`apps/web`) only informs, like the reference site: licences, exam rules, the
+official chapter list, FAQ, the Italian A2 test (for the long-term EU residence permit; our A2
+course is planned for the apps), books, contact. It has no quizzes or practice. Every "study" button
+points to the apps (store links `VITE_APP_STORE_URL` / `VITE_PLAY_STORE_URL`, "coming soon"
+until set) or the web dashboard (`VITE_DASHBOARD_URL`). The mobile app and the web dashboard do
+the same thing with one account; a learner feature added to one belongs in the other too.
+
+**Publishing the website:** it is a static site on Hostinger (hhpatente.com). With the local
+API running (pages read chapter lists and counts at build time), run
+`pnpm --filter @hhpatente/web build:hostinger`, then from `apps/web`:
+`hostinger up build/client --domain hhpatente.com --dry-run`, check, and run it without
+`--dry-run`. The Hostinger CLI is installed with Homebrew; sign in with `hostinger auth login`.
+Each upload replaces all files on the site.
+
+## Paid access and lessons
+
+- Study content is paid **per licence, 30 days per purchase**, through RevenueCat (web, App
+  Store, Google Play); see `docs/payments.md`. Our API keeps access in `licence_access` (from the
+  RevenueCat webhook or an admin) and locks content with `requireLicence` (402 `locked`). The
+  chapter list (`/v1/licences/:l/chapters`) and `/v1/stats` stay public for the website.
+- Theory lessons live in `chapter_lessons` (per chapter and locale, Italian included; text in the
+  Markdown subset parsed by `parseLesson` in `@hhpatente/shared`, plus an optional video URL).
+  Admins edit them in the dashboard (Translations → Lesson). Lesson drafts need review by the
+  instructor before learners rely on them.
+
 ## Plans
+
+- `docs/deploy.md`: the production server (169.58.127.143: API at api.hhpatente.com, dashboard at
+  app.hhpatente.com, Docker + Caddy), how to deploy changes, backups.
+
+- `docs/payments.md`: how unlocking works and the RevenueCat/store setup checklist.
 
 - `docs/website-plan.md`: website sections, pages and build order (proposal).
 
 ## Domain notes
 
-- Licences covered: **AM, B (A uses the same exam), C, D and CQC (merci / persone)**. Each theory
+- Licences in the data: **AM, B (A uses the same exam), C, D and CQC (merci / persone)**. Learners
+  are only offered **B, C and CQC** (`OFFERED_LICENCES` in `exam.ts`, since 2026-11-22); AM and D
+  content stays in the database. Use `OFFERED_LICENCES` for anything a learner sees. Each theory
   exam is a timed true/false (vero/falso) quiz; questions, time and allowed errors per licence are
   in `EXAM_RULES` in `packages/shared/src/exam.ts`. Always key logic by `LicenceCategory`, never
   assume Patente B.

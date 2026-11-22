@@ -29,6 +29,23 @@ Lint with `pnpm lint` from the repo root (Biome; there is no ESLint). Run lint a
 - Metro is configured for the monorepo automatically. Do not add a custom `metro.config.js` with `watchFolders`/`nodeModulesPaths`.
 - Shared types, Zod schemas and domain rules come from `@hhpatente/shared`. Don't duplicate them here.
 
+## App structure
+
+- Screens in `src/app/` (one Stack, no tab bar: home grid → sections, like the PBK reference app).
+  Each screen draws its own `AppHeader` (navy gradient) inside a `Screen` wrapper.
+- `src/lib/prefs.tsx`: learner's language and licence, saved on the device (AsyncStorage).
+- `src/lib/i18n.ts`: `useI18n()` gives `t` (learner's language), `it` (Italian labels, shown as the
+  main label since the exam is in Italian), `rtl` and `showSubtitle`. All UI text comes from
+  `MESSAGES` in `@hhpatente/shared`; never hard-code strings.
+- `src/lib/api.ts`: TanStack Query hooks for chapters, questions, mock exams and mistakes;
+  `apiFetch` attaches the session cookie. `useRecorder` saves answers to the learner's account
+  (no-op when signed out, never blocks the quiz).
+- `src/lib/auth.ts`: Better Auth Expo client (session in SecureStore); `useAuth()` for the user.
+- **Right-to-left:** `Screen` sets `direction: "rtl"` for Urdu and Pashto, which mirrors layout and
+  also `textAlign: "left"`. Wrap Italian exam text and numbers like "1 / 30" in `<Ltr>`.
+- Testing on the phone over USB: `adb reverse tcp:8081 tcp:8081 && adb reverse tcp:4000 tcp:4000`,
+  then open `exp://127.0.0.1:8081` in Expo Go (keeps `EXPO_PUBLIC_API_URL=http://localhost:4000`).
+
 ## Navigation & Routing
 
 - Use **Expo Router** for all navigation. Routes live in `src/app/` — every file there is a screen, `_layout.tsx` files define navigators. Keep non-route code (components, hooks, utils) outside `src/app/`.

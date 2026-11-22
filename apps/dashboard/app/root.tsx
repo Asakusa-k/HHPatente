@@ -9,6 +9,7 @@ import {
   ScrollRestoration,
 } from "react-router";
 import type { Route } from "./+types/root";
+import { PrefsProvider } from "./lib/prefs";
 import "./app.css";
 
 export const links: Route.LinksFunction = () => [
@@ -46,7 +47,9 @@ export default function App() {
   const [queryClient] = useState(() => new QueryClient());
   return (
     <QueryClientProvider client={queryClient}>
-      <Outlet />
+      <PrefsProvider>
+        <Outlet />
+      </PrefsProvider>
     </QueryClientProvider>
   );
 }

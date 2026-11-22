@@ -18,7 +18,7 @@ const SAMPLE = {
   titles: {
     it: "Definizioni generali e doveri nell'uso della strada",
     en: "General definitions and duties when using the road",
-    pa: "ਆਮ ਪਰਿਭਾਸ਼ਾਵਾਂ ਅਤੇ ਸੜਕ ਵਰਤਣ ਦੇ ਫ਼ਰਜ਼",
+    pa: "Aam definitions te sadak vartan de farz",
     ur: "عمومی تعریفیں اور سڑک کے استعمال کے فرائض",
     hi: "सामान्य परिभाषाएँ और सड़क उपयोग के कर्तव्य",
     ps: "عمومي تعریفونه او د سړک د کارولو دندې",
@@ -35,7 +35,7 @@ const SAMPLE = {
           explanation: "This is how the Highway Code defines the carriageway (carreggiata).",
         },
         pa: {
-          text: "ਕੈਰਿਜਵੇ (carreggiata) ਸੜਕ ਦਾ ਉਹ ਹਿੱਸਾ ਹੈ ਜੋ ਵਾਹਨਾਂ ਦੇ ਚੱਲਣ ਲਈ ਬਣਿਆ ਹੈ।",
+          text: "Carreggiata sadak da oh hissa aa jo gaddiyan de chalan layi baneya aa.",
           explanation: null,
         },
         ur: {
@@ -62,7 +62,7 @@ const SAMPLE = {
           text: "The hard shoulder (banchina) is part of the carriageway.",
           explanation: "The hard shoulder is the part of the road outside the carriageway.",
         },
-        pa: { text: "ਬਾਂਕੀਨਾ (banchina) ਕੈਰਿਜਵੇ ਦਾ ਹਿੱਸਾ ਹੈ।", explanation: null },
+        pa: { text: "Banchina carreggiata da hissa aa.", explanation: null },
         ur: { text: "بانکینا (banchina) کیرج وے کا حصہ ہے۔", explanation: null },
         hi: { text: "बैंकीना (banchina) कैरिजवे का हिस्सा है।", explanation: null },
         ps: { text: "بانکینا (banchina) د کیرېج وې برخه ده.", explanation: null },

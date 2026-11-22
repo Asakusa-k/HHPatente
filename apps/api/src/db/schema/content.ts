@@ -64,6 +64,26 @@ export const chapterTranslations = pgTable(
   (t) => [primaryKey({ columns: [t.chapterId, t.locale] })],
 );
 
+/**
+ * Reading material of a chapter in one locale (Italian included): lesson text and an optional
+ * video. Chapters shared by several licences (C/D, CQC) share their lessons.
+ */
+export const chapterLessons = pgTable(
+  "chapter_lessons",
+  {
+    chapterId: bigint({ mode: "number" })
+      .notNull()
+      .references(() => chapters.id, { onDelete: "cascade" }),
+    locale: localeEnum().notNull(),
+    /** Markdown subset, see LESSON_MAX_LENGTH in @hhpatente/shared. */
+    body: text(),
+    /** https URL of the chapter's video lesson in this language. */
+    videoUrl: text(),
+    ...timestamps,
+  },
+  (t) => [primaryKey({ columns: [t.chapterId, t.locale] })],
+);
+
 /** A true/false exam statement. The Italian text is the official exam wording. */
 export const questions = pgTable(
   "questions",

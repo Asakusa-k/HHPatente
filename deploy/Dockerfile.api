@@ -1,0 +1,21 @@
+# API image. Built from the repo root: docker compose -f deploy/docker-compose.yml build
+# Keeps dev dependencies so the same image can run migrations and content imports (tsx).
+FROM node:24-slim
+
+RUN apt-get update \
+  && apt-get install -y --no-install-recommends poppler-utils ca-certificates \
+  && rm -rf /var/lib/apt/lists/* \
+  && corepack enable
+
+WORKDIR /app
+COPY pnpm-lock.yaml pnpm-workspace.yaml package.json ./
+COPY packages ./packages
+COPY apps/api ./apps/api
+RUN pnpm install --frozen-lockfile --filter @hhpatente/api... \
+  && pnpm --filter @hhpatente/api build
+
+WORKDIR /app/apps/api
+ENV NODE_ENV=production
+EXPOSE 4000
+USER node
+CMD ["node", "dist/index.mjs"]

@@ -42,3 +42,11 @@ graphify-out/
 
 # API media and cached official PDFs (regenerate with pnpm content:import)
 apps/api/storage/
+
+# Third-party reference material (competitor screenshots): never commit
+reference/
+
+# server deploy (secrets and data stay on the server)
+deploy/api.env
+deploy/storage/
+deploy/dashboard/

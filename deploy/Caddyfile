@@ -1,0 +1,14 @@
+# Caddy gets and renews the HTTPS certificates itself.
+api.hhpatente.com {
+	encode zstd gzip
+	reverse_proxy api:4000
+}
+
+app.hhpatente.com {
+	encode zstd gzip
+	root * /srv/dashboard
+	# Single-page app: unknown paths load index.html.
+	try_files {path} /index.html
+	header /assets/* Cache-Control "public, max-age=31536000, immutable"
+	file_server
+}

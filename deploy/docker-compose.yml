@@ -1,0 +1,59 @@
+# Production stack on the H&H Patente server (169.58.127.143), in /opt/hhpatente.
+# Postgres and the API are only reachable inside this network; Caddy serves HTTPS.
+name: hhpatente
+
+services:
+  postgres:
+    image: postgres:18-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: hhpatente
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set in .env}
+      POSTGRES_DB: hhpatente
+    volumes:
+      - postgres-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hhpatente -d hhpatente"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    mem_limit: 1g
+
+  api:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.api
+    image: hhpatente-api
+    restart: unless-stopped
+    env_file: api.env
+    environment:
+      DATABASE_URL: postgres://hhpatente:${POSTGRES_PASSWORD}@postgres:5432/hhpatente
+      PORT: 4000
+    volumes:
+      # Question images (storage/media) and the cached Ministry PDFs (storage/official).
+      - ./storage:/app/apps/api/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+    mem_limit: 768m
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./dashboard:/srv/dashboard:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - api
+    mem_limit: 256m
+
+volumes:
+  postgres-data:
+  caddy-data:
+  caddy-config:

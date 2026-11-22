@@ -1,3 +1,4 @@
+import { QUIZ_MODES } from "@hhpatente/shared";
 import { sql } from "drizzle-orm";
 import {
   bigint,
@@ -14,9 +15,7 @@ import {
 import { users } from "./auth";
 import { chapters, licenceEnum, questions } from "./content";
 
-export const QUIZ_MODES = ["exam", "chapter", "practice", "mistakes"] as const;
-
-/** exam = timed simulation with EXAM_RULES; chapter = one chapter; practice = mixed; mistakes = review errors. */
+/** Values and meaning: QUIZ_MODES in @hhpatente/shared. */
 export const quizModeEnum = pgEnum("quiz_mode", QUIZ_MODES);
 
 /** One sitting of a quiz by a learner. */

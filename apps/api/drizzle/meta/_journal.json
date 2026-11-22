@@ -29,6 +29,13 @@
       "when": 1794506242292,
       "tag": "0003_add_pashto",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1794817224019,
+      "tag": "0004_lessons_and_access",
+      "breakpoints": true
     }
   ]
 }

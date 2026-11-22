@@ -14,12 +14,14 @@
     "db:seed": "node --env-file-if-exists=.env --import tsx src/db/seed.ts",
     "db:studio": "drizzle-kit studio",
     "auth:generate": "pnpm dlx auth@latest generate --config auth.cli.ts --output .auth-schema.generated.ts -y",
-    "content:import": "node --env-file-if-exists=.env --import tsx src/import/official/run.ts"
+    "content:import": "node --env-file-if-exists=.env --import tsx src/import/official/run.ts",
+    "content:lessons": "node --env-file-if-exists=.env --import tsx src/import/lessons.ts",
+    "make-admin": "node --env-file-if-exists=.env --import tsx src/scripts/make-admin.ts"
   },
   "dependencies": {
-    "@better-auth/expo": "^1.7.22",
+    "@better-auth/expo": "catalog:",
     "@hhpatente/shared": "workspace:*",
-    "better-auth": "^1.7.22",
+    "better-auth": "catalog:",
     "cors": "^2.8.6",
     "drizzle-orm": "^0.45.4",
     "express": "^5.3.0",

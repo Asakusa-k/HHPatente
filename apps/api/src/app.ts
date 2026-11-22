@@ -9,17 +9,26 @@ import { env } from "./env";
 import type { Auth } from "./lib/auth";
 import { logger } from "./lib/logger";
 import { errorHandler, notFound } from "./middleware/error-handler";
+import { adminRouter } from "./routes/admin";
 import { contentRouter } from "./routes/content";
 import { examRouter } from "./routes/exam";
 import { healthRouter } from "./routes/health";
 import { meRouter } from "./routes/me";
+import { progressRouter } from "./routes/progress";
+import { revenuecatWebhookRouter } from "./routes/revenuecat-webhook";
 
 export interface AppDeps {
   db: Db;
   auth: Auth;
+  /** Overrides REVENUECAT_WEBHOOK_AUTH (tests). */
+  revenuecatWebhookAuth?: string;
 }
 
-export function createApp({ db, auth }: AppDeps) {
+export function createApp({
+  db,
+  auth,
+  revenuecatWebhookAuth = env.REVENUECAT_WEBHOOK_AUTH,
+}: AppDeps) {
   const app = express();
 
   app.disable("x-powered-by");
@@ -42,8 +51,11 @@ export function createApp({ db, auth }: AppDeps) {
 
   app.use("/health", healthRouter);
   app.use("/v1/exam", examRouter);
-  app.use("/v1/me", meRouter(auth));
-  app.use("/v1", contentRouter(db));
+  app.use("/v1/me", meRouter(db, auth));
+  app.use("/v1/webhooks/revenuecat", revenuecatWebhookRouter(db, revenuecatWebhookAuth));
+  app.use("/v1", adminRouter(db, auth));
+  app.use("/v1", contentRouter(db, auth));
+  app.use("/v1", progressRouter(db, auth));
 
   app.use(notFound);
   app.use(errorHandler);

@@ -3,7 +3,7 @@ import { z } from "zod";
 /**
  * Languages H&H Patente is available in. Exam questions are always shown in Italian ("it");
  * the other locales hold translations and explanations.
- * Codes are ISO 639-1: pa = Punjabi (Gurmukhi), ur = Urdu, hi = Hindi, ps = Pashto.
+ * Codes are ISO 639-1: pa = Punjabi (written in Roman letters, as Pakistani learners type it), ur = Urdu, hi = Hindi, ps = Pashto.
  * New locales go at the end: the order is mirrored by a Postgres enum.
  */
 export const LOCALES = ["it", "en", "pa", "ur", "hi", "ps"] as const;
@@ -29,7 +29,7 @@ export const DEFAULT_LOCALE: Locale = "en";
 export const LOCALE_NATIVE_NAMES: Record<Locale, string> = {
   it: "Italiano",
   en: "English",
-  pa: "ਪੰਜਾਬੀ",
+  pa: "Punjabi",
   ur: "اردو",
   hi: "हिन्दी",
   ps: "پښتو",

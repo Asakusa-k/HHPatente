@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { EXAM_RULES, isExamPassed, LICENCE_CATEGORIES } from "./exam";
+import { EXAM_CHAPTER_QUOTAS, EXAM_RULES, isExamPassed, LICENCE_CATEGORIES } from "./exam";
 
 describe("EXAM_RULES", () => {
   it("defines rules for every licence category", () => {
@@ -12,5 +12,14 @@ describe("isExamPassed", () => {
     const { maxErrors } = EXAM_RULES[category];
     expect(isExamPassed(category, maxErrors)).toBe(true);
     expect(isExamPassed(category, maxErrors + 1)).toBe(false);
+  });
+});
+
+describe("EXAM_CHAPTER_QUOTAS", () => {
+  it("adds up to the exam's question count", () => {
+    for (const [licence, quotas] of Object.entries(EXAM_CHAPTER_QUOTAS)) {
+      const total = quotas.reduce((sum, n) => sum + n, 0);
+      expect(total).toBe(EXAM_RULES[licence as keyof typeof EXAM_RULES].questionCount);
+    }
   });
 });
