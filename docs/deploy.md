@@ -53,7 +53,16 @@ Other one-off jobs run the same way, e.g. lessons:
 
 ## Backups
 
-`deploy/backup.sh` runs every night at 03:30 (root's crontab) and keeps 14 days of
-`pg_dump` files in `/opt/hhpatente/backups`. Restore with
+`deploy/backup.sh` runs every night at 03:30 from root's crontab:
+
+```
+30 3 * * * /opt/hhpatente/deploy/backup.sh >> /opt/hhpatente/deploy/backups/backup.log 2>&1
+```
+
+It keeps 14 days of `pg_dump` files in `/opt/hhpatente/deploy/backups` (excluded from the
+deploy rsync, so deploys never delete them) and checks each dump with `pg_restore --list`
+before keeping it. `backup.log` has one line per run. Restore with
 `docker compose exec -T postgres pg_restore -U hhpatente -d hhpatente --clean < <file>`.
-The backups stay on the same server; copy them elsewhere now and then.
+
+The backups stay on the same server, so they do not survive losing the server itself. The
+dumps hold learners' accounts: keep them out of git, shared folders and personal machines.
