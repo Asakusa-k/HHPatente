@@ -1,10 +1,20 @@
-import { chapterIcon, chapterShortTitle } from "@hhpatente/shared";
-import { ArrowLeft, ArrowRight, ClipboardCheck, PencilLine } from "lucide-react";
+import { chapterIcon, chapterShortTitle, questionsLabel } from "@hhpatente/shared";
+import { ArrowLeft, ArrowRight, CircleCheck, ClipboardCheck, Lock, PencilLine } from "lucide-react";
+import { useRef } from "react";
 import { Link, Navigate, NavLink, useParams } from "react-router";
 import { LessonBody, LessonVideo } from "~/components/lesson-body";
+import { LessonQuiz } from "~/components/lesson-quiz";
 import { RequireLicence } from "~/components/require-licence";
 import { StateView } from "~/components/state-view";
-import { ApiError, useChapters, useLesson } from "~/lib/api";
+import { StreamPlayer } from "~/components/stream-player";
+import {
+  ApiError,
+  useChapters,
+  useLesson,
+  useLessonActions,
+  useLessonStatuses,
+  useLessonVideo,
+} from "~/lib/api";
 import { chapterIconFor } from "~/lib/chapter-icons";
 import { useI18n } from "~/lib/i18n";
 import { usePrefs } from "~/lib/prefs";
@@ -15,17 +25,22 @@ export function meta(_: Route.MetaArgs) {
 }
 
 /**
- * One chapter's lesson: a header with the chapter's icon and names, the video and text in the
- * learner's language (Italian text with a note when not translated yet), and a side panel with
- * the practise button and the other chapters of this licence.
+ * One chapter's lesson: a header with the chapter's icon and names, the video (streamed from
+ * our server, else a YouTube/other link) and text in the learner's language (Italian text with
+ * a note when not translated yet), the lesson quiz that opens the next lesson, and a side panel
+ * with the other chapters of this licence. Locked until the previous lesson's quiz is passed.
  */
 function ReadingChapterContent() {
   const chapterId = Number(useParams().id);
-  const { t, format } = useI18n();
-  const { locale } = usePrefs();
+  const { t } = useI18n();
+  const { licence, locale } = usePrefs();
   const lesson = useLesson(chapterId);
   const chapters = useChapters().data ?? [];
+  const statuses = new Map((useLessonStatuses().data ?? []).map((s) => [s.chapterId, s]));
   const l = lesson.data;
+  const video = useLessonVideo(chapterId, Boolean(l?.hasStream && !l.status.locked));
+  const { markWatched } = useLessonActions(chapterId);
+  const videoSection = useRef<HTMLElement>(null);
 
   // Not in this licence's syllabus (e.g. the learner switched licence here): back to the list.
   if (lesson.error instanceof ApiError && lesson.error.status === 404) {
@@ -42,6 +57,7 @@ function ReadingChapterContent() {
   const next = index >= 0 ? chapters[index + 1] : undefined;
 
   const questionCount = chapters[index]?.questionCount;
+  const status = l.status;
 
   const practise = (
     <Link
@@ -78,9 +94,7 @@ function ReadingChapterContent() {
           </div>
           <div className="flex flex-wrap items-center gap-4">
             {questionCount !== undefined ? (
-              <span className="text-sm text-white/70">
-                {format(t.questionsCount, { n: questionCount })}
-              </span>
+              <span className="text-sm text-white/70">{questionsLabel(t, questionCount)}</span>
             ) : null}
             {practise}
           </div>
@@ -89,33 +103,92 @@ function ReadingChapterContent() {
 
       <div className="grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1fr)_18rem]">
         <article className="min-w-0 space-y-6">
-          {l.videoUrl ? (
-            <section className="overflow-hidden rounded-3xl bg-white p-4 shadow-sm">
-              <h2 className="mb-3 px-2 font-bold text-slate-500">{t.videoLesson}</h2>
-              <LessonVideo url={l.videoUrl} title={t.videoLesson} />
-            </section>
-          ) : null}
-
-          {!l.bodyIt && !local ? (
-            <div className="flex items-center gap-4 rounded-3xl bg-white p-6 shadow-sm">
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-amber-50 text-amber-600">
-                <PencilLine className="size-6" aria-hidden="true" />
+          {status.locked ? (
+            <div className="flex flex-col items-center gap-4 rounded-3xl bg-white px-6 py-14 text-center shadow-sm">
+              <span className="flex size-16 items-center justify-center rounded-2xl bg-slate-100 text-slate-500">
+                <Lock className="size-8" aria-hidden="true" />
               </span>
-              <p className="text-slate-700">{t.lessonNotReady}</p>
+              <h2 className="text-2xl font-extrabold text-navy">{t.lessonLocked}</h2>
+              <p className="max-w-md text-slate-600">{t.lessonLockedText}</p>
+              {prev ? (
+                <Link
+                  to={`/reading/${prev.id}`}
+                  className="inline-flex items-center gap-2 rounded-xl bg-navy px-6 py-3 font-bold text-white transition hover:bg-navy-light"
+                >
+                  <ArrowLeft className="size-5 rtl:-scale-x-100" aria-hidden="true" />
+                  {t.previousLesson}
+                </Link>
+              ) : null}
             </div>
           ) : (
-            <div className="rounded-3xl bg-white p-6 shadow-sm sm:p-10">
-              {local ? (
-                <LessonBody source={local} ltr={locale === "it"} />
+            <>
+              {l.hasStream || l.videoUrl ? (
+                <section
+                  ref={videoSection}
+                  className="scroll-mt-6 overflow-hidden rounded-3xl bg-white p-4 shadow-sm"
+                >
+                  <h2 className="mb-3 flex items-center gap-2 px-2 font-bold text-slate-500">
+                    {t.videoLesson}
+                    {status.watched ? (
+                      <CircleCheck className="size-4 text-green-600" aria-hidden="true" />
+                    ) : null}
+                  </h2>
+                  {l.hasStream ? (
+                    video.data ? (
+                      <StreamPlayer
+                        src={video.data.url}
+                        id={`${licence}-${chapterId}-${locale}`}
+                        title={t.videoLesson}
+                        onEnded={() => {
+                          if (!status.watched) markWatched().catch(() => undefined);
+                        }}
+                      />
+                    ) : (
+                      <div className="flex aspect-video items-center justify-center rounded-2xl bg-slate-900">
+                        <StateView error={video.error} onRetry={() => video.refetch()} />
+                      </div>
+                    )
+                  ) : (
+                    <LessonVideo url={l.videoUrl ?? ""} title={t.videoLesson} />
+                  )}
+                </section>
+              ) : null}
+
+              {!l.bodyIt && !local ? (
+                <div className="flex items-center gap-4 rounded-3xl bg-white p-6 shadow-sm">
+                  <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-amber-50 text-amber-600">
+                    <PencilLine className="size-6" aria-hidden="true" />
+                  </span>
+                  <p className="text-slate-700">{t.lessonNotReady}</p>
+                </div>
               ) : (
-                <>
-                  <p className="mb-6 rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-900">
-                    {t.lessonInItalian}
-                  </p>
-                  <LessonBody source={l.bodyIt ?? ""} ltr />
-                </>
+                <div className="rounded-3xl bg-white p-6 shadow-sm sm:p-10">
+                  {local ? (
+                    <LessonBody source={local} ltr={locale === "it"} />
+                  ) : (
+                    <>
+                      <p className="mb-6 rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-900">
+                        {t.lessonInItalian}
+                      </p>
+                      <LessonBody source={l.bodyIt ?? ""} ltr />
+                    </>
+                  )}
+                </div>
               )}
-            </div>
+
+              <LessonQuiz
+                key={chapterId}
+                lesson={l}
+                next={next}
+                nextName={next ? name(next) : undefined}
+                onWatchAgain={
+                  l.hasStream || l.videoUrl
+                    ? () =>
+                        videoSection.current?.scrollIntoView({ behavior: "smooth", block: "start" })
+                    : undefined
+                }
+              />
+            </>
           )}
 
           <nav className="flex flex-col gap-3 sm:flex-row sm:justify-between">
@@ -139,10 +212,14 @@ function ReadingChapterContent() {
                 className="flex min-w-0 items-center justify-end gap-3 rounded-2xl bg-white px-5 py-4 text-end shadow-sm transition hover:shadow-md sm:max-w-[48%]"
               >
                 <span className="min-w-0">
-                  <span className="block text-xs text-slate-500">{t.next}</span>
+                  <span className="block text-xs text-slate-500">{t.nextLesson}</span>
                   <span className="block truncate font-semibold">{name(next)}</span>
                 </span>
-                <ArrowRight className="size-5 shrink-0 text-slate-400 rtl:-scale-x-100" />
+                {statuses.get(next.id)?.locked ? (
+                  <Lock className="size-5 shrink-0 text-slate-400" aria-label={t.lessonLocked} />
+                ) : (
+                  <ArrowRight className="size-5 shrink-0 text-slate-400 rtl:-scale-x-100" />
+                )}
               </Link>
             ) : null}
           </nav>
@@ -157,6 +234,7 @@ function ReadingChapterContent() {
               <ol className="max-h-[60vh] space-y-0.5 overflow-y-auto">
                 {chapters.map((c) => {
                   const ItemIcon = chapterIconFor(chapterIcon(c.slug));
+                  const itemStatus = statuses.get(c.id);
                   return (
                     <li key={c.id}>
                       <NavLink
@@ -169,7 +247,18 @@ function ReadingChapterContent() {
                         <span className="w-5 shrink-0 text-xs font-bold opacity-60" dir="ltr">
                           {c.position}
                         </span>
-                        <span className="truncate">{name(c)}</span>
+                        <span className="flex-1 truncate">{name(c)}</span>
+                        {itemStatus?.locked ? (
+                          <Lock
+                            className="size-3.5 shrink-0 opacity-50"
+                            aria-label={t.lessonLocked}
+                          />
+                        ) : itemStatus?.passed ? (
+                          <CircleCheck
+                            className="size-3.5 shrink-0 text-green-600"
+                            aria-label={t.lessonStatus.passed}
+                          />
+                        ) : null}
                       </NavLink>
                     </li>
                   );

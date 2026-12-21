@@ -1,3 +1,4 @@
+import { questionsLabel } from "@hhpatente/shared";
 import { ChapterCard } from "~/components/chapter-card";
 import { PageHeader } from "~/components/page-header";
 import { RequireLicence } from "~/components/require-licence";
@@ -12,7 +13,7 @@ export function meta(_: Route.MetaArgs) {
 }
 
 function ChaptersContent() {
-  const { t, format } = useI18n();
+  const { t } = useI18n();
   const { licence } = usePrefs();
   const chapters = useChapters();
 
@@ -26,7 +27,7 @@ function ChaptersContent() {
               key={c.id}
               to={`/chapters/${c.id}`}
               chapter={c}
-              meta={format(t.questionsCount, { n: c.questionCount })}
+              meta={questionsLabel(t, c.questionCount)}
             />
           ))}
         </div>

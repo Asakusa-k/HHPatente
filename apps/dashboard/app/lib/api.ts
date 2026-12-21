@@ -8,6 +8,9 @@ import type {
   CreateSession,
   Exam,
   Lesson,
+  LessonQuiz,
+  LessonStatus,
+  LessonVideo,
   LicenceCategory,
   Locale,
   Progress,
@@ -128,6 +131,55 @@ export function useLesson(chapterId: number) {
     queryFn: () =>
       apiFetch<Lesson>(`/v1/licences/${licence}/chapters/${chapterId}/lesson?locale=${locale}`),
   });
+}
+
+/** The learner's state for every lesson of the current licence (watched, passed, locked). */
+export function useLessonStatuses() {
+  const { licence, locale } = usePrefs();
+  return useQuery({
+    queryKey: ["lessons", licence, locale],
+    queryFn: () => apiFetch<LessonStatus[]>(`/v1/licences/${licence}/lessons?locale=${locale}`),
+  });
+}
+
+/** Signed link to a lesson's video on our server. Refetched shortly before it expires. */
+export function useLessonVideo(chapterId: number, enabled: boolean) {
+  const { licence, locale } = usePrefs();
+  return useQuery({
+    queryKey: ["lesson-video", licence, chapterId, locale],
+    queryFn: () =>
+      apiFetch<LessonVideo>(`/v1/licences/${licence}/chapters/${chapterId}/video?locale=${locale}`),
+    enabled,
+    staleTime: 60 * 60 * 1000,
+    // A refetch while playing would restart the player; the link lasts hours.
+    refetchOnWindowFocus: false,
+    retry: (count, error) => !(error instanceof ApiError && error.status < 500) && count < 2,
+  });
+}
+
+/** Lesson actions: mark the video watched, start a quiz attempt, refresh statuses. */
+export function useLessonActions(chapterId: number) {
+  const { licence, locale } = usePrefs();
+  const queryClient = useQueryClient();
+  const refresh = useCallback(() => {
+    queryClient.invalidateQueries({ queryKey: ["lessons"] });
+    queryClient.invalidateQueries({ queryKey: ["lesson"] });
+    queryClient.invalidateQueries({ queryKey: ["progress"] });
+    queryClient.invalidateQueries({ queryKey: ["mistakes"] });
+  }, [queryClient]);
+  const markWatched = useCallback(async () => {
+    await apiFetch(`/v1/licences/${licence}/chapters/${chapterId}/watched`, { method: "POST" });
+    refresh();
+  }, [licence, chapterId, refresh]);
+  const startQuiz = useCallback(
+    () =>
+      apiFetch<LessonQuiz>(
+        `/v1/licences/${licence}/chapters/${chapterId}/lesson-quiz?locale=${locale}`,
+        { method: "POST" },
+      ),
+    [licence, chapterId, locale],
+  );
+  return { markWatched, startQuiz, refresh };
 }
 
 export function useAdminLessons(chapterId: number) {

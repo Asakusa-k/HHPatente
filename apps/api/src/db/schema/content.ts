@@ -79,6 +79,11 @@ export const chapterLessons = pgTable(
     body: text(),
     /** https URL of the chapter's video lesson in this language. */
     videoUrl: text(),
+    /**
+     * Folder of the HLS video on our server, under VIDEO_DIR (e.g. "b/01/it"); streamed to
+     * learners with signed links. Preferred over `videoUrl` when both are set.
+     */
+    videoKey: text(),
     ...timestamps,
   },
   (t) => [primaryKey({ columns: [t.chapterId, t.locale] })],

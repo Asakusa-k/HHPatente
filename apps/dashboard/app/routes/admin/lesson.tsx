@@ -95,9 +95,13 @@ function LessonForm({
   const queryClient = useQueryClient();
   const [body, setBody] = useState(current?.body ?? "");
   const [videoUrl, setVideoUrl] = useState(current?.videoUrl ?? "");
+  const [videoKey, setVideoKey] = useState(current?.videoKey ?? "");
   const [status, setStatus] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const [error, setError] = useState<string | null>(null);
-  const dirty = body !== (current?.body ?? "") || videoUrl !== (current?.videoUrl ?? "");
+  const dirty =
+    body !== (current?.body ?? "") ||
+    videoUrl !== (current?.videoUrl ?? "") ||
+    videoKey !== (current?.videoKey ?? "");
 
   async function save() {
     setStatus("saving");
@@ -105,7 +109,11 @@ function LessonForm({
     try {
       await apiFetch(`/v1/admin/chapters/${chapterId}/lessons/${locale}`, {
         method: "PUT",
-        body: JSON.stringify({ body: body.trim() || null, videoUrl: videoUrl.trim() || null }),
+        body: JSON.stringify({
+          body: body.trim() || null,
+          videoUrl: videoUrl.trim() || null,
+          videoKey: videoKey.trim() || null,
+        }),
       });
       await queryClient.invalidateQueries({ queryKey: ["admin", "lessons", chapterId] });
       queryClient.invalidateQueries({ queryKey: ["lesson"] });
@@ -114,7 +122,7 @@ function LessonForm({
       setStatus("error");
       setError(
         e instanceof ApiError && e.status === 400
-          ? "Check the video link: it must start with https://"
+          ? "Check the videos: the link must start with https://, and the server folder may only use lowercase letters, digits, - and _ separated by / (e.g. b/01/it)."
           : "Could not save. Try again.",
       );
     }
@@ -126,7 +134,23 @@ function LessonForm({
       <div className="space-y-4 rounded-2xl bg-white p-5 shadow-sm">
         <label className="block">
           <span className="mb-1 block text-sm font-semibold text-slate-500">
-            Video link (YouTube or other https link, optional)
+            Video on our server (folder under storage/videos with an index.m3u8, e.g. b/01/
+            {locale}). Learners must watch it to the end before the lesson quiz opens. See
+            docs/lecture-videos.md.
+          </span>
+          <input
+            type="text"
+            dir="ltr"
+            value={videoKey}
+            onChange={(e) => setVideoKey(e.target.value)}
+            placeholder={`b/01/${locale}`}
+            className="w-full rounded-xl border border-slate-300 px-3 py-2.5 font-mono"
+          />
+        </label>
+        <label className="block">
+          <span className="mb-1 block text-sm font-semibold text-slate-500">
+            Or a video link (YouTube or other https link, optional; used when there is no server
+            video)
           </span>
           <input
             type="url"

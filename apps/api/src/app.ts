@@ -7,6 +7,7 @@ import { pinoHttp } from "pino-http";
 import type { Db } from "./db/client";
 import { env } from "./env";
 import type { Auth } from "./lib/auth";
+import { verifyVideoToken } from "./lib/lessons";
 import { logger } from "./lib/logger";
 import { errorHandler, notFound } from "./middleware/error-handler";
 import { adminRouter } from "./routes/admin";
@@ -47,6 +48,43 @@ export function createApp({
     "/media",
     helmet.crossOriginResourcePolicy({ policy: "cross-origin" }),
     express.static(resolve(env.MEDIA_DIR), { immutable: true, maxAge: "365d", index: false }),
+  );
+
+  // Lesson videos (HLS) behind signed, expiring links: /videos/<token>/index.m3u8 and the
+  // quality levels and segments it refers to. See GET /v1/licences/:l/chapters/:id/video.
+  const videoDir = resolve(env.VIDEO_DIR);
+  const videoSecret = env.VIDEO_SIGNING_SECRET ?? env.BETTER_AUTH_SECRET;
+  app.get(
+    "/videos/:token/*file",
+    helmet.crossOriginResourcePolicy({ policy: "cross-origin" }),
+    (req, res) => {
+      const key = verifyVideoToken(videoSecret, String(req.params.token));
+      if (!key) {
+        res.status(403).json({ error: "Video link expired or invalid" });
+        return;
+      }
+      const parts = ([] as string[]).concat(req.params.file ?? []);
+      if (parts.length === 0 || parts.some((p) => !/^[\w-][\w.-]*$/.test(p))) {
+        res.status(404).json({ error: "Not found" });
+        return;
+      }
+      const file = parts.join("/");
+      const playlist = file.endsWith(".m3u8");
+      if (playlist) res.type("application/vnd.apple.mpegurl");
+      else if (file.endsWith(".ts")) res.type("video/mp2t");
+      res.sendFile(
+        file,
+        {
+          root: resolve(videoDir, key),
+          dotfiles: "deny",
+          // Segments never change; playlists may be replaced when a video is re-uploaded.
+          headers: { "Cache-Control": playlist ? "private, no-cache" : "private, max-age=86400" },
+        },
+        (error) => {
+          if (error && !res.headersSent) res.status(404).json({ error: "Not found" });
+        },
+      );
+    },
   );
 
   app.use("/health", healthRouter);

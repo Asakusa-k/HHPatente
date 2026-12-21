@@ -178,12 +178,13 @@ export function adminRouter(db: Db, auth: Auth) {
       locale: r.locale,
       body: r.body,
       videoUrl: r.videoUrl,
+      videoKey: r.videoKey,
       updatedAt: iso(r.updatedAt) ?? "",
     }));
     res.json(body);
   });
 
-  /** Save one language version of a lesson (text and/or video). Both empty deletes it. */
+  /** Save one language version of a lesson (text and/or videos). All empty deletes it. */
   router.put("/admin/chapters/:id/lessons/:locale", async (req, res) => {
     const { id, locale } = localeParams.parse(req.params);
     const update = lessonUpdateSchema.parse(req.body);
@@ -195,17 +196,27 @@ export function adminRouter(db: Db, auth: Auth) {
       .where(eq(chapters.id, id));
     if (!chapter) throw new HttpError(404, "Chapter not found");
 
-    if (!body && !update.videoUrl) {
+    // Left out = keep the current server video.
+    let videoKey = update.videoKey;
+    if (videoKey === undefined) {
+      const [current] = await db
+        .select({ videoKey: chapterLessons.videoKey })
+        .from(chapterLessons)
+        .where(and(eq(chapterLessons.chapterId, id), eq(chapterLessons.locale, locale)));
+      videoKey = current?.videoKey ?? null;
+    }
+
+    if (!body && !update.videoUrl && !videoKey) {
       await db
         .delete(chapterLessons)
         .where(and(eq(chapterLessons.chapterId, id), eq(chapterLessons.locale, locale)));
     } else {
       await db
         .insert(chapterLessons)
-        .values({ chapterId: id, locale, body, videoUrl: update.videoUrl })
+        .values({ chapterId: id, locale, body, videoUrl: update.videoUrl, videoKey })
         .onConflictDoUpdate({
           target: [chapterLessons.chapterId, chapterLessons.locale],
-          set: { body, videoUrl: update.videoUrl },
+          set: { body, videoUrl: update.videoUrl, videoKey },
         });
     }
     res.json({ ok: true });

@@ -36,6 +36,13 @@
       "when": 1794817224019,
       "tag": "0004_lessons_and_access",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797847248812,
+      "tag": "0005_lesson_videos",
+      "breakpoints": true
     }
   ]
 }
