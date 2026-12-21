@@ -12,11 +12,14 @@ export function ChapterCard({
   to,
   chapter,
   meta,
+  dimmed = false,
 }: {
   to: string;
   chapter: { slug: string; position: number; titleIt: string; title: string | null };
   /** Extra line under the title, e.g. the question count or progress. */
   meta?: ReactNode;
+  /** Shown faded, e.g. a lesson that is still locked. */
+  dimmed?: boolean;
 }) {
   const { locale } = usePrefs();
   const Icon = chapterIconFor(chapterIcon(chapter.slug));
@@ -24,7 +27,7 @@ export function ChapterCard({
   return (
     <Link
       to={to}
-      className="group flex items-center gap-4 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200/70 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-navy/30"
+      className={`group flex items-center gap-4 rounded-2xl bg-white p-4 ${dimmed ? "opacity-60" : ""} shadow-sm ring-1 ring-slate-200/70 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-navy/30`}
     >
       <span className="relative flex size-14 shrink-0 items-center justify-center rounded-2xl bg-navy/5 text-navy transition group-hover:bg-navy group-hover:text-white">
         <Icon className="size-7" strokeWidth={1.75} aria-hidden="true" />
@@ -37,7 +40,7 @@ export function ChapterCard({
         <span dir="ltr" className="block truncate text-start text-sm text-slate-500">
           {chapter.titleIt}
         </span>
-        {meta ? <span className="mt-0.5 block text-xs text-slate-400">{meta}</span> : null}
+        {meta ? <span className="mt-1 block text-xs text-slate-400">{meta}</span> : null}
       </span>
     </Link>
   );

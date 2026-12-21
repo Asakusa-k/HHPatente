@@ -73,6 +73,31 @@ export interface Messages {
   lessonInItalian: string;
   practiseChapter: string;
   videoLesson: string;
+  /** questionsCount for exactly one question (see questionsLabel). */
+  questionsCountOne: string;
+  lessonQuiz: string;
+  lessonQuizIntro: string;
+  watchToUnlockQuiz: string;
+  startQuiz: string;
+  lessonLocked: string;
+  lessonLockedText: string;
+  previousLesson: string;
+  lessonStatus: Record<"todo" | "quiz" | "passed" | "locked", string>;
+  bestScore: string;
+  yourScore: string;
+  quizPassedTitle: string;
+  quizFailedTitle: string;
+  retryQuiz: string;
+  watchAgain: string;
+  nextLesson: string;
+  yourMistakes: string;
+  yourAnswer: string;
+  noAnswer: string;
+  videoUnavailable: string;
+  allLessonsDone: string;
+  answeredCount: string;
+  backToLesson: string;
+  quizUnlocksNext: string;
   noSigns: string;
   examQuestions: string;
   examMinutes: string;
@@ -174,6 +199,35 @@ const it: Messages = {
   lessonInItalian: "Lezione in italiano.",
   practiseChapter: "Esercitati su questo capitolo",
   videoLesson: "Videolezione",
+  questionsCountOne: "1 domanda",
+  lessonQuiz: "Quiz della lezione",
+  lessonQuizIntro: "{questions} · serve il {percent}% per superarlo",
+  watchToUnlockQuiz: "Guarda tutto il video per aprire il quiz.",
+  startQuiz: "Inizia il quiz",
+  lessonLocked: "Lezione bloccata",
+  lessonLockedText: "Supera il quiz della lezione precedente per aprire questa.",
+  previousLesson: "Vai alla lezione precedente",
+  lessonStatus: {
+    todo: "Da fare",
+    quiz: "Quiz da fare",
+    passed: "Superata",
+    locked: "Bloccata",
+  },
+  bestScore: "Migliore: {score}%",
+  yourScore: "Il tuo punteggio: {score}%",
+  quizPassedTitle: "Bravo, hai superato il quiz!",
+  quizFailedTitle: "Non ancora superato: serve il {percent}%.",
+  retryQuiz: "Rifai il quiz",
+  watchAgain: "Guarda di nuovo",
+  nextLesson: "Lezione successiva",
+  yourMistakes: "I tuoi errori",
+  yourAnswer: "La tua risposta",
+  noAnswer: "Nessuna risposta",
+  videoUnavailable: "Impossibile caricare il video. Riprova più tardi.",
+  allLessonsDone: "Hai finito tutte le lezioni. Ora prova una simulazione d'esame!",
+  answeredCount: "{answered} di {total} risposte",
+  backToLesson: "Torna alla lezione",
+  quizUnlocksNext: "Supera questo quiz per aprire la lezione successiva.",
   noSigns: "Per questa patente non ci sono segnali con immagine.",
   prices: "Prezzi",
   pricesSubtitle: "Una patente, un prezzo. Paghi una volta e studi tutto per 30 giorni.",
@@ -282,6 +336,35 @@ const en: Messages = {
   lessonInItalian: "Not translated into your language yet. Here is the Italian lesson.",
   practiseChapter: "Practise this chapter",
   videoLesson: "Video lesson",
+  questionsCountOne: "1 question",
+  lessonQuiz: "Lesson quiz",
+  lessonQuizIntro: "{questions} · {percent}% needed to pass",
+  watchToUnlockQuiz: "Watch the whole video to open the quiz.",
+  startQuiz: "Start the quiz",
+  lessonLocked: "Lesson locked",
+  lessonLockedText: "Pass the quiz of the previous lesson to open this one.",
+  previousLesson: "Go to the previous lesson",
+  lessonStatus: {
+    todo: "To do",
+    quiz: "Quiz to do",
+    passed: "Passed",
+    locked: "Locked",
+  },
+  bestScore: "Best: {score}%",
+  yourScore: "Your score: {score}%",
+  quizPassedTitle: "Well done, you passed!",
+  quizFailedTitle: "Not passed yet: you need {percent}%.",
+  retryQuiz: "Retry quiz",
+  watchAgain: "Watch again",
+  nextLesson: "Next lesson",
+  yourMistakes: "Your mistakes",
+  yourAnswer: "Your answer",
+  noAnswer: "No answer",
+  videoUnavailable: "The video could not be loaded. Try again later.",
+  allLessonsDone: "You have finished every lesson. Now try a mock exam!",
+  answeredCount: "{answered} of {total} answered",
+  backToLesson: "Back to the lesson",
+  quizUnlocksNext: "Pass this quiz to open the next lesson.",
   noSigns: "There are no road-sign pictures for this licence.",
   prices: "Prices",
   pricesSubtitle: "One licence, one price. Pay once and study everything for 30 days.",
@@ -390,6 +473,35 @@ const pa: Messages = {
   lessonInItalian: "Haje tuhadi boli vich tarjuma nahi hoya. Eh Italian sabaq aa.",
   practiseChapter: "Is chapter di practice karo",
   videoLesson: "Video sabaq",
+  questionsCountOne: "1 sawal",
+  lessonQuiz: "Sabaq da quiz",
+  lessonQuizIntro: "{questions} · pass karan layi {percent}% chahida",
+  watchToUnlockQuiz: "Quiz kholan layi poori video vekho.",
+  startQuiz: "Quiz shuru karo",
+  lessonLocked: "Sabaq band hai",
+  lessonLockedText: "Eh sabaq kholan layi pichhle sabaq da quiz pass karo.",
+  previousLesson: "Pichhle sabaq te jao",
+  lessonStatus: {
+    todo: "Karna baaki",
+    quiz: "Quiz baaki",
+    passed: "Pass",
+    locked: "Band",
+  },
+  bestScore: "Sab ton vadhiya: {score}%",
+  yourScore: "Tuhada score: {score}%",
+  quizPassedTitle: "Shabash, tusi pass ho gaye!",
+  quizFailedTitle: "Abhi pass nahi hoye: {percent}% chahida.",
+  retryQuiz: "Quiz dobara karo",
+  watchAgain: "Dobara vekho",
+  nextLesson: "Agla sabaq",
+  yourMistakes: "Tuhadiyan galtiyan",
+  yourAnswer: "Tuhada jawab",
+  noAnswer: "Koi jawab nahi",
+  videoUnavailable: "Video load nahi ho saki. Baad vich dobara koshish karo.",
+  allLessonsDone: "Tusi saare sabaq poore kar laye. Hun exam di practice karo!",
+  answeredCount: "{total} vichon {answered} de jawab",
+  backToLesson: "Sabaq te wapas jao",
+  quizUnlocksNext: "Agla sabaq kholan layi eh quiz pass karo.",
   noSigns: "Is licence layi sadak de nishanan diyan tasveeran nahi ne.",
   prices: "Keemtan",
   pricesSubtitle:
@@ -499,6 +611,35 @@ const ur: Messages = {
   lessonInItalian: "ابھی آپ کی زبان میں ترجمہ نہیں ہوا۔ یہ اطالوی سبق ہے۔",
   practiseChapter: "اس باب کی مشق کریں",
   videoLesson: "ویڈیو سبق",
+  questionsCountOne: "1 سوال",
+  lessonQuiz: "سبق کا کوئز",
+  lessonQuizIntro: "{questions} · پاس ہونے کے لیے {percent}% ضروری",
+  watchToUnlockQuiz: "کوئز کھولنے کے لیے پوری ویڈیو دیکھیں۔",
+  startQuiz: "کوئز شروع کریں",
+  lessonLocked: "سبق بند ہے",
+  lessonLockedText: "یہ سبق کھولنے کے لیے پچھلے سبق کا کوئز پاس کریں۔",
+  previousLesson: "پچھلے سبق پر جائیں",
+  lessonStatus: {
+    todo: "باقی ہے",
+    quiz: "کوئز باقی ہے",
+    passed: "پاس",
+    locked: "بند",
+  },
+  bestScore: "بہترین: {score}%",
+  yourScore: "آپ کا اسکور: {score}%",
+  quizPassedTitle: "شاباش، آپ پاس ہو گئے!",
+  quizFailedTitle: "ابھی پاس نہیں ہوئے: {percent}% ضروری ہے۔",
+  retryQuiz: "کوئز دوبارہ کریں",
+  watchAgain: "دوبارہ دیکھیں",
+  nextLesson: "اگلا سبق",
+  yourMistakes: "آپ کی غلطیاں",
+  yourAnswer: "آپ کا جواب",
+  noAnswer: "کوئی جواب نہیں",
+  videoUnavailable: "ویڈیو لوڈ نہیں ہو سکی۔ بعد میں دوبارہ کوشش کریں۔",
+  allLessonsDone: "آپ نے تمام اسباق مکمل کر لیے۔ اب امتحان کی مشق کریں!",
+  answeredCount: "{total} میں سے {answered} جواب دیے",
+  backToLesson: "سبق پر واپس جائیں",
+  quizUnlocksNext: "اگلا سبق کھولنے کے لیے یہ کوئز پاس کریں۔",
   noSigns: "اس لائسنس کے لیے سڑک کے نشانات کی تصاویر نہیں ہیں۔",
   prices: "قیمتیں",
   pricesSubtitle: "ایک لائسنس، ایک قیمت۔ ایک بار ادائیگی کریں اور 30 دن تک سب کچھ پڑھیں۔",
@@ -607,6 +748,35 @@ const hi: Messages = {
   lessonInItalian: "अभी आपकी भाषा में अनुवाद नहीं हुआ है। यह इतालवी पाठ है।",
   practiseChapter: "इस अध्याय का अभ्यास करें",
   videoLesson: "वीडियो पाठ",
+  questionsCountOne: "1 प्रश्न",
+  lessonQuiz: "पाठ क्विज़",
+  lessonQuizIntro: "{questions} · पास होने के लिए {percent}% ज़रूरी",
+  watchToUnlockQuiz: "क्विज़ खोलने के लिए पूरा वीडियो देखें।",
+  startQuiz: "क्विज़ शुरू करें",
+  lessonLocked: "पाठ बंद है",
+  lessonLockedText: "इस पाठ को खोलने के लिए पिछले पाठ का क्विज़ पास करें।",
+  previousLesson: "पिछले पाठ पर जाएँ",
+  lessonStatus: {
+    todo: "बाकी है",
+    quiz: "क्विज़ बाकी",
+    passed: "पास",
+    locked: "बंद",
+  },
+  bestScore: "सबसे अच्छा: {score}%",
+  yourScore: "आपका स्कोर: {score}%",
+  quizPassedTitle: "शाबाश, आप पास हो गए!",
+  quizFailedTitle: "अभी पास नहीं हुए: {percent}% ज़रूरी है।",
+  retryQuiz: "क्विज़ दोबारा करें",
+  watchAgain: "फिर से देखें",
+  nextLesson: "अगला पाठ",
+  yourMistakes: "आपकी गलतियाँ",
+  yourAnswer: "आपका उत्तर",
+  noAnswer: "कोई उत्तर नहीं",
+  videoUnavailable: "वीडियो लोड नहीं हो सका। बाद में फिर कोशिश करें।",
+  allLessonsDone: "आपने सभी पाठ पूरे कर लिए। अब परीक्षा का अभ्यास करें!",
+  answeredCount: "{total} में से {answered} उत्तर दिए",
+  backToLesson: "पाठ पर वापस जाएँ",
+  quizUnlocksNext: "अगला पाठ खोलने के लिए यह क्विज़ पास करें।",
   noSigns: "इस लाइसेंस के लिए सड़क संकेतों की तस्वीरें नहीं हैं।",
   prices: "कीमतें",
   pricesSubtitle: "एक लाइसेंस, एक कीमत। एक बार भुगतान करें और 30 दिन तक सब कुछ पढ़ें।",
@@ -715,6 +885,35 @@ const ps: Messages = {
   lessonInItalian: "لا ستاسو په ژبه نه دی ژباړل شوی. دا ایټالوي لوست دی.",
   practiseChapter: "د دې فصل تمرین وکړئ",
   videoLesson: "ویډیو لوست",
+  questionsCountOne: "1 پوښتنه",
+  lessonQuiz: "د لوست ازموینه",
+  lessonQuizIntro: "{questions} · د بریالیتوب لپاره {percent}% اړین دي",
+  watchToUnlockQuiz: "د ازموینې د خلاصولو لپاره ټوله ویډیو وګورئ.",
+  startQuiz: "ازموینه پیل کړئ",
+  lessonLocked: "لوست تړل شوی دی",
+  lessonLockedText: "د دې لوست د خلاصولو لپاره د مخکني لوست ازموینه بریالۍ کړئ.",
+  previousLesson: "مخکني لوست ته لاړ شئ",
+  lessonStatus: {
+    todo: "پاتې دی",
+    quiz: "ازموینه پاتې ده",
+    passed: "بریالی",
+    locked: "تړل شوی",
+  },
+  bestScore: "غوره: {score}%",
+  yourScore: "ستاسو نمرې: {score}%",
+  quizPassedTitle: "شاباس، تاسو بریالي شوئ!",
+  quizFailedTitle: "لا بریالي نه یاست: {percent}% اړین دي.",
+  retryQuiz: "ازموینه بیا وکړئ",
+  watchAgain: "بیا یې وګورئ",
+  nextLesson: "بل لوست",
+  yourMistakes: "ستاسو تېروتنې",
+  yourAnswer: "ستاسو ځواب",
+  noAnswer: "هېڅ ځواب نشته",
+  videoUnavailable: "ویډیو پورته نشوه. وروسته بیا هڅه وکړئ.",
+  allLessonsDone: "تاسو ټول لوستونه بشپړ کړل. اوس د ازموینې تمرین وکړئ!",
+  answeredCount: "له {total} څخه {answered} ځوابونه",
+  backToLesson: "لوست ته بېرته لاړ شئ",
+  quizUnlocksNext: "د بل لوست د خلاصولو لپاره دا ازموینه بریالۍ کړئ.",
   noSigns: "د دې جواز لپاره د سړک د نښو انځورونه نشته.",
   prices: "بیې",
   pricesSubtitle: "یو جواز، یوه بیه. یو ځل پیسې ورکړئ او ۳۰ ورځې هر څه ولولئ.",
@@ -748,4 +947,9 @@ export function format(template: string, values: Record<string, string | number>
   return template.replace(/\{(\w+)\}/g, (match, key) =>
     key in values ? String(values[key]) : match,
   );
+}
+
+/** "{n} questions" in the learner's language, with the singular form for one question. */
+export function questionsLabel(t: Messages, n: number): string {
+  return n === 1 ? t.questionsCountOne : format(t.questionsCount, { n });
 }

@@ -14,7 +14,8 @@
       "!**/build",
       "!**/dist",
       "!**/.turbo",
-      "!**/assets"
+      "!**/assets",
+      "!apps/api/test-fixtures"
     ]
   },
   "formatter": {

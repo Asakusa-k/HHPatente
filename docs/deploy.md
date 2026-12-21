@@ -19,7 +19,7 @@ app). The stack is `deploy/docker-compose.yml`: Postgres 18, the API image (`dep
 and Caddy, which serves HTTPS and renews certificates itself (`deploy/Caddyfile`).
 
 Only on the server, never in git: `deploy/.env` (Postgres password), `deploy/api.env` (API
-secrets, see `deploy/api.env.example`), `deploy/storage/` (question images and Ministry PDFs),
+secrets, see `deploy/api.env.example`), `deploy/storage/` (question images, Ministry PDFs and lesson videos, see `docs/lecture-videos.md`),
 `deploy/dashboard/` (built dashboard) and `backups/`.
 
 ## Deploying changes

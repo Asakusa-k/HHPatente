@@ -51,8 +51,12 @@ export const examSchema = z.object({
 
 export type Exam = z.infer<typeof examSchema>;
 
-/** exam = timed simulation; chapter = one chapter; practice = mixed; mistakes = review errors. */
-export const QUIZ_MODES = ["exam", "chapter", "practice", "mistakes"] as const;
+/**
+ * exam = timed simulation; chapter = one chapter; practice = mixed; mistakes = review errors;
+ * lesson = the quiz after a theory lesson (started with POST .../lesson-quiz, not /v1/sessions).
+ * Append only: the order is mirrored by a Postgres enum.
+ */
+export const QUIZ_MODES = ["exam", "chapter", "practice", "mistakes", "lesson"] as const;
 
 export const quizModeSchema = z.enum(QUIZ_MODES);
 
@@ -61,7 +65,8 @@ export type QuizMode = z.infer<typeof quizModeSchema>;
 /** POST /v1/sessions: start recording a quiz for the signed-in learner. */
 export const createSessionSchema = z.object({
   licence: licenceCategorySchema,
-  mode: quizModeSchema,
+  // Lesson quizzes are started by POST /v1/licences/:licence/chapters/:id/lesson-quiz.
+  mode: quizModeSchema.exclude(["lesson"]),
   chapterId: z.number().int().positive().optional(),
   questionCount: z.number().int().positive(),
 });
@@ -82,7 +87,7 @@ export const sessionResultSchema = z.object({
   questionCount: z.number().int(),
   answered: z.number().int(),
   errorCount: z.number().int(),
-  /** Exams only: whether the learner would have passed. */
+  /** Exams and lesson quizzes only: whether the learner passed. */
   passed: z.boolean().nullable(),
 });
 

@@ -133,6 +133,12 @@ Each upload replaces all files on the site.
   Markdown subset parsed by `parseLesson` in `@hhpatente/shared`, plus an optional video URL).
   Admins edit them in the dashboard (Translations → Lesson). Lesson drafts need review by the
   instructor before learners rely on them.
+- **Lecture videos and lesson quizzes** (`docs/lecture-videos.md`): a lesson's video can live on
+  our server as HLS in `VIDEO_DIR` (`chapter_lessons.video_key`, e.g. `b/01/it`), streamed through
+  signed, expiring `/videos/<token>/` links. After the video comes a lesson quiz (`lesson` quiz
+  mode, `LESSON_QUIZ` in `packages/shared/src/lesson.ts`); passing it opens the next lesson
+  (`LESSONS_IN_ORDER`). Per-learner state is in `lesson_progress`. The mobile app does not have
+  the video player or quiz yet.
 
 ## Plans
 
