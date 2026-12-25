@@ -65,6 +65,46 @@ describe("parseListatoXml", () => {
   });
 });
 
+describe("parseListatoXml answers", () => {
+  const page = (...lines: string[]) =>
+    parseListatoXml(
+      `<page number="1">
+<text top="181" left="30" width="227" height="12" font="0"><b>Quesito n° 6001 - Autobus</b></text>
+<text top="540" left="33" width="34" height="12" font="3">30001</text>
+${lines.join("\n")}
+</page>`,
+    );
+
+  // Shape of real rows in DomandeSuperiori.pdf, where 34 statements are merged this way.
+  it.each([
+    ["VERO", 453, true],
+    ["FALSO", 459, false],
+  ])("splits an answer merged into the statement text (%s)", (word, width, answer) => {
+    const [statement] = page(
+      '<text top="540" left="116" width="397" height="12" font="3">Il segnale deve</text>',
+      `<text top="553" left="116" width="${width}" height="12" font="3">essere rispettato dagli autobus ${word}</text>`,
+    );
+    expect(statement).toMatchObject({
+      text: "Il segnale deve essere rispettato dagli autobus",
+      answer,
+    });
+  });
+
+  it("keeps the word when the line does not reach the answer column", () => {
+    const [statement] = page(
+      '<text top="540" left="116" width="200" height="12" font="3">La scritta FALSO</text>',
+      '<text top="540" left="533" width="37" height="12" font="3">VERO</text>',
+    );
+    expect(statement).toMatchObject({ text: "La scritta FALSO", answer: true });
+  });
+
+  it("refuses a statement without an answer", () => {
+    expect(() =>
+      page('<text top="540" left="116" width="200" height="12" font="3">Senza risposta</text>'),
+    ).toThrow("30001");
+  });
+});
+
 describe("cleanText", () => {
   it("collapses whitespace and fixes the source's broken apostrophe", () => {
     expect(cleanText("  rispetto  dell¿ambiente ;  ok ")).toBe("rispetto dell’ambiente; ok");

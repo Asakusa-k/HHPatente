@@ -22,6 +22,7 @@ export interface OfficialStatement {
 interface XmlText {
   top: number;
   left: number;
+  width: number;
   bold: boolean;
   content: string;
 }
@@ -61,6 +62,13 @@ export function cleanText(text: string): string {
 const HEADING = /^Quesito n°\s*(\d+)\s*-\s*(.*)$/;
 const STATEMENT_NUMBER = /^\d{3,6}$/;
 const ANSWER = /^(VERO|FALSO)$/;
+/**
+ * When a line of text runs right up to the answer column, pdftohtml merges both into one element:
+ * "... dei conducenti di autobus VERO".
+ */
+const TEXT_WITH_ANSWER = /^(.*\S)\s+(VERO|FALSO)$/;
+/** Left edge of the "Risposta Corretta" column. */
+const ANSWER_COLUMN_LEFT = 533;
 const COLUMN_HEADERS = new Set([
   "Numero",
   "domanda",
@@ -75,13 +83,16 @@ const IMAGE_ROW_TOLERANCE = 12;
 
 function parsePage(pageXml: string): { texts: XmlText[]; images: XmlImage[] } {
   const texts: XmlText[] = [];
-  for (const m of pageXml.matchAll(/<text top="(\d+)" left="(\d+)"[^>]*>(.*?)<\/text>/g)) {
-    const content = cleanText(decode(m[3] ?? ""));
+  for (const m of pageXml.matchAll(
+    /<text top="(\d+)" left="(\d+)" width="(\d+)"[^>]*>(.*?)<\/text>/g,
+  )) {
+    const content = cleanText(decode(m[4] ?? ""));
     if (!content) continue;
     texts.push({
       top: Number(m[1]),
       left: Number(m[2]),
-      bold: (m[3] ?? "").includes("<b>"),
+      width: Number(m[3]),
+      bold: (m[4] ?? "").includes("<b>"),
       content,
     });
   }
@@ -100,6 +111,7 @@ export function parseListatoXml(xml: string): OfficialStatement[] {
   let quesito = "";
   let topic = "";
   let inHeading = false;
+  const answered = new Set<OfficialStatement>();
 
   for (const pageMatch of xml.matchAll(/<page [^>]*>([\s\S]*?)<\/page>/g)) {
     const { texts, images } = parsePage(pageMatch[1] ?? "");
@@ -133,9 +145,16 @@ export function parseListatoXml(xml: string): OfficialStatement[] {
       if (!current) continue;
       if (ANSWER.test(t.content)) {
         current.answer = t.content === "VERO";
-      } else {
-        current.text = cleanText(`${current.text} ${t.content}`);
+        answered.add(current);
+        continue;
       }
+      const merged =
+        t.left + t.width > ANSWER_COLUMN_LEFT ? TEXT_WITH_ANSWER.exec(t.content) : null;
+      if (merged) {
+        current.answer = merged[2] === "VERO";
+        answered.add(current);
+      }
+      current.text = cleanText(`${current.text} ${merged?.[1] ?? t.content}`);
     }
 
     for (const image of images) {
@@ -149,6 +168,12 @@ export function parseListatoXml(xml: string): OfficialStatement[] {
       }
       if (best) best.statement.imageSrc = image.src;
     }
+  }
+
+  // Never guess: a wrong answer teaches learners the wrong thing.
+  const unanswered = statements.filter((s) => !answered.has(s));
+  if (unanswered.length > 0) {
+    throw new Error(`No VERO/FALSO found for: ${unanswered.map((s) => s.number).join(", ")}`);
   }
 
   // Topic headings are cleaned once more after wrapping (e.g. trailing " -").
