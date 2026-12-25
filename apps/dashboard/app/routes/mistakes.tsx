@@ -1,4 +1,5 @@
 import type { QuizQuestion } from "@hhpatente/shared";
+import { questionsLabel } from "@hhpatente/shared";
 import { CircleX } from "lucide-react";
 import { useMemo, useState } from "react";
 import { PageHeader } from "~/components/page-header";
@@ -72,7 +73,7 @@ function Review({ questions }: { questions: QuizQuestion[] }) {
               {questions.length}
             </span>
             <span className="block text-sm text-slate-500">
-              {format(t.questionsCount, { n: questions.length })}
+              {questionsLabel(t, questions.length)}
             </span>
           </span>
         </div>

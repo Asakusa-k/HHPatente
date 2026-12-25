@@ -2,10 +2,12 @@ import {
   answerBodySchema,
   createSessionSchema,
   isExamPassed,
+  isLessonQuizPassed,
   type LicenceCategory,
   licenceCategorySchema,
   localeQuerySchema,
   type Progress,
+  quizScore,
   type SessionResult,
 } from "@hhpatente/shared";
 import { and, count, desc, eq, isNotNull, sql } from "drizzle-orm";
@@ -15,6 +17,7 @@ import type { Db } from "../db/client";
 import { chapterLicences, questions, quizAnswers, quizSessions } from "../db/schema";
 import type { Auth } from "../lib/auth";
 import { HttpError } from "../lib/http-error";
+import { recordLessonQuiz } from "../lib/lessons";
 import { listChapters, questionsByIds } from "../lib/questions";
 import { getSession, requireAuth } from "../middleware/require-auth";
 import { requireLicence } from "../middleware/require-licence";
@@ -75,6 +78,14 @@ export function progressRouter(db: Db, auth: Auth) {
       .from(questions)
       .where(eq(questions.id, questionId));
     if (!question) throw new HttpError(404, "Question not found");
+    if (session.mode === "lesson") {
+      // Lesson quizzes have their questions fixed when they start.
+      const [preset] = await db
+        .select({ questionId: quizAnswers.questionId })
+        .from(quizAnswers)
+        .where(and(eq(quizAnswers.sessionId, id), eq(quizAnswers.questionId, questionId)));
+      if (!preset) throw new HttpError(404, "Question not in this quiz");
+    }
 
     const isCorrect = answer === question.answer;
     await db
@@ -101,13 +112,28 @@ export function progressRouter(db: Db, auth: Auth) {
       .where(eq(quizAnswers.sessionId, id));
     const answered = Number(tally?.answered ?? 0);
     const errorCount = session.questionCount - Number(tally?.correct ?? 0);
-    const passed = session.mode === "exam" ? isExamPassed(session.licence, errorCount) : null;
+    const passed =
+      session.mode === "exam"
+        ? isExamPassed(session.licence, errorCount)
+        : session.mode === "lesson"
+          ? isLessonQuizPassed(session.questionCount, errorCount)
+          : null;
 
     if (!session.finishedAt) {
       await db
         .update(quizSessions)
         .set({ finishedAt: new Date(), errorCount, passed })
         .where(eq(quizSessions.id, id));
+      if (session.mode === "lesson" && session.chapterId) {
+        await recordLessonQuiz(
+          db,
+          session.userId,
+          session.licence,
+          session.chapterId,
+          quizScore(session.questionCount, errorCount),
+          Boolean(passed),
+        );
+      }
     }
     const result: SessionResult = {
       questionCount: session.questionCount,

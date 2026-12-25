@@ -1,8 +1,11 @@
 import { describe, expect, it } from "vitest";
 import {
   formatVideoDuration,
+  isLessonQuizPassed,
   isVideoWatched,
+  lessonLocks,
   parseLesson,
+  quizScore,
   videoResumeAt,
   youtubeId,
 } from "./lesson";
@@ -76,5 +79,33 @@ describe("video progress", () => {
     expect(formatVideoDuration(65)).toBe("1:05");
     expect(formatVideoDuration(1565.4)).toBe("26:05");
     expect(formatVideoDuration(3850)).toBe("1:04:10");
+  });
+});
+
+describe("lesson quiz", () => {
+  it("passes at 80% right answers", () => {
+    expect(isLessonQuizPassed(10, 2)).toBe(true);
+    expect(isLessonQuizPassed(10, 3)).toBe(false);
+    expect(isLessonQuizPassed(4, 1)).toBe(false);
+    expect(isLessonQuizPassed(5, 1)).toBe(true);
+    expect(isLessonQuizPassed(0, 0)).toBe(false);
+  });
+
+  it("scores in whole percent", () => {
+    expect(quizScore(10, 3)).toBe(70);
+    expect(quizScore(3, 1)).toBe(67);
+    expect(quizScore(0, 0)).toBe(0);
+  });
+});
+
+describe("lessonLocks", () => {
+  it("opens a lesson once the previous quiz is passed", () => {
+    expect(lessonLocks([false, false, false], false)).toEqual([false, true, true]);
+    expect(lessonLocks([true, false, false], false)).toEqual([false, false, true]);
+    expect(lessonLocks([true, true, false], false)).toEqual([false, false, false]);
+  });
+
+  it("opens everything when unlockAll is set", () => {
+    expect(lessonLocks([false, false], true)).toEqual([false, false]);
   });
 });

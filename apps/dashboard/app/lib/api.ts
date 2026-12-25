@@ -8,6 +8,8 @@ import type {
   CreateSession,
   Exam,
   Lesson,
+  LessonQuiz,
+  LessonStatus,
   LicenceCategory,
   Locale,
   Progress,
@@ -184,12 +186,46 @@ export function useSaveVideoProgress() {
         keepalive: true,
       })
         .then(() => {
-          if (input.completed) queryClient.invalidateQueries({ queryKey: ["video-watched"] });
+          if (!input.completed) return;
+          queryClient.invalidateQueries({ queryKey: ["video-watched"] });
+          // Watching the last part opens the lesson quiz.
+          queryClient.invalidateQueries({ queryKey: ["lessons"] });
+          queryClient.invalidateQueries({ queryKey: ["lesson"] });
         })
         .catch(() => {});
     },
     [queryClient],
   );
+}
+
+/** The learner's state for every lesson of the current licence (watched, passed, locked). */
+export function useLessonStatuses() {
+  const { licence, locale } = usePrefs();
+  return useQuery({
+    queryKey: ["lessons", licence, locale],
+    queryFn: () => apiFetch<LessonStatus[]>(`/v1/licences/${licence}/lessons?locale=${locale}`),
+  });
+}
+
+/** Lesson actions: start a quiz attempt, refresh statuses. */
+export function useLessonActions(chapterId: number) {
+  const { licence, locale } = usePrefs();
+  const queryClient = useQueryClient();
+  const refresh = useCallback(() => {
+    queryClient.invalidateQueries({ queryKey: ["lessons"] });
+    queryClient.invalidateQueries({ queryKey: ["lesson"] });
+    queryClient.invalidateQueries({ queryKey: ["progress"] });
+    queryClient.invalidateQueries({ queryKey: ["mistakes"] });
+  }, [queryClient]);
+  const startQuiz = useCallback(
+    () =>
+      apiFetch<LessonQuiz>(
+        `/v1/licences/${licence}/chapters/${chapterId}/lesson-quiz?locale=${locale}`,
+        { method: "POST" },
+      ),
+    [licence, chapterId, locale],
+  );
+  return { startQuiz, refresh };
 }
 
 export function useAdminLessons(chapterId: number) {

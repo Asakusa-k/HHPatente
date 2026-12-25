@@ -3,15 +3,18 @@ import {
   EXAM_RULES,
   type Exam,
   examQuerySchema,
+  LESSON_QUIZ,
   type Lesson,
+  type LessonQuiz,
   type LicenceCategory,
+  type Locale,
   licenceCategorySchema,
   localeQuerySchema,
   OFFERED_LICENCES,
   type Sign,
 } from "@hhpatente/shared";
 import { and, asc, eq, inArray, isNotNull, sql } from "drizzle-orm";
-import { Router } from "express";
+import { type Response, Router } from "express";
 import { z } from "zod";
 import type { Db } from "../db/client";
 import {
@@ -20,11 +23,14 @@ import {
   chapterVideos,
   questions,
   questionTranslations,
+  quizAnswers,
+  quizSessions,
   videoProgress,
 } from "../db/schema";
 import type { Auth } from "../lib/auth";
 import { allocateExam } from "../lib/exam-allocation";
 import { HttpError } from "../lib/http-error";
+import { lessonOverview } from "../lib/lessons";
 import { appliesTo, listChapters, selectQuestions } from "../lib/questions";
 import type { VideoLinks } from "../lib/video-links";
 import { getSession } from "../middleware/require-auth";
@@ -42,6 +48,20 @@ const chapterParamsSchema = licenceParamsSchema.extend({
 export function contentRouter(db: Db, auth: Auth, links: VideoLinks) {
   const router = Router();
   const unlocked = requireLicence(db, auth);
+
+  /** The signed-in learner's lesson of one chapter (404 outside the licence's syllabus). */
+  async function lessonFor(
+    res: Response,
+    licence: LicenceCategory,
+    chapterId: number,
+    locale: Locale,
+  ) {
+    const { user } = getSession(res);
+    const overview = await lessonOverview(db, licence, locale, user);
+    const lesson = overview.find((l) => l.chapter.id === chapterId);
+    if (!lesson) throw new HttpError(404, "Chapter not found for this licence");
+    return { user, lesson, overview };
+  }
 
   /** Chapters of one licence's syllabus, in order, with titles in the requested locale. */
   router.get("/licences/:licence/chapters", async (req, res) => {
@@ -69,8 +89,8 @@ export function contentRouter(db: Db, auth: Auth, links: VideoLinks) {
   router.get("/licences/:licence/chapters/:chapterId/lesson", unlocked, async (req, res) => {
     const { licence, chapterId } = chapterParamsSchema.parse(req.params);
     const { locale } = localeQuerySchema.parse(req.query);
-    const chapter = (await listChapters(db, licence, locale)).find((c) => c.id === chapterId);
-    if (!chapter) throw new HttpError(404, "Chapter not found for this licence");
+    const { lesson: overview } = await lessonFor(res, licence, chapterId, locale);
+    const { chapter } = overview;
 
     const versions = await db
       .select()
@@ -115,8 +135,73 @@ export function contentRouter(db: Db, auth: Auth, links: VideoLinks) {
         progress:
           positionSeconds === null ? null : { positionSeconds, completed: completed ?? false },
       })),
+      status: overview.status,
+      quizSize: overview.quizSize,
     };
     res.json(lesson);
+  });
+
+  /** The learner's status for every lesson of the licence, in syllabus order. */
+  router.get("/licences/:licence/lessons", unlocked, async (req, res) => {
+    const { licence } = licenceParamsSchema.parse(req.params);
+    const { locale } = localeQuerySchema.parse(req.query);
+    const overview = await lessonOverview(db, licence, locale, getSession(res).user);
+    res.json(overview.map((l) => l.status));
+  });
+
+  /**
+   * Start an attempt at the lesson quiz: LESSON_QUIZ.questionCount random questions of the
+   * chapter, recorded as a "lesson" quiz session. Answer and finish it with the sessions API;
+   * passing it opens the next lesson. 403 `lesson_locked`; 409 `watch_first` until every video
+   * part of the chapter has been watched.
+   */
+  router.post("/licences/:licence/chapters/:chapterId/lesson-quiz", unlocked, async (req, res) => {
+    const { licence, chapterId } = chapterParamsSchema.parse(req.params);
+    const { locale } = localeQuerySchema.parse(req.query);
+    const { lesson, user } = await lessonFor(res, licence, chapterId, locale);
+    if (lesson.status.locked) {
+      res.status(403).json({ error: "lesson_locked" });
+      return;
+    }
+    if (lesson.status.hasVideos && !lesson.status.watched && user.role !== "admin") {
+      res.status(409).json({ error: "watch_first" });
+      return;
+    }
+    const picked = await selectQuestions(db, {
+      licence,
+      chapterId,
+      locale,
+      sample: LESSON_QUIZ.questionCount,
+    });
+    if (picked.length === 0) throw new HttpError(404, "No questions available for this lesson");
+
+    const sessionId = await db.transaction(async (tx) => {
+      const [session] = await tx
+        .insert(quizSessions)
+        .values({
+          userId: user.id,
+          licence,
+          mode: "lesson",
+          chapterId,
+          questionCount: picked.length,
+        })
+        .returning({ id: quizSessions.id });
+      if (!session) throw new Error("Quiz session not created");
+      // The questions are fixed up front, so only these can be answered in this session.
+      await tx
+        .insert(quizAnswers)
+        .values(
+          picked.map((q, i) => ({ sessionId: session.id, questionId: q.id, position: i + 1 })),
+        );
+      return session.id;
+    });
+
+    const quiz: LessonQuiz = {
+      sessionId,
+      passPercent: LESSON_QUIZ.passPercent,
+      questions: picked,
+    };
+    res.status(201).json(quiz);
   });
 
   /**

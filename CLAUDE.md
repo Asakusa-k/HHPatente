@@ -142,6 +142,11 @@ Each upload replaces all files on the site.
   stays watched); `GET /v1/licences/:l/video-progress` counts watched parts per chapter. Resume
   and "watched" rules: `videoResumeAt` / `isVideoWatched` in `@hhpatente/shared`. The app plays
   them with `expo-video` (Picture in Picture on). Server steps: `docs/deploy.md`.
+- **Lesson quizzes** (`docs/lesson-quizzes.md`): each theory lesson ends with a quiz (`lesson` quiz
+  mode, `LESSON_QUIZ` in `packages/shared/src/lesson.ts`) that opens once every video part of the
+  chapter is watched; passing it opens the next lesson (`LESSONS_IN_ORDER`). Scores are in
+  `lesson_progress`. Dashboard only so far: the mobile app has the videos but not the quiz or the
+  lesson order.
 
 ## Plans
 

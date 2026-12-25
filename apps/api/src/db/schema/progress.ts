@@ -87,3 +87,33 @@ export const videoProgress = pgTable(
     check("video_progress_position_nonnegative", sql`${t.positionSeconds} >= 0`),
   ],
 );
+
+/** A learner's lesson quizzes, per licence and chapter; passing one opens the next lesson. */
+export const lessonProgress = pgTable(
+  "lesson_progress",
+  {
+    userId: text()
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    licence: licenceEnum().notNull(),
+    chapterId: bigint({ mode: "number" })
+      .notNull()
+      .references(() => chapters.id, { onDelete: "cascade" }),
+    /** First time the lesson quiz was passed. */
+    passedAt: timestamp({ withTimezone: true }),
+    /** Best lesson quiz score in percent. */
+    bestScore: integer(),
+    updatedAt: timestamp({ withTimezone: true })
+      .notNull()
+      .defaultNow()
+      .$onUpdate(() => new Date()),
+  },
+  (t) => [
+    primaryKey({ columns: [t.userId, t.licence, t.chapterId] }),
+    index().on(t.chapterId),
+    check(
+      "lesson_progress_best_score_range",
+      sql`${t.bestScore} is null or ${t.bestScore} between 0 and 100`,
+    ),
+  ],
+);

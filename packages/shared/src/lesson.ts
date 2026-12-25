@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { licenceCategorySchema } from "./exam";
 import { localeSchema } from "./i18n";
+import { quizQuestionSchema } from "./quiz";
 
 /**
  * Lesson text uses a small Markdown subset, rendered the same way by the dashboard and the app:
@@ -100,6 +101,10 @@ export const lessonSchema = z.object({
   videoUrl: z.string().nullable(),
   /** The chapter's own video parts in order, in any spoken language; empty when none. */
   videos: z.array(chapterVideoSchema),
+  /** Where the learner is with this lesson (watched, quiz passed, locked). */
+  status: z.lazy(() => lessonStatusSchema),
+  /** Questions in this lesson's quiz (fewer when the chapter has fewer). */
+  quizSize: z.number().int().nonnegative(),
 });
 
 export type Lesson = z.infer<typeof lessonSchema>;
@@ -121,6 +126,66 @@ export const lessonUpdateSchema = z.object({
 });
 
 export type LessonUpdate = z.infer<typeof lessonUpdateSchema>;
+
+/**
+ * The quiz after each lesson: questions drawn from the lesson's chapter, and the share of right
+ * answers needed to pass it.
+ */
+export const LESSON_QUIZ = { questionCount: 10, passPercent: 80 } as const;
+
+/**
+ * When true, a lesson opens only once the quiz of the previous lesson (in syllabus order) is
+ * passed. Admins can always open every lesson.
+ */
+export const LESSONS_IN_ORDER = true;
+
+/** Score of a quiz in whole percent. */
+export function quizScore(questionCount: number, errorCount: number): number {
+  if (questionCount <= 0) return 0;
+  return Math.round(((questionCount - errorCount) / questionCount) * 100);
+}
+
+/** Whether a lesson quiz with this many mistakes is passed (see LESSON_QUIZ). */
+export function isLessonQuizPassed(questionCount: number, errorCount: number): boolean {
+  if (questionCount <= 0) return false;
+  return (questionCount - errorCount) * 100 >= LESSON_QUIZ.passPercent * questionCount;
+}
+
+/** A learner's state for one lesson (GET /v1/licences/:licence/lessons). */
+export const lessonStatusSchema = z.object({
+  chapterId: z.number().int(),
+  position: z.number().int().positive(),
+  /** The chapter has video parts; all of them must be watched before the quiz. */
+  hasVideos: z.boolean(),
+  /** Every video part of the chapter was watched (see `videoProgressInputSchema`). */
+  watched: z.boolean(),
+  /** The lesson quiz was passed at least once. */
+  passed: z.boolean(),
+  /** Best lesson quiz score in percent; null before the first attempt. */
+  bestScore: z.number().int().nullable(),
+  /** Locked until the previous lesson's quiz is passed (see LESSONS_IN_ORDER). */
+  locked: z.boolean(),
+});
+
+export type LessonStatus = z.infer<typeof lessonStatusSchema>;
+
+/**
+ * Which lessons are locked, for lessons in syllabus order: each one needs the previous lesson's
+ * quiz passed. `unlockAll` (admins, or LESSONS_IN_ORDER off) opens everything.
+ */
+export function lessonLocks(passed: readonly boolean[], unlockAll = !LESSONS_IN_ORDER): boolean[] {
+  return passed.map((_, i) => !unlockAll && i > 0 && !passed[i - 1]);
+}
+
+/** POST /v1/licences/:licence/chapters/:id/lesson-quiz: a new attempt at the lesson quiz. */
+export const lessonQuizSchema = z.object({
+  /** Quiz session: answer with PUT /v1/sessions/:id/answers/:questionId, then finish it. */
+  sessionId: z.number().int(),
+  passPercent: z.number().int(),
+  questions: z.array(quizQuestionSchema),
+});
+
+export type LessonQuiz = z.infer<typeof lessonQuizSchema>;
 
 /** A run of lesson text, bold or not. */
 export interface LessonSpan {

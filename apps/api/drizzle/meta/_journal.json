@@ -50,6 +50,13 @@
       "when": 1797889243469,
       "tag": "0006_video_progress",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1798190423294,
+      "tag": "0007_lesson_quizzes",
+      "breakpoints": true
     }
   ]
 }
