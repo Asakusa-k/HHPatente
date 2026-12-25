@@ -25,6 +25,7 @@ A vehicle turning **left** gives way to vehicles coming **from the opposite dire
 ## Solving the exam exercises
 
 In exam questions with several vehicles at a junction:
+
 - first look at each vehicle's **signs**;
 - then apply **priority to the right** between vehicles with the same sign;
 - a vehicle turning left waits for the one coming from the opposite direction.

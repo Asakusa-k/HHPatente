@@ -16,6 +16,7 @@
     "auth:generate": "pnpm dlx auth@latest generate --config auth.cli.ts --output .auth-schema.generated.ts -y",
     "content:import": "node --env-file-if-exists=.env --import tsx src/import/official/run.ts",
     "content:lessons": "node --env-file-if-exists=.env --import tsx src/import/lessons.ts",
+    "content:videos": "node --env-file-if-exists=.env --import tsx src/import/videos.ts",
     "make-admin": "node --env-file-if-exists=.env --import tsx src/scripts/make-admin.ts"
   },
   "dependencies": {

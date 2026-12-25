@@ -133,6 +133,15 @@ Each upload replaces all files on the site.
   Markdown subset parsed by `parseLesson` in `@hhpatente/shared`, plus an optional video URL).
   Admins edit them in the dashboard (Translations → Lesson). Lesson drafts need review by the
   instructor before learners rely on them.
+- Lesson videos (the instructor's own, Urdu for Patente B) are files in `VIDEO_DIR`
+  (`<licence>/chapter-NN/*.mp4`), registered in `chapter_videos` by `pnpm content:videos`
+  (order, pages and titles parsed from the file names in `src/import/video-files.ts`). The lesson
+  response carries them with signed links that expire (`src/lib/video-links.ts`); `GET
+  /v1/videos/:id` streams them with range support. Learners' place in each part is saved with
+  `PUT /v1/videos/:id/progress` (`video_progress`, shared by dashboard and app; a watched part
+  stays watched); `GET /v1/licences/:l/video-progress` counts watched parts per chapter. Resume
+  and "watched" rules: `videoResumeAt` / `isVideoWatched` in `@hhpatente/shared`. The app plays
+  them with `expo-video` (Picture in Picture on). Server steps: `docs/deploy.md`.
 
 ## Plans
 

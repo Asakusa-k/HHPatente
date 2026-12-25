@@ -6,6 +6,7 @@ export default [
     index("routes/home.tsx"),
     route("reading", "routes/reading.tsx"),
     route("reading/:id", "routes/reading-chapter.tsx"),
+    route("videos", "routes/videos.tsx"),
     route("chapters", "routes/chapters.tsx"),
     route("chapters/:id", "routes/chapter-practice.tsx"),
     route("exam", "routes/exam.tsx"),

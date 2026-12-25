@@ -25,6 +25,7 @@ Chi svolta a **sinistra** dà la precedenza ai veicoli che arrivano **di fronte*
 ## Come si risolvono gli esercizi
 
 Negli esercizi d'esame con più veicoli all'incrocio:
+
 - prima si guardano i **segnali** di ciascun veicolo;
 - poi si applica la **precedenza a destra** tra chi ha lo stesso segnale;
 - chi svolta a sinistra aspetta chi viene di fronte.

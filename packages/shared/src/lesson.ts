@@ -8,6 +8,80 @@ import { localeSchema } from "./i18n";
  */
 export const LESSON_MAX_LENGTH = 40_000;
 
+/** One part of a chapter's own video lessons (our uploaded videos, not an external link). */
+export const chapterVideoSchema = z.object({
+  id: z.number().int(),
+  /** 1-based order within the chapter. */
+  position: z.number().int().positive(),
+  /** Topic as the teacher named it (usually Italian); null when none. */
+  title: z.string().nullable(),
+  /** Book pages covered, e.g. "682–683"; null when unknown. */
+  pages: z.string().nullable(),
+  /** Spoken language. */
+  locale: localeSchema,
+  /** Streaming link, valid for about a day; fetch the lesson again for a fresh one. */
+  url: z.string(),
+  /** Length in whole seconds; null when the file could not be read. */
+  durationSeconds: z.number().int().nonnegative().nullable(),
+  /** Where the signed-in learner got to; null when they never started it. */
+  progress: z
+    .object({ positionSeconds: z.number().int().nonnegative(), completed: z.boolean() })
+    .nullable(),
+});
+
+export type ChapterVideo = z.infer<typeof chapterVideoSchema>;
+
+/** Number of video parts per chapter id (GET /v1/licences/:licence/video-counts, public). */
+export const videoCountsSchema = z.record(z.string(), z.number().int());
+
+export type VideoCounts = z.infer<typeof videoCountsSchema>;
+
+/** PUT /v1/videos/:id/progress: how far the learner got. Once completed, a part stays completed. */
+export const videoProgressInputSchema = z.object({
+  positionSeconds: z.number().int().nonnegative(),
+  completed: z.boolean().default(false),
+});
+
+export type VideoProgressInput = z.input<typeof videoProgressInputSchema>;
+
+/**
+ * GET /v1/licences/:licence/video-progress (signed in): watched parts per chapter id, with the
+ * same keys as the video counts.
+ */
+export const videoWatchedSchema = z.record(z.string(), z.number().int());
+
+export type VideoWatched = z.infer<typeof videoWatchedSchema>;
+
+/** A part counts as watched from this share of its length (closing words can be skipped). */
+export const VIDEO_WATCHED_SHARE = 0.95;
+
+/** True when this position means the learner has seen the part. */
+export function isVideoWatched(positionSeconds: number, durationSeconds: number | null): boolean {
+  return !!durationSeconds && positionSeconds >= durationSeconds * VIDEO_WATCHED_SHARE;
+}
+
+/**
+ * Where to start a part: where the learner stopped, unless they finished it or had barely
+ * started (then from the beginning). A few seconds back, so they hear the sentence again.
+ */
+export function videoResumeAt(
+  progress: { positionSeconds: number; completed: boolean } | null,
+  durationSeconds: number | null,
+): number {
+  if (!progress || progress.completed || progress.positionSeconds < 15) return 0;
+  if (durationSeconds && progress.positionSeconds > durationSeconds - 15) return 0;
+  return Math.max(0, progress.positionSeconds - 3);
+}
+
+/** Video length for lists: "26:05", or "1:04:10" from an hour. */
+export function formatVideoDuration(seconds: number): string {
+  const s = Math.max(0, Math.round(seconds));
+  const h = Math.floor(s / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  const two = (n: number) => String(n).padStart(2, "0");
+  return h > 0 ? `${h}:${two(m)}:${two(s % 60)}` : `${m}:${two(s % 60)}`;
+}
+
 /** The reading material of one chapter (GET /v1/licences/:licence/chapters/:id/lesson). */
 export const lessonSchema = z.object({
   chapterId: z.number().int(),
@@ -24,6 +98,8 @@ export const lessonSchema = z.object({
   body: z.string().nullable(),
   /** Video for the requested locale, else the Italian one; null when there is none yet. */
   videoUrl: z.string().nullable(),
+  /** The chapter's own video parts in order, in any spoken language; empty when none. */
+  videos: z.array(chapterVideoSchema),
 });
 
 export type Lesson = z.infer<typeof lessonSchema>;

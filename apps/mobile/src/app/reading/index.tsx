@@ -8,12 +8,15 @@ import { Ltr } from "@/components/ltr";
 import { RequireLicence } from "@/components/require-licence";
 import { Screen } from "@/components/screen";
 import { StateView } from "@/components/state-view";
-import { useChapters } from "@/lib/api";
+import { useChapters, useVideoCounts, useVideoWatched } from "@/lib/api";
 import { useI18n } from "@/lib/i18n";
 import { usePrefs } from "@/lib/prefs";
 import { colors, radius } from "@/lib/theme";
 
-/** Theory: one lesson per chapter of the licence's syllabus. */
+/**
+ * Theory: one lesson per chapter of the licence's syllabus, with how many video parts each has
+ * and how many the learner has watched (the app's version of the dashboard's Videos page).
+ */
 export default function ReadingScreen() {
   const { t } = useI18n();
   const { licence } = usePrefs();
@@ -30,6 +33,9 @@ export default function ReadingScreen() {
 
 function ChapterList() {
   const chapters = useChapters();
+  // Extras: the list works without them.
+  const counts = useVideoCounts();
+  const watched = useVideoWatched();
   if (!chapters.data) {
     return <StateView error={chapters.error} onRetry={() => chapters.refetch()} />;
   }
@@ -38,13 +44,27 @@ function ChapterList() {
       data={chapters.data}
       keyExtractor={(c) => String(c.id)}
       contentContainerStyle={styles.list}
-      renderItem={({ item }) => <LessonRow chapter={item} />}
+      renderItem={({ item }) => (
+        <LessonRow
+          chapter={item}
+          videos={counts.data?.[String(item.id)] ?? 0}
+          watched={watched.data?.[String(item.id)] ?? 0}
+        />
+      )}
     />
   );
 }
 
-function LessonRow({ chapter }: { chapter: Chapter }) {
-  const { rtl } = useI18n();
+function LessonRow({
+  chapter,
+  videos,
+  watched,
+}: {
+  chapter: Chapter;
+  videos: number;
+  watched: number;
+}) {
+  const { rtl, t, format } = useI18n();
   const { locale } = usePrefs();
   return (
     <Pressable
@@ -64,6 +84,21 @@ function LessonRow({ chapter }: { chapter: Chapter }) {
             {chapter.titleIt}
           </Text>
         </Ltr>
+        {videos > 0 ? (
+          <View style={styles.videos}>
+            <SymbolView
+              name={{ ios: "play.circle.fill", android: "play_circle", web: "play_circle" }}
+              tintColor={watched >= videos ? colors.success : colors.red}
+              size={14}
+            />
+            <Text style={styles.videosText}>
+              {format(t.videoCount, { count: videos })}
+              {watched > 0
+                ? ` · ${format(t.videoWatchedCount, { done: Math.min(watched, videos), total: videos })}`
+                : ""}
+            </Text>
+          </View>
+        ) : null}
       </View>
       <SymbolView
         name={{
@@ -100,5 +135,7 @@ const styles = StyleSheet.create({
   numberText: { fontSize: 17, fontWeight: "800", color: colors.green },
   texts: { flex: 1, gap: 3 },
   titleIt: { fontSize: 13, color: colors.textMuted, writingDirection: "ltr" },
+  videos: { flexDirection: "row", alignItems: "center", gap: 5, marginTop: 2 },
+  videosText: { fontSize: 12, fontWeight: "600", color: colors.textMuted },
   titleLocal: { fontSize: 16, fontWeight: "700", color: colors.text },
 });

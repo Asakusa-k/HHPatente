@@ -26,6 +26,8 @@ const envSchema = z.object({
   DATABASE_URL: z.url(),
   /** Folder for question images and other media, served at /media. */
   MEDIA_DIR: z.string().default("storage/media"),
+  /** Folder of the video lessons (<licence>/chapter-NN/*.mp4), streamed only to learners. */
+  VIDEO_DIR: z.string().default("storage/videos"),
 
   /** At least 32 characters. Generate with: openssl rand -base64 32 */
   BETTER_AUTH_SECRET: z.string().min(32),

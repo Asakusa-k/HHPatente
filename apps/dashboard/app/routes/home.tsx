@@ -18,9 +18,10 @@ export function meta(_: Route.MetaArgs) {
 
 type Section = keyof Messages["tiles"] | "prices";
 
-/** The three ways to study, shown large; each has its own colour from the sidebar. */
+/** The main ways to study, shown large; each has its own colour. */
 const MAIN: { to: string; tile: Section; colour: string }[] = [
   { to: "/reading", tile: "reading", colour: "bg-sky-700 hover:bg-sky-800" },
+  { to: "/videos", tile: "videos", colour: "bg-rose-700 hover:bg-rose-800" },
   { to: "/chapters", tile: "chapters", colour: "bg-emerald-700 hover:bg-emerald-800" },
   { to: "/exam", tile: "exam", colour: "bg-navy hover:bg-navy-light" },
 ];
@@ -110,7 +111,7 @@ export default function Home() {
           <Link
             key={s.to}
             to={s.to}
-            className={`flex items-center gap-4 rounded-3xl p-6 text-white shadow-sm transition-colors lg:col-span-4 ${s.colour}`}
+            className={`flex items-center gap-4 rounded-3xl p-6 text-white shadow-sm transition-colors sm:col-span-1 lg:col-span-3 ${s.colour}`}
           >
             <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-white/15">
               <Icon className="size-7" aria-hidden="true" />

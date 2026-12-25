@@ -73,6 +73,20 @@ export interface Messages {
   lessonInItalian: string;
   practiseChapter: string;
   videoLesson: string;
+  /** Subtitle of the video section. */
+  videosIntro: string;
+  /** {count} */
+  videoCount: string;
+  /** {n} */
+  videoPart: string;
+  /** {pages} */
+  videoPages: string;
+  /** {language}: the spoken language's name. */
+  videoSpoken: string;
+  noVideos: string;
+  videoError: string;
+  videoWatched: string;
+  videoWatchedCount: string;
   noSigns: string;
   examQuestions: string;
   examMinutes: string;
@@ -174,6 +188,15 @@ const it: Messages = {
   lessonInItalian: "Lezione in italiano.",
   practiseChapter: "Esercitati su questo capitolo",
   videoLesson: "Videolezione",
+  videosIntro: "Le videolezioni, capitolo per capitolo.",
+  videoCount: "{count} video",
+  videoPart: "Parte {n}",
+  videoPages: "Pagine {pages}",
+  videoSpoken: "Spiegato in {language}",
+  noVideos: "Per questo capitolo non ci sono ancora video.",
+  videoError: "Non è stato possibile riprodurre il video. Controlla la connessione e riprova.",
+  videoWatched: "Visto",
+  videoWatchedCount: "{done} di {total} visti",
   noSigns: "Per questa patente non ci sono segnali con immagine.",
   prices: "Prezzi",
   pricesSubtitle: "Una patente, un prezzo. Paghi una volta e studi tutto per 30 giorni.",
@@ -282,6 +305,15 @@ const en: Messages = {
   lessonInItalian: "Not translated into your language yet. Here is the Italian lesson.",
   practiseChapter: "Practise this chapter",
   videoLesson: "Video lesson",
+  videosIntro: "Video lessons, chapter by chapter.",
+  videoCount: "{count} videos",
+  videoPart: "Part {n}",
+  videoPages: "Pages {pages}",
+  videoSpoken: "Explained in {language}",
+  noVideos: "No videos for this chapter yet.",
+  videoError: "This video could not be played. Check your connection and try again.",
+  videoWatched: "Watched",
+  videoWatchedCount: "{done} of {total} watched",
   noSigns: "There are no road-sign pictures for this licence.",
   prices: "Prices",
   pricesSubtitle: "One licence, one price. Pay once and study everything for 30 days.",
@@ -390,6 +422,15 @@ const pa: Messages = {
   lessonInItalian: "Haje tuhadi boli vich tarjuma nahi hoya. Eh Italian sabaq aa.",
   practiseChapter: "Is chapter di practice karo",
   videoLesson: "Video sabaq",
+  videosIntro: "Video sabaq, har chapter layi.",
+  videoCount: "{count} video",
+  videoPart: "Hissa {n}",
+  videoPages: "Safe {pages}",
+  videoSpoken: "{language} vich samjhaya gaya",
+  noVideos: "Is chapter layi hune video nahi ne.",
+  videoError: "Eh video chal nahi saki. Apna internet check karo te pher koshish karo.",
+  videoWatched: "Vekh li",
+  videoWatchedCount: "{total} vichon {done} vekhiyan",
   noSigns: "Is licence layi sadak de nishanan diyan tasveeran nahi ne.",
   prices: "Keemtan",
   pricesSubtitle:
@@ -499,6 +540,15 @@ const ur: Messages = {
   lessonInItalian: "ابھی آپ کی زبان میں ترجمہ نہیں ہوا۔ یہ اطالوی سبق ہے۔",
   practiseChapter: "اس باب کی مشق کریں",
   videoLesson: "ویڈیو سبق",
+  videosIntro: "ویڈیو اسباق، ہر باب کے لیے۔",
+  videoCount: "{count} ویڈیوز",
+  videoPart: "حصہ {n}",
+  videoPages: "صفحات {pages}",
+  videoSpoken: "{language} میں سمجھایا گیا",
+  noVideos: "اس باب کے لیے ابھی کوئی ویڈیو نہیں ہے۔",
+  videoError: "یہ ویڈیو نہیں چل سکی۔ اپنا انٹرنیٹ چیک کریں اور دوبارہ کوشش کریں۔",
+  videoWatched: "دیکھ لی",
+  videoWatchedCount: "{total} میں سے {done} دیکھ لیں",
   noSigns: "اس لائسنس کے لیے سڑک کے نشانات کی تصاویر نہیں ہیں۔",
   prices: "قیمتیں",
   pricesSubtitle: "ایک لائسنس، ایک قیمت۔ ایک بار ادائیگی کریں اور 30 دن تک سب کچھ پڑھیں۔",
@@ -607,6 +657,15 @@ const hi: Messages = {
   lessonInItalian: "अभी आपकी भाषा में अनुवाद नहीं हुआ है। यह इतालवी पाठ है।",
   practiseChapter: "इस अध्याय का अभ्यास करें",
   videoLesson: "वीडियो पाठ",
+  videosIntro: "वीडियो पाठ, हर अध्याय के लिए।",
+  videoCount: "{count} वीडियो",
+  videoPart: "भाग {n}",
+  videoPages: "पृष्ठ {pages}",
+  videoSpoken: "{language} में समझाया गया",
+  noVideos: "इस अध्याय के लिए अभी कोई वीडियो नहीं है।",
+  videoError: "यह वीडियो नहीं चल सका। अपना इंटरनेट जाँचें और फिर से कोशिश करें।",
+  videoWatched: "देख लिया",
+  videoWatchedCount: "{total} में से {done} देखे",
   noSigns: "इस लाइसेंस के लिए सड़क संकेतों की तस्वीरें नहीं हैं।",
   prices: "कीमतें",
   pricesSubtitle: "एक लाइसेंस, एक कीमत। एक बार भुगतान करें और 30 दिन तक सब कुछ पढ़ें।",
@@ -715,6 +774,15 @@ const ps: Messages = {
   lessonInItalian: "لا ستاسو په ژبه نه دی ژباړل شوی. دا ایټالوي لوست دی.",
   practiseChapter: "د دې فصل تمرین وکړئ",
   videoLesson: "ویډیو لوست",
+  videosIntro: "ویډیو لوستونه، هر څپرکي لپاره.",
+  videoCount: "{count} ویډیوګانې",
+  videoPart: "برخه {n}",
+  videoPages: "پاڼې {pages}",
+  videoSpoken: "په {language} کې تشریح شوی",
+  noVideos: "د دې څپرکي لپاره لا ویډیو نشته.",
+  videoError: "دا ویډیو ونه چلېده. خپل انټرنیټ وګورئ او بیا هڅه وکړئ.",
+  videoWatched: "کتل شوې",
+  videoWatchedCount: "له {total} څخه {done} کتل شوې",
   noSigns: "د دې جواز لپاره د سړک د نښو انځورونه نشته.",
   prices: "بیې",
   pricesSubtitle: "یو جواز، یوه بیه. یو ځل پیسې ورکړئ او ۳۰ ورځې هر څه ولولئ.",

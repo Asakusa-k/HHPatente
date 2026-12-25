@@ -14,11 +14,20 @@ import { and, asc, eq, inArray, isNotNull, sql } from "drizzle-orm";
 import { Router } from "express";
 import { z } from "zod";
 import type { Db } from "../db/client";
-import { chapterLessons, chapterLicences, questions, questionTranslations } from "../db/schema";
+import {
+  chapterLessons,
+  chapterLicences,
+  chapterVideos,
+  questions,
+  questionTranslations,
+  videoProgress,
+} from "../db/schema";
 import type { Auth } from "../lib/auth";
 import { allocateExam } from "../lib/exam-allocation";
 import { HttpError } from "../lib/http-error";
 import { appliesTo, listChapters, selectQuestions } from "../lib/questions";
+import type { VideoLinks } from "../lib/video-links";
+import { getSession } from "../middleware/require-auth";
 import { requireLicence } from "../middleware/require-licence";
 
 const licenceParamsSchema = z.object({ licence: licenceCategorySchema });
@@ -30,7 +39,7 @@ const chapterParamsSchema = licenceParamsSchema.extend({
  * Syllabus and study content. The chapter list and the stats are public (the website shows
  * them); everything else needs the licence unlocked (`requireLicence`).
  */
-export function contentRouter(db: Db, auth: Auth) {
+export function contentRouter(db: Db, auth: Auth, links: VideoLinks) {
   const router = Router();
   const unlocked = requireLicence(db, auth);
 
@@ -53,8 +62,9 @@ export function contentRouter(db: Db, auth: Auth) {
   });
 
   /**
-   * A chapter's reading material: the Italian lesson, the lesson in the requested locale and
-   * the video (in that locale, else the Italian one).
+   * A chapter's reading material: the Italian lesson, the lesson in the requested locale, the
+   * video link (in that locale, else the Italian one) and our own video parts with streaming
+   * links (only handed out here, behind the licence check).
    */
   router.get("/licences/:licence/chapters/:chapterId/lesson", unlocked, async (req, res) => {
     const { licence, chapterId } = chapterParamsSchema.parse(req.params);
@@ -68,6 +78,27 @@ export function contentRouter(db: Db, auth: Auth) {
       .where(eq(chapterLessons.chapterId, chapterId));
     const italian = versions.find((v) => v.locale === "it");
     const local = locale === "it" ? undefined : versions.find((v) => v.locale === locale);
+    const videos = await db
+      .select({
+        id: chapterVideos.id,
+        position: chapterVideos.position,
+        title: chapterVideos.title,
+        pages: chapterVideos.pages,
+        locale: chapterVideos.locale,
+        durationSeconds: chapterVideos.durationSeconds,
+        positionSeconds: videoProgress.positionSeconds,
+        completed: videoProgress.completed,
+      })
+      .from(chapterVideos)
+      .leftJoin(
+        videoProgress,
+        and(
+          eq(videoProgress.videoId, chapterVideos.id),
+          eq(videoProgress.userId, getSession(res).user.id),
+        ),
+      )
+      .where(eq(chapterVideos.chapterId, chapterId))
+      .orderBy(asc(chapterVideos.position));
     const lesson: Lesson = {
       chapterId,
       licence,
@@ -78,6 +109,12 @@ export function contentRouter(db: Db, auth: Auth) {
       bodyIt: italian?.body ?? null,
       body: local?.body ?? null,
       videoUrl: local?.videoUrl ?? italian?.videoUrl ?? null,
+      videos: videos.map(({ positionSeconds, completed, ...v }) => ({
+        ...v,
+        url: links.url(v.id),
+        progress:
+          positionSeconds === null ? null : { positionSeconds, completed: completed ?? false },
+      })),
     };
     res.json(lesson);
   });

@@ -1,6 +1,7 @@
 import { chapterIcon, chapterShortTitle } from "@hhpatente/shared";
 import { ArrowLeft, ArrowRight, ClipboardCheck, PencilLine } from "lucide-react";
 import { Link, Navigate, NavLink, useParams } from "react-router";
+import { ChapterVideos } from "~/components/chapter-videos";
 import { LessonBody, LessonVideo } from "~/components/lesson-body";
 import { RequireLicence } from "~/components/require-licence";
 import { StateView } from "~/components/state-view";
@@ -15,8 +16,8 @@ export function meta(_: Route.MetaArgs) {
 }
 
 /**
- * One chapter's lesson: a header with the chapter's icon and names, the video and text in the
- * learner's language (Italian text with a note when not translated yet), and a side panel with
+ * One chapter's lesson: a header with the chapter's icon and names, the chapter's video parts,
+ * any linked video, the text in the learner's language (Italian text with a note when not translated yet), and a side panel with
  * the practise button and the other chapters of this licence.
  */
 function ReadingChapterContent() {
@@ -89,6 +90,14 @@ function ReadingChapterContent() {
 
       <div className="grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1fr)_18rem]">
         <article className="min-w-0 space-y-6">
+          {l.videos.length > 0 ? (
+            <ChapterVideos
+              key={chapterId}
+              videos={l.videos}
+              refresh={async () => (await lesson.refetch()).data?.videos}
+            />
+          ) : null}
+
           {l.videoUrl ? (
             <section className="overflow-hidden rounded-3xl bg-white p-4 shadow-sm">
               <h2 className="mb-3 px-2 font-bold text-slate-500">{t.videoLesson}</h2>

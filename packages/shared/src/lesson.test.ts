@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { parseLesson, youtubeId } from "./lesson";
+import {
+  formatVideoDuration,
+  isVideoWatched,
+  parseLesson,
+  videoResumeAt,
+  youtubeId,
+} from "./lesson";
 
 describe("parseLesson", () => {
   it("reads headings, paragraphs, bullet lists and bold text", () => {
@@ -45,5 +51,30 @@ describe("youtubeId", () => {
     ["not a url", null],
   ])("%s → %s", (url, id) => {
     expect(youtubeId(url)).toBe(id);
+  });
+});
+
+describe("video progress", () => {
+  it("resumes a little before where the learner stopped", () => {
+    expect(videoResumeAt({ positionSeconds: 600, completed: false }, 1500)).toBe(597);
+  });
+
+  it("starts from the beginning when new, barely started, finished or nearly finished", () => {
+    expect(videoResumeAt(null, 1500)).toBe(0);
+    expect(videoResumeAt({ positionSeconds: 10, completed: false }, 1500)).toBe(0);
+    expect(videoResumeAt({ positionSeconds: 600, completed: true }, 1500)).toBe(0);
+    expect(videoResumeAt({ positionSeconds: 1490, completed: false }, 1500)).toBe(0);
+  });
+
+  it("counts a part as watched from 95% of its length", () => {
+    expect(isVideoWatched(950, 1000)).toBe(true);
+    expect(isVideoWatched(949, 1000)).toBe(false);
+    expect(isVideoWatched(5000, null)).toBe(false);
+  });
+
+  it("formats lengths as m:ss or h:mm:ss", () => {
+    expect(formatVideoDuration(65)).toBe("1:05");
+    expect(formatVideoDuration(1565.4)).toBe("26:05");
+    expect(formatVideoDuration(3850)).toBe("1:04:10");
   });
 });

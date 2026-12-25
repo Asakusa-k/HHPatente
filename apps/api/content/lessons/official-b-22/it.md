@@ -20,6 +20,7 @@ Stanchezza, malattia, emozioni forti e vista non corretta rendono la guida peric
 1. **Proteggere:** mettere in sicurezza il luogo (luci, triangolo).
 2. **Avvertire:** chiamare il **112**.
 3. **Soccorrere:**
+
 - non muovere i feriti, salvo pericolo; non togliere il casco ai motociclisti;
 - se una persona **non risponde ma respira**, metterla in **posizione laterale di sicurezza**;
 - se **non respira**, iniziare il **massaggio cardiaco** se si sa farlo;

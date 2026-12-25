@@ -14,6 +14,9 @@ import type {
   QuizQuestion,
   SessionResult,
   Sign,
+  VideoCounts,
+  VideoProgressInput,
+  VideoWatched,
 } from "@hhpatente/shared";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useCallback, useRef } from "react";
@@ -128,6 +131,65 @@ export function useLesson(chapterId: number) {
     queryFn: () =>
       apiFetch<Lesson>(`/v1/licences/${licence}/chapters/${chapterId}/lesson?locale=${locale}`),
   });
+}
+
+/** How many video parts each chapter of the current licence has (public). */
+export function useVideoCounts() {
+  const { licence } = usePrefs();
+  return useQuery({
+    queryKey: ["video-counts", licence],
+    queryFn: () => apiFetch<VideoCounts>(`/v1/licences/${licence}/video-counts`),
+  });
+}
+
+/** Watched video parts per chapter of the current licence, for the signed-in learner. */
+export function useVideoWatched() {
+  const { licence } = usePrefs();
+  return useQuery({
+    queryKey: ["video-watched", licence],
+    queryFn: () => apiFetch<VideoWatched>(`/v1/licences/${licence}/video-progress`),
+  });
+}
+
+/**
+ * Saves where the learner is in a video part. Never throws: losing one save only means
+ * resuming a little earlier. `keepalive` lets the last save finish when the page closes.
+ */
+export function useSaveVideoProgress() {
+  const queryClient = useQueryClient();
+  return useCallback(
+    (videoId: number, input: VideoProgressInput) => {
+      // Update cached lessons now, so the part list and a later visit show it straight away.
+      queryClient.setQueriesData<Lesson>({ queryKey: ["lesson"] }, (old) =>
+        old?.videos.some((v) => v.id === videoId)
+          ? {
+              ...old,
+              videos: old.videos.map((v) =>
+                v.id === videoId
+                  ? {
+                      ...v,
+                      progress: {
+                        positionSeconds: input.positionSeconds,
+                        completed: Boolean(v.progress?.completed || input.completed),
+                      },
+                    }
+                  : v,
+              ),
+            }
+          : old,
+      );
+      apiFetch(`/v1/videos/${videoId}/progress`, {
+        method: "PUT",
+        body: JSON.stringify(input),
+        keepalive: true,
+      })
+        .then(() => {
+          if (input.completed) queryClient.invalidateQueries({ queryKey: ["video-watched"] });
+        })
+        .catch(() => {});
+    },
+    [queryClient],
+  );
 }
 
 export function useAdminLessons(chapterId: number) {

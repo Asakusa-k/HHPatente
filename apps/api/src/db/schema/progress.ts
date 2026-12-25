@@ -13,7 +13,7 @@ import {
   timestamp,
 } from "drizzle-orm/pg-core";
 import { users } from "./auth";
-import { chapters, licenceEnum, questions } from "./content";
+import { chapters, chapterVideos, licenceEnum, questions } from "./content";
 
 /** Values and meaning: QUIZ_MODES in @hhpatente/shared. */
 export const quizModeEnum = pgEnum("quiz_mode", QUIZ_MODES);
@@ -63,4 +63,27 @@ export const quizAnswers = pgTable(
     answeredAt: timestamp({ withTimezone: true }),
   },
   (t) => [primaryKey({ columns: [t.sessionId, t.questionId] }), index().on(t.questionId)],
+);
+
+/** How far a learner got in one video part (one row per learner and part). */
+export const videoProgress = pgTable(
+  "video_progress",
+  {
+    userId: text()
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    videoId: bigint({ mode: "number" })
+      .notNull()
+      .references(() => chapterVideos.id, { onDelete: "cascade" }),
+    /** Last position the player reported, in whole seconds. */
+    positionSeconds: integer().notNull(),
+    /** Watched to (nearly) the end at least once; never goes back to false. */
+    completed: boolean().notNull().default(false),
+    updatedAt: timestamp({ withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.userId, t.videoId] }),
+    index().on(t.videoId),
+    check("video_progress_position_nonnegative", sql`${t.positionSeconds} >= 0`),
+  ],
 );

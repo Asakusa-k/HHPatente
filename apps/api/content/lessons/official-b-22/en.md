@@ -20,6 +20,7 @@ Tiredness, illness, strong emotions and uncorrected eyesight make driving danger
 1. **Protect:** make the scene safe (lights, warning triangle).
 2. **Alert:** call **112**.
 3. **Help:**
+
 - do not move the injured unless there is danger; do not remove a motorcyclist's helmet;
 - if someone **does not respond but is breathing**, put them in the **recovery position**;
 - if they are **not breathing**, start **chest compressions** if you know how;

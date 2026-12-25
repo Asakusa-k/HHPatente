@@ -17,15 +17,18 @@ export const TEST_WEBHOOK_AUTH = "test-revenuecat-webhook-secret";
 
 const MIGRATIONS_FOLDER = fileURLToPath(new URL("../../drizzle", import.meta.url));
 
-/** The real app on an in-memory Postgres (PGlite) with migrations and sample content applied. */
-export async function createTestApp() {
+/**
+ * The real app on an in-memory Postgres (PGlite) with migrations and sample content applied.
+ * `videoDir` points the video routes at a test folder.
+ */
+export async function createTestApp({ videoDir }: { videoDir?: string } = {}) {
   const client = new PGlite();
   const pglite = drizzle({ client, schema, casing: DB_CASING });
   await migrate(pglite, { migrationsFolder: MIGRATIONS_FOLDER });
   const db = pglite as unknown as Db;
   await seedSampleContent(db);
   const auth = createAuth(db, env);
-  const app = createApp({ db, auth, revenuecatWebhookAuth: TEST_WEBHOOK_AUTH });
+  const app = createApp({ db, auth, revenuecatWebhookAuth: TEST_WEBHOOK_AUTH, videoDir });
 
   /** A signed-in agent for a new learner, with `licences` unlocked (all by default). */
   async function learner(email: string, licences: readonly LicenceCategory[] = LICENCE_CATEGORIES) {

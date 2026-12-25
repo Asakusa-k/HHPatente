@@ -24,6 +24,7 @@ type TileKey = keyof Messages["tiles"];
 const LEARN: { to: string; tile: TileKey | "home" | "prices" }[] = [
   { to: "/", tile: "home" },
   { to: "/reading", tile: "reading" },
+  { to: "/videos", tile: "videos" },
   { to: "/chapters", tile: "chapters" },
   { to: "/exam", tile: "exam" },
   { to: "/mistakes", tile: "mistakes" },

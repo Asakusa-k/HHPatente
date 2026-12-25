@@ -2,6 +2,7 @@ import { chapterShortTitle } from "@hhpatente/shared";
 import { router, useLocalSearchParams } from "expo-router";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { AppHeader } from "@/components/app-header";
+import { ChapterVideos } from "@/components/chapter-videos";
 import { LessonBody, LessonVideo } from "@/components/lesson-body";
 import { RequireLicence } from "@/components/require-licence";
 import { Screen } from "@/components/screen";
@@ -11,7 +12,10 @@ import { useI18n } from "@/lib/i18n";
 import { usePrefs } from "@/lib/prefs";
 import { colors, radius, shadow } from "@/lib/theme";
 
-/** One chapter's lesson: video, text in the learner's language, Italian version, practise. */
+/**
+ * One chapter's lesson: our video parts (played in the app), any linked video, text in the learner's language,
+ * Italian version, practise.
+ */
 export default function LessonScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const chapterId = Number(id);
@@ -55,6 +59,14 @@ function LessonContent({ chapterId }: { chapterId: number }) {
 
   return (
     <ScrollView contentContainerStyle={styles.content}>
+      {l.videos.length > 0 ? (
+        <ChapterVideos
+          key={chapterId}
+          videos={l.videos}
+          refresh={async () => (await lesson.refetch()).data?.videos}
+        />
+      ) : null}
+
       {l.videoUrl ? (
         <View style={styles.section}>
           <Text style={styles.label}>{t.videoLesson}</Text>

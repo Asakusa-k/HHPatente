@@ -84,6 +84,36 @@ export const chapterLessons = pgTable(
   (t) => [primaryKey({ columns: [t.chapterId, t.locale] })],
 );
 
+/**
+ * Our own video lessons, several short parts per chapter, filled from the video folders by
+ * `pnpm content:videos`. The files live on the server (VIDEO_DIR) and are only streamed to
+ * learners who have the licence (signed links, see lib/video-links.ts).
+ */
+export const chapterVideos = pgTable(
+  "chapter_videos",
+  {
+    id: bigint({ mode: "number" }).primaryKey().generatedAlwaysAsIdentity(),
+    chapterId: bigint({ mode: "number" })
+      .notNull()
+      .references(() => chapters.id, { onDelete: "cascade" }),
+    /** Spoken language of the video. */
+    locale: localeEnum().notNull(),
+    /** Order within the chapter (by the book pages it covers). */
+    position: integer().notNull(),
+    /** Topic as named in the file, usually in Italian; null when the file names none. */
+    title: text(),
+    /** Book pages covered, e.g. "682–683". */
+    pages: text(),
+    /** Path under VIDEO_DIR, e.g. "b/chapter-16/<name>.mp4". */
+    file: text().notNull().unique(),
+    sizeBytes: bigint({ mode: "number" }).notNull(),
+    /** Length in whole seconds, read from the file; null when it could not be read. */
+    durationSeconds: integer(),
+    ...timestamps,
+  },
+  (t) => [index().on(t.chapterId, t.position)],
+);
+
 /** A true/false exam statement. The Italian text is the official exam wording. */
 export const questions = pgTable(
   "questions",
