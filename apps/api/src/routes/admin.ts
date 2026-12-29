@@ -11,7 +11,7 @@ import {
   TRANSLATION_LOCALES,
   userRoleSchema,
 } from "@hhpatente/shared";
-import { and, count, desc, eq, gt, isNull, type SQL, sql } from "drizzle-orm";
+import { and, count, desc, eq, type SQL, sql } from "drizzle-orm";
 import { Router } from "express";
 import { z } from "zod";
 import type { Db } from "../db/client";
@@ -20,14 +20,13 @@ import {
   chapterLicences,
   chapters,
   chapterTranslations,
-  licenceAccess,
   questions,
   questionTranslations,
   quizAnswers,
   quizSessions,
   users,
 } from "../db/schema";
-import { activeAccess, grantAccess, revokeLicence } from "../lib/access";
+import { accessByUser, activeAccess, grantAccess, revokeLicence } from "../lib/access";
 import type { Auth } from "../lib/auth";
 import { HttpError } from "../lib/http-error";
 import { appliesTo } from "../lib/questions";
@@ -259,17 +258,7 @@ export function adminRouter(db: Db, auth: Auth) {
       .orderBy(desc(users.createdAt))
       .limit(500);
 
-    const access = await db
-      .select({ userId: licenceAccess.userId })
-      .from(licenceAccess)
-      .where(and(isNull(licenceAccess.revokedAt), gt(licenceAccess.expiresAt, new Date())))
-      .groupBy(licenceAccess.userId);
-    const accessByUser = new Map(
-      await Promise.all(
-        access.map(async (a) => [a.userId, await activeAccess(db, a.userId)] as const),
-      ),
-    );
-
+    const access = await accessByUser(db);
     const body: AdminUser[] = rows.map((r) => ({
       id: r.id,
       name: r.name,
@@ -282,7 +271,8 @@ export function adminRouter(db: Db, auth: Auth) {
       examsTaken: Number(r.taken ?? 0),
       examsPassed: Number(r.passed ?? 0),
       lastActivity: iso(r.last),
-      access: accessByUser.get(r.id) ?? [],
+      access: access.get(r.id)?.access ?? [],
+      endedAccess: access.get(r.id)?.endedAccess ?? [],
     }));
     res.json(body);
   });

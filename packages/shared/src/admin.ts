@@ -58,8 +58,11 @@ export const adminUserSchema = z.object({
   examsTaken: z.number().int(),
   examsPassed: z.number().int(),
   lastActivity: z.string().nullable(),
-  /** Licences the learner can open now (paid or given by an admin). */
-  access: z.array(licenceAccessSchema),
+  /** Licences the learner can open now. `paid` is false when an admin gave all of it. */
+  access: z.array(licenceAccessSchema.extend({ paid: z.boolean() })),
+  /** Licences the learner could open before but can't now, and when that ended. */
+  endedAccess: z.array(z.object({ licence: licenceCategorySchema, endedAt: z.string() })),
 });
 
 export type AdminUser = z.infer<typeof adminUserSchema>;
+export type AdminUserAccess = AdminUser["access"][number];

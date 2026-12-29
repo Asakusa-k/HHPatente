@@ -1,5 +1,5 @@
-import type { LicenceAccess, LicenceCategory } from "@hhpatente/shared";
-import { and, eq, gt, isNull, lte, max } from "drizzle-orm";
+import type { AdminUser, LicenceAccess, LicenceCategory } from "@hhpatente/shared";
+import { and, eq, gt, isNull, lte, max, sql } from "drizzle-orm";
 import type { Db } from "../db/client";
 import { licenceAccess } from "../db/schema";
 
@@ -50,6 +50,43 @@ export async function activeAccess(
   for (const row of rows) {
     if (row.expiresAt && (await hasLicenceAccess(db, userId, row.licence, now))) {
       result.push({ licence: row.licence, expiresAt: new Date(row.expiresAt).toISOString() });
+    }
+  }
+  return result;
+}
+
+export type AccessSummary = Pick<AdminUser, "access" | "endedAccess">;
+
+/** Open and ended access of every user who ever had any, for the admin user list. */
+export async function accessByUser(db: Db, now = new Date()): Promise<Map<string, AccessSummary>> {
+  const { userId, licence, startsAt, expiresAt, revokedAt, source } = licenceAccess;
+  const at = now.toISOString();
+  const running = sql`${revokedAt} is null and ${expiresAt} > ${at}::timestamptz`;
+  const rows = await db
+    .select({
+      userId,
+      licence,
+      // Periods follow each other without gaps, so access is open once the first has started.
+      openUntil: sql<string | null>`case
+        when min(${startsAt}) filter (where ${running}) <= ${at}::timestamptz
+        then max(${expiresAt}) filter (where ${running}) end`,
+      paid: sql<boolean>`coalesce(bool_or(${source} = 'revenuecat') filter (where ${running}), false)`,
+      endedAt: sql<string>`max(least(${revokedAt}, ${expiresAt}))`,
+    })
+    .from(licenceAccess)
+    .groupBy(userId, licence)
+    .orderBy(licence);
+
+  const result = new Map<string, AccessSummary>();
+  for (const row of rows) {
+    const summary = result.get(row.userId) ?? { access: [], endedAccess: [] };
+    result.set(row.userId, summary);
+    if (row.openUntil) {
+      const until = new Date(row.openUntil).toISOString();
+      summary.access.push({ licence: row.licence, expiresAt: until, paid: row.paid });
+    } else if (new Date(row.endedAt) <= now) {
+      const endedAt = new Date(row.endedAt).toISOString();
+      summary.endedAccess.push({ licence: row.licence, endedAt });
     }
   }
   return result;

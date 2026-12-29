@@ -1,8 +1,16 @@
-import { ACCESS_PRODUCT_IDS, type Access, type Chapter, type Lesson } from "@hhpatente/shared";
+import {
+  ACCESS_PRODUCT_IDS,
+  type Access,
+  type AdminUser,
+  adminUserSchema,
+  type Chapter,
+  type Lesson,
+} from "@hhpatente/shared";
 import { eq } from "drizzle-orm";
 import request from "supertest";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { users } from "../db/schema";
+import { grantAccess } from "../lib/access";
 import { createTestApp, TEST_WEBHOOK_AUTH } from "../test/test-app";
 
 let ctx: Awaited<ReturnType<typeof createTestApp>>;
@@ -162,6 +170,38 @@ describe("admin access tools and lessons", () => {
       .send({ licence: "AM" })
       .expect(200);
     expect((await accessOf(learner)).licences).toEqual([]);
+  });
+
+  it("tells admins what is paid, what was given and what has ended", async () => {
+    const learner = await ctx.learner("history@example.com", ["B", "C"]);
+    await webhook(purchaseEvent(learner.userId)).expect(200); // B again, paid this time
+    const past = new Date(Date.now() - 40 * DAY_MS);
+    await grantAccess(ctx.db, {
+      userId: learner.userId,
+      licence: "D",
+      days: 30,
+      source: "admin",
+      from: past,
+    });
+    await admin
+      .post(`/v1/admin/users/${learner.userId}/access/revoke`)
+      .send({ licence: "C" })
+      .expect(200);
+
+    const list = adminUserSchema
+      .array()
+      .parse((await admin.get("/v1/admin/users").expect(200)).body);
+    const row = list.find((u) => u.id === learner.userId);
+    expect(row?.access).toEqual([{ licence: "B", expiresAt: expect.any(String), paid: true }]);
+    const days = (new Date(row?.access[0]?.expiresAt ?? 0).getTime() - Date.now()) / DAY_MS;
+    expect(Math.round(days)).toBe(60);
+    expect(row?.endedAccess.map((e) => e.licence)).toEqual(["C", "D"]);
+    const ended = new Date(row?.endedAccess[1]?.endedAt ?? 0).getTime();
+    expect(Math.round((Date.now() - ended) / DAY_MS)).toBe(10);
+    // Someone who never had access has neither.
+    const none = await ctx.learner("never@example.com", []);
+    const again = (await admin.get("/v1/admin/users")).body as AdminUser[];
+    expect(again.find((u) => u.id === none.userId)).toMatchObject({ access: [], endedAccess: [] });
   });
 
   it("saves lessons per language and serves them with the Italian text and video", async () => {
