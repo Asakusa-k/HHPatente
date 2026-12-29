@@ -1,0 +1,3002 @@
+{
+  "b:21341": {
+    "en": "The sign shown indicates a fuel station reserved only for vehicles powered by LPG",
+    "pa": "Ditta hoya sign dassda aa ke fuel station sirf GPL waliyan gaddiyan layi hi aa",
+    "ur": "دکھایا گیا نشان صرف ایل پی جی (LPG) پر چلنے والی گاڑیوں کے لیے پیٹرول پمپ کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न केवल एलपीजी (LPG) से चलने वाले वाहनों के लिए फ्यूल स्टेशन की जानकारी देता है"
+  },
+  "b:21342": {
+    "en": "The sign shown indicates a refinery",
+    "pa": "Dikhaya gaya sign ik refinery dassda aa",
+    "ur": "دکھایا گیا نشان ایک ریفائنری کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न एक रिफाइनरी की जानकारी देता है"
+  },
+  "b:21343": {
+    "en": "The sign shown forbids passage to vehicles carrying fuel",
+    "pa": "Dassya hoya sign unna vehicles nu langhna mana karda aa jo fuel (carburante) lai ke jande ne",
+    "ur": "دکھایا گیا نشان ایندھن لے جانے والی گاڑیوں کے گزرنے (transito) پر پابندی لگاتا ہے",
+    "hi": "दिखाया गया चिह्न ईंधन ले जाने वाले वाहनों के गुज़रने (transito) पर रोक लगाता है"
+  },
+  "b:21344": {
+    "en": "The sign shown gives advance warning of a temporary diversion.",
+    "pa": "Dikhaya gaya sign temporary diversion di pehlan di warning aa",
+    "ur": "دکھایا گیا نشان عارضی راستے کی تبدیلی (deviazione) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न अस्थायी रास्ते के बदलाव (deviazione) की पहले से चेतावनी देता है।"
+  },
+  "b:21345": {
+    "en": "The sign shown gives advance warning of a road closure due to ongoing works.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke kam chal reha hon karke sadak band hon wali aa",
+    "ur": "دکھایا گیا نشان کام جاری ہونے کی وجہ سے سڑک کی بندش کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न काम चलने की वजह से सड़क बंद होने की पहले से चेतावनी देता है।"
+  },
+  "b:21346": {
+    "en": "The sign shown is part of the temporary signs for road works.",
+    "pa": "Dassya gaya sign sadak te kamm (lavori sulla strada) layi temporary signs da hissa aa",
+    "ur": "دکھایا گیا نشان سڑک پر کام کے لیے عارضی نشانات کا حصہ ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क पर काम के लिए अस्थायी चिह्नों का हिस्सा है।"
+  },
+  "b:21347": {
+    "en": "The sign shown indicates the length of the diversion at the bottom.",
+    "pa": "Ditta hoya sign thalle wale hisse vich diversion di lambai dassda aa",
+    "ur": "دکھایا گیا نشان نیچے والے حصے میں راستے کی تبدیلی (deviazione) کی لمبائی بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न नीचे की तरफ रास्ते के बदलाव (deviazione) की लंबाई बताता है।"
+  },
+  "b:21348": {
+    "en": "The sign shown indicates that it is absolutely impossible to reach Novara.",
+    "pa": "Dikhaya gaya sign dassda aa ke Novara tak pahunchna bilkul vi mumkin nahi aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ نووارا (Novara) پہنچنا بالکل بھی ممکن نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि नोवारा (Novara) पहुँचना बिल्कुल भी मुमकिन नहीं है।"
+  },
+  "b:21349": {
+    "en": "The sign shown forces you to turn back.",
+    "pa": "Dikhaya gaya sign wapas munh modan (tornare indietro) layi majboor karda aa",
+    "ur": "دکھایا گیا نشان واپس مڑنے پر مجبور کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न वापस मुड़ने के लिए मजबूर करता है।"
+  },
+  "b:21350": {
+    "en": "The sign shown indicates a parking lay-by (piazzola di sosta).",
+    "pa": "Dikhaya gaya sign ikk sadak kinare rukan di jagah (piazzola di sosta) dassda aa",
+    "ur": "دکھایا گیا نشان پارکنگ کی سڑک کنارے رکنے کی جگہ (piazzola di sosta) کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पार्किंग की सड़क किनारे रुकने की जगह (piazzola di sosta) को दर्शाता है।"
+  },
+  "b:21351": {
+    "en": "The sign shown indicates the distance to a service area.",
+    "pa": "Dikhaya gaya sign area di service ton doori dassda aa",
+    "ur": "دکھایا گیا نشان سروس ایریا سے فاصلے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न सर्विस एरिया से दूरी को दर्शाता है।"
+  },
+  "b:21352": {
+    "en": "The sign shown indicates a roadwork site 2 kilometres long.",
+    "pa": "Dassya gaya sign 2 kilometer lamba cantiere (roadwork) dassda aa",
+    "ur": "دکھایا گیا نشان 2 کلومیٹر لمبا کام کا علاقہ (cantiere) ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न 2 किलोमीटर लंबा काम का इलाका (cantiere) दर्शाता है।"
+  },
+  "b:21353": {
+    "en": "The sign shown is placed 2 kilometres from the roadworks sign.",
+    "pa": "Dikhaya gaya sign lavori in corso (kaam chal reha ae) de sign ton 2 kilometre door laya gaya ae",
+    "ur": "دکھایا گیا نشان کام کے علاقے کے نشان (lavori in corso) سے 2 کلومیٹر دور لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न काम के इलाके के निशान (lavori in corso) से 2 किलोमीटर दूर लगा है।"
+  },
+  "b:21354": {
+    "en": "The sign shown indicates that the diversion is 2 kilometres away from the sign.",
+    "pa": "Dassya gaya sign eh dasda aa ke diversion sign ton 2 kilometre door aa",
+    "ur": "دکھایا گیا نشان ظاہر کرتا ہے کہ ڈائیورژن (deviazione) نشان سے 2 کلومیٹر کے فاصلے پر ہے۔",
+    "hi": "दिखाया गया चिह्न दर्शाता है कि डायवर्जन (deviazione) निशान से 2 किलोमीटर की दूरी पर है।"
+  },
+  "b:21355": {
+    "en": "The sign shown gives advance warning of an urban intersection.",
+    "pa": "Dassya hoya sign pehlan ton chowk (incrocio urbano) di khabardar karda aa",
+    "ur": "دکھایا گیا نشان ایک شہری چوراہے (incrocio) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक शहरी चौराहे (incrocio) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21356": {
+    "en": "The sign shown shows the names of the places reachable from the urban intersection.",
+    "pa": "Is sign vich shehar de chowk ton pahunchan waliyan jagahan de naam likhe hoye ne",
+    "ur": "دکھایا گیا نشان ان جگہوں کے نام بتاتا ہے جہاں شہری چوراہے (incrocio) سے پہنچا جا سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न उन जगहों के नाम बताता है जहाँ शहरी चौराहे (incrocio) से पहुँचा जा सकता है।"
+  },
+  "b:21357": {
+    "en": "The sign shown gives advance warning of a turn right to reach the railway station.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke railway station pahunchan layi sajje mudna (svolta a destra) aa",
+    "ur": "دکھایا گیا نشان ریلوے اسٹیشن پہنچنے کے لیے دائیں مڑنے (svolta a destra) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न रेलवे स्टेशन पहुँचने के लिए दाईं ओर मुड़ने (svolta a destra) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21358": {
+    "en": "The sign shown gives advance warning of a turn right to reach the city centre.",
+    "pa": "Dassya hoya sign pehlan ton khabardar karda aa ke shehar de center tak pahunchan layi sajje mudna (svolta a destra) aa",
+    "ur": "دکھایا گیا نشان شہر کے مرکز پہنچنے کے لیے دائیں مڑنے (svolta a destra) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर के केंद्र पहुँचने के लिए दाईं ओर मुड़ने (svolta a destra) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21359": {
+    "en": "The sign shown indicates to go straight to reach Sora.",
+    "pa": "Dikhaya gaya sign dassda aa ke Sora puhanchan layi sidha jao",
+    "ur": "دکھایا گیا نشان Sora پہنچنے کے لیے سیدھا جانے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न Sora पहुँचने के लिए सीधा जाने का इशारा करता है।"
+  },
+  "b:21360": {
+    "en": "The sign shown gives advance warning to go straight to reach Napoli.",
+    "pa": "Is sign vich pehlan ton khabardar kita gaya aa ke Napoli pohnchan layi sidha jao",
+    "ur": "دکھایا گیا نشان Napoli پہنچنے کے لیے سیدھا جانے کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न Napoli पहुँचने के लिए सीधा जाने के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21361": {
+    "en": "The sign shown is found on roads outside built-up areas",
+    "pa": "Dassya hoya sign shehar ton bahar waliyan sadkan te milda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی سڑکوں پر ہوتا ہے",
+    "hi": "दिखाया गया चिह्न शहर से बाहर की सड़कों पर होता है"
+  },
+  "b:21362": {
+    "en": "The sign shown indicates to turn right to exit the built-up area",
+    "pa": "Dikhaya gaya sign dassda aa ke shehri ilaqa (centro abitato) ton bahar nikalne layi sajje mudna (svoltare a destra) aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ آبادی کا علاقہ چھوڑنے کے لیے دائیں مڑنا ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि आबादी वाले क्षेत्र से बाहर निकलने के लिए दाईं ओर मुड़ना है"
+  },
+  "b:21363": {
+    "en": "The sign shown indicates that to reach the city centre you must go back",
+    "pa": "Dassya hoya sign eh dassda aa ke shehar de center tak pahunchan layi piche mudna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ شہر کے مرکز تک پہنچنے کے لیے پیچھے مڑنا ضروری ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि शहर के केंद्र तक पहुँचने के लिए पीछे मुड़ना ज़रूरी है"
+  },
+  "b:21364": {
+    "en": "The sign shown gives advance warning of a parking area on the right",
+    "pa": "Dikhaya gaya sign pehlan ton sajje parking area di khabardar karda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف پارکنگ کے علاقے کے بارے میں پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर पार्किंग एरिया के बारे में पहले से चेतावनी देता है"
+  },
+  "b:21365": {
+    "en": "The sign shown gives advance warning of a level crossing without barriers on the right",
+    "pa": "Is sign vich sajje paasi bina barriere wala railway phatak (passaggio a livello) pehlan ton khabardar karda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف بغیر بیریر کے ریلوے پھاٹک (level crossing) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर बिना बैरियर वाले रेलवे फाटक के बारे में पहले से चेतावनी देता है"
+  },
+  "b:21366": {
+    "en": "The sign shown gives advance warning of two close intersections.",
+    "pa": "Dassya hoya sign pehlan ton khabardar karda aa ke do chowk nede-tede ne",
+    "ur": "دکھایا گیا نشان دو قریبی چوراہوں (incroci) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दो पास के चौराहों (incroci) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21367": {
+    "en": "The sign shown indicates that it is not possible to turn left at the first intersection.",
+    "pa": "Eh sign dassda aa ke pehle chowk te khabbe mudna mumkin nahi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ پہلے چوراہے (incrocio) پر بائیں مڑنا (svoltare a sinistra) ممکن نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि पहले चौराहे (incrocio) पर बाईं ओर मुड़ना (svoltare a sinistra) मुमकिन नहीं है।"
+  },
+  "b:21368": {
+    "en": "The sign shown gives advance warning to turn left for the hospital at the second intersection.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke dooje chowk te hospital layi khabbe mudna ae",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دوسرے چوراہے (incrocio) پر ہسپتال کے لیے بائیں مڑنا (svoltare a sinistra) ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि दूसरे चौराहे (incrocio) पर अस्पताल के लिए बाईं ओर मुड़ना (svoltare a sinistra) है।"
+  },
+  "b:21369": {
+    "en": "The sign shown gives advance warning to turn right for via Gemona at the first intersection.",
+    "pa": "Dassya hoya sign pehlan ton khabardar karda aa ke pehle chowk ton via Gemona layi sajje mudna aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ پہلے چوراہے (incrocio) پر via Gemona کے لیے دائیں مڑنا (svoltare a destra) ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि पहले चौराहे (incrocio) पर via Gemona के लिए दाईं ओर मुड़ना (svoltare a destra) है।"
+  },
+  "b:21370": {
+    "en": "The sign shown gives advance warning to turn right for the city centre at the second intersection.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke dooje chowk te shehar de center layi sajje mudna aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دوسرے چوراہے (incrocio) پر شہر کے مرکز کے لیے دائیں مڑنا (svoltare a destra) ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि दूसरे चौराहे (incrocio) पर शहर के केंद्र के लिए दाईं ओर मुड़ना (svoltare a destra) है।"
+  },
+  "b:21371": {
+    "en": "The sign shown gives advance warning to turn right towards Trieste at the second intersection.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke dooje chowk te Trieste di direction vich sajje mudna aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دوسرے چوراہے (incrocio) پر Trieste کی طرف جانے کے لیے دائیں مڑنا (svoltare a destra) ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि दूसरे चौराहे (incrocio) पर Trieste की तरफ जाने के लिए दाईं ओर मुड़ना (svoltare a destra) है।"
+  },
+  "b:21372": {
+    "en": "The sign shown indicates that you must turn left at the second intersection to reach Austria",
+    "pa": "Dassya hoya sign dassda aa ke Austria pahunchan layi dooje chowk te khabbe mudna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ آسٹریا پہنچنے کے لیے دوسرے چوراہے پر بائیں مڑنا ضروری ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि ऑस्ट्रिया पहुँचने के लिए दूसरे चौराहे पर बाईं ओर मुड़ना ज़रूरी है"
+  },
+  "b:21373": {
+    "en": "The sign shown indicates two intersections close to each other on an urban road",
+    "pa": "Dikhaya gaya sign shehar di sadak te do nede chowk (incroci) dasda aa",
+    "ur": "دکھایا گیا نشان شہر کی سڑک پر ایک دوسرے کے قریب دو چوراہے بتاتا ہے",
+    "hi": "दिखाया गया चिह्न शहर की सड़क पर एक दूसरे के पास दो चौराहे बताता है"
+  },
+  "b:21374": {
+    "en": "The sign shown is found on roads outside built-up areas",
+    "pa": "Dassya hoya sign shehar ton bahar waliyan sadkan te milda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی سڑکوں پر ہوتا ہے",
+    "hi": "दिखाया गया चिह्न शहर से बाहर की सड़कों पर होता है"
+  },
+  "b:21375": {
+    "en": "The sign shown indicates how to leave vehicles in parking (sosta)",
+    "pa": "Dassya gaya sign dassda aa ke vehicles nu parking (sosta) vich kivein chadna ae",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ گاڑیوں کو پارکنگ (sosta) میں کیسے چھوڑنا ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि गाड़ियों को पार्किंग (sosta) में कैसे छोड़ना है"
+  },
+  "b:21376": {
+    "en": "The sign shown indicates to vehicles going to Austria to turn back",
+    "pa": "Eh sign Austria vall jaan waliyan gaddiyan nu wapis munrran (tornare indietro) da kehnda aa",
+    "ur": "دکھایا گیا نشان آسٹریا جانے والی گاڑیوں کو واپس مڑنے کا بتاتا ہے",
+    "hi": "दिखाया गया चिह्न ऑस्ट्रिया जाने वाली गाड़ियों को वापस मुड़ने का बताता है"
+  },
+  "b:21377": {
+    "en": "The sign shown allows turning left at the first intersection",
+    "pa": "Dikhaya gaya sign pehle chowk te khabbe mudan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان پہلے چوراہے پر بائیں مڑنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न पहले चौराहे पर बाईं ओर मुड़ने की अनुमति देता है"
+  },
+  "b:21378": {
+    "en": "The sign shown indicates how to exit from a shopping centre",
+    "pa": "Dassya gaya sign dassda aa ke shopping centre ton bahar kiven nikalna ae",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ شاپنگ سینٹر سے کیسے باہر نکلنا ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि शॉपिंग सेंटर से बाहर कैसे निकलना है"
+  },
+  "b:21379": {
+    "en": "The sign shown warns of the directions for the motorway entrance.",
+    "pa": "Dikhaya gaya sign agge ton motorway vich jaan layi directions di khabardar karda aa",
+    "ur": "دکھایا گیا نشان موٹروے (autostrada) میں داخل ہونے کے راستوں سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटरवे (autostrada) में प्रवेश करने के रास्तों की चेतावनी देता है।"
+  },
+  "b:21380": {
+    "en": "The sign shown gives advance warning of an urban intersection with roundabout (rotatoria) traffic.",
+    "pa": "Dassya gaya sign shehar de chowk di pehlan di warning aa jithe gol chakkar (rotatoria) wala traffic chalda aa",
+    "ur": "دکھایا گیا نشان شہر کے اندر چوراہا (incrocio) اور گول چکر (rotatoria) والے ٹریفک (circolazione) کی پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर के अंदर चौराहे (incrocio) और गोल चक्कर (rotatoria) वाले ट्रैफ़िक (circolazione) की पहले से चेतावनी देता है।"
+  },
+  "b:21381": {
+    "en": "The sign shown gives advance warning to turn at the first side road on the right (destra) to go to Forlì.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke Forlì jaan layi pehli sajje (destra) wali side te murhna ae",
+    "ur": "دکھایا گیا نشان پہلے دائیں (destra) والے موڑ سے مڑنے کی پہلے سے خبردار کرتا ہے تاکہ فورلی (Forlì) جا سکیں۔",
+    "hi": "दिखाया गया चिह्न पहले दाईं (destra) ओर वाली सड़क से मुड़ने की पहले से चेतावनी देता है ताकि फ़ोरली (Forlì) जा सकें।"
+  },
+  "b:21382": {
+    "en": "The sign shown gives advance warning to turn at the second side road to reach the ring road.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke tangenziale (ring road) te pahunchan layi dooji side road ton morhna ae",
+    "ur": "دکھایا گیا نشان دوسری سائیڈ والی سڑک سے مڑنے کی پہلے سے خبردار کرتا ہے تاکہ رنگ روڈ (tangenziale) تک پہنچ سکیں۔",
+    "hi": "दिखाया गया चिह्न दूसरी साइड वाली सड़क से मुड़ने की पहले से चेतावनी देता है ताकि रिंग रोड (tangenziale) तक पहुँच सकें।"
+  },
+  "b:21383": {
+    "en": "The sign shown contains the layout of the roundabout (rotatoria).",
+    "pa": "Is sign vich gol chakkar (rotatoria) da naksha ditta hoya aa",
+    "ur": "دکھایا گیا نشان گول چکر (rotatoria) کا نقشہ دکھاتا ہے۔",
+    "hi": "दिखाया गया चिह्न गोल चक्कर (rotatoria) का नक्शा दिखाता है।"
+  },
+  "b:21384": {
+    "en": "The sign shown shows the names of the places you can reach.",
+    "pa": "Dassya hoya sign unna thawan de naam dassda aa jithe tusi pahunch sakde o",
+    "ur": "دکھایا گیا نشان ان جگہوں کے نام دکھاتا ہے جہاں پہنچا جا سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न उन जगहों के नाम दिखाता है जहाँ पहुँचा जा सकता है।"
+  },
+  "b:21385": {
+    "en": "The sign shown indicates a broken road.",
+    "pa": "Dikhaya gaya sign ikk tutti hoyi sadak dassda aa",
+    "ur": "دکھایا گیا نشان ایک کٹی ہوئی سڑک کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक कटी हुई सड़क की ओर इशारा करता है।"
+  },
+  "b:21386": {
+    "en": "The sign shown gives advance warning of a pedestrian area with public green space",
+    "pa": "Is sign da matlab hai ke agge pedestrian area te public green space aa, is layi pehlan ton khabardar karda aa",
+    "ur": "دکھایا گیا نشان پیدل چلنے والوں کے لیے مخصوص علاقے اور پبلک گرین سپیس (verde pubblico) کے بارے میں پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न पैदल चलने वालों के लिए जगह और पब्लिक ग्रीन स्पेस (verde pubblico) के बारे में पहले से चेतावनी देता है"
+  },
+  "b:21387": {
+    "en": "The sign shown gives advance warning of a ban on passage for motor vehicles",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke gaddiyan da langhna mana hai",
+    "ur": "دکھایا گیا نشان موٹر گاڑیوں (autoveicoli) کے گزرنے (transito) پر پابندی کے بارے میں پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न मोटर गाड़ियों (autoveicoli) के गुज़रने (transito) पर रोक के बारे में पहले से चेतावनी देता है"
+  },
+  "b:21388": {
+    "en": "The sign shown is found on roads outside built-up areas",
+    "pa": "Dassya hoya sign shehar ton bahar waliyan sadkan te milda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی سڑکوں پر ہوتا ہے",
+    "hi": "दिखाया गया चिह्न शहर से बाहर की सड़कों पर होता है"
+  },
+  "b:21389": {
+    "en": "The sign shown is valid only during night hours",
+    "pa": "Dassya hoya sign sirf raat de velle hi valid aa",
+    "ur": "دکھایا گیا نشان صرف رات کے وقت ہی کارآمد ہے",
+    "hi": "दिखाया गया चिह्न सिर्फ रात के समय ही मान्य है"
+  },
+  "b:21390": {
+    "en": "The sign shown gives advance warning of an urban intersection.",
+    "pa": "Dassya gaya sign urban chowk (incrocio urbano) di pehlan di warning aa",
+    "ur": "دکھایا گیا نشان شہر کے چوراہے (incrocio) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर के चौराहे (incrocio) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21391": {
+    "en": "The sign shown forbids lorries with a maximum laden mass (massa a pieno carico) greater than 3.5 tonnes from going straight for Avezzano.",
+    "pa": "Is sign vich dikhaya gaya hai ke oh truck jinha da poore load naal wazan (massa a pieno carico) 3.5 ton ton zyada aa, oh Avezzano vall sidha nahi ja sakde",
+    "ur": "دکھایا گیا نشان ان ٹرکوں (autocarri) کے لیے سیدھا Avezzano کی طرف جانے سے منع کرتا ہے جن کا پورے بوجھ کے ساتھ وزن (massa a pieno carico) 3.5 ٹن سے زیادہ ہے۔",
+    "hi": "दिखाया गया चिह्न 3.5 टन से ज़्यादा पूरे भार सहित वज़न (massa a pieno carico) वाले ट्रकों (autocarri) को एवेज़ानो (Avezzano) के लिए सीधा जाने से रोकता है।"
+  },
+  "b:21392": {
+    "en": "The sign shown allows cars (autovetture) to go straight for Pescara.",
+    "pa": "Dikhaya gaya sign car (autovetture) nu Pescara vall sidha jaan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان کاروں (autovetture) کو پیسکارا (Pescara) کے لیے سیدھا جانے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न कारों (autovetture) को पेस्कारा (Pescara) के लिए सीधा जाने की अनुमति देता है।"
+  },
+  "b:21393": {
+    "en": "The sign shown gives advance warning to turn left (svoltare a sinistra) to reach the motorway (autostrada) Roma-L'Aquila.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke Roma-L'Aquila motorway te pahunchan layi khabbe mudna (svoltare a sinistra) aa",
+    "ur": "دکھایا گیا نشان روما-لیکویلا (Roma-L'Aquila) موٹروے (autostrada) تک پہنچنے کے لیے بائیں مڑنے (svoltare a sinistra) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न रोमा-ल'अक्विला (Roma-L'Aquila) मोटरवे (autostrada) तक पहुँचने के लिए बाईं ओर मुड़ने (svoltare a sinistra) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21394": {
+    "en": "The sign shown forbids lorries (autocarri) with a maximum laden mass (massa a pieno carico) greater than 3.5 tonnes from continuing straight to reach the urban centre.",
+    "pa": "Is sign da matlab ae ke oh truck (autocarri) jinna da poore load naal wazan (massa a pieno carico) 3.5 ton ton zyada aa, ohna nu shehar de center tak sidha jaan ton mana karda aa",
+    "ur": "دکھایا گیا نشان 3.5 ٹن سے زیادہ پورے بوجھ کے ساتھ وزن (massa a pieno carico) والے ٹرکوں (autocarri) کو شہر کے مرکز تک پہنچنے کے لیے سیدھا جانے سے روکتا ہے۔",
+    "hi": "दिखाया गया चिह्न 3.5 टन से ज़्यादा पूरे भार सहित वज़न (massa a pieno carico) वाले ट्रकों (autocarri) को शहर के केंद्र तक पहुँचने के लिए सीधा जाने से रोकता है।"
+  },
+  "b:21395": {
+    "en": "The sign shown also forbids buses from reaching Avezzano.",
+    "pa": "Dikhaya gaya sign busan nu vi Avezzano tak pahunchan ton mana karda aa",
+    "ur": "دکھایا گیا نشان بسوں کے لیے بھی ایویزانو (Avezzano) پہنچنے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न बसों को भी एवेज़ानो (Avezzano) तक पहुँचने से रोकता है।"
+  },
+  "b:21396": {
+    "en": "The sign shown is found only on one-way traffic (senso unico) roads.",
+    "pa": "Is sign da matlab sirf ikk-tarfa (senso unico) traffic waliyan sadkan te hi hunda aa",
+    "ur": "دکھایا گیا نشان صرف یک طرفہ (senso unico) ٹریفک والی سڑکوں پر ہوتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल एकतरफ़ा (senso unico) ट्रैफ़िक वाली सड़कों पर होता है।"
+  },
+  "b:21397": {
+    "en": "The sign shown is found at the entrance of a motorway (autostrada).",
+    "pa": "Dassya hoya sign motorway (autostrada) de entrance te ae",
+    "ur": "دکھایا گیا نشان موٹروے (autostrada) کے داخلے پر ہوتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटरवे (autostrada) के प्रवेश द्वार पर होता है।"
+  },
+  "b:21398": {
+    "en": "The sign shown indicates that the middle lane (corsia) is closed.",
+    "pa": "Dassya hoya sign eh dasda aa ke vichkarli lane (corsia) band aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ درمیانی لین (corsia) بند ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि बीच वाली लेन (corsia) बंद है।"
+  },
+  "b:21399": {
+    "en": "The sign shown is part of the priority signs (segnali di precedenza).",
+    "pa": "Dikhaya gaya sign segnali di precedenza (priority signs) da hissa aa",
+    "ur": "دکھایا گیا نشان ترجیح کے نشانات (segnali di precedenza) کا حصہ ہے۔",
+    "hi": "दिखाया गया चिह्न प्राथमिकता के चिह्नों (segnali di precedenza) का हिस्सा है।"
+  },
+  "b:21400": {
+    "en": "The sign shown gives advance warning of an intersection on a road outside built-up areas.",
+    "pa": "Eh sign shehar ton bahar chowk (incrocio) de baare pehlan ton khabardar karda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر سڑک پر چوراہے کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर सड़क पर चौराहे की पहले से चेतावनी देता है।"
+  },
+  "b:21401": {
+    "en": "The sign shown indicates the presence of a level crossing by turning right.",
+    "pa": "Dikhaya gaya sign eh dasda aa ke sajje murr ke railway phatak aa",
+    "ur": "دکھایا گیا نشان دائیں مڑتے ہوئے ریلوے پھاٹک کی موجودگی بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ते हुए रेलवे फाटक की मौजूदगी बताता है।"
+  },
+  "b:21402": {
+    "en": "The sign shown gives advance warning to continue straight ahead to reach Porto Torres.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke Porto Torres pohnchan layi sidha jande raho",
+    "ur": "دکھایا گیا نشان Porto Torres پہنچنے کے لیے سیدھا جانے کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न Porto Torres पहुँचने के लिए सीधा जाने की पहले से चेतावनी देता है।"
+  },
+  "b:21403": {
+    "en": "The sign shown gives advance warning to turn left for a tourist location.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke tourist location layi khabbe mudna ae",
+    "ur": "دکھایا گیا نشان سیاحتی مقام کے لیے بائیں مڑنے کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न टूरिस्ट जगह के लिए बाईं ओर मुड़ने की पहले से चेतावनी देता है।"
+  },
+  "b:21404": {
+    "en": "The sign shown gives advance warning to turn right for S. Giovanni.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke S. Giovanni layi sajje mudna aa",
+    "ur": "دکھایا گیا نشان S. Giovanni کے لیے دائیں مڑنے کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न S. Giovanni के लिए दाईं ओर मुड़ने की पहले से चेतावनी देता है।"
+  },
+  "b:21405": {
+    "en": "The sign shown warns of something ahead for those turning right due to the possible crossing of trains.",
+    "pa": "Is sign vich agge ton khabardar kita gaya aa ke sajje mudan waleya layi khatra ho sakda aa kyunke train cross ho sakdi aa",
+    "ur": "دکھایا گیا نشان دائیں مڑنے والوں کے لیے آگے آنے والی چیز سے خبردار کرتا ہے کیونکہ ٹرینیں گزر سکتی ہیں۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने वालों के लिए आगे आने वाली चीज़ की चेतावनी देता है क्योंकि ट्रेनें गुजर सकती हैं।"
+  },
+  "b:21406": {
+    "en": "The sign shown is located after an intersection.",
+    "pa": "Dikhaya gaya sign chowk ton baad aa",
+    "ur": "دکھایا گیا نشان ایک چوراہے کے بعد ہے۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे के बाद है।"
+  },
+  "b:21407": {
+    "en": "The sign shown indicates a seaside resort to the left.",
+    "pa": "Dikhaya gaya sign khabbe paase ikk seaside resort dassda aa",
+    "ur": "دکھایا گیا نشان بائیں طرف ایک ساحلی ریزورٹ (stazione balneare) کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर एक समुद्री रिसॉर्ट (stazione balneare) की ओर इशारा करता है।"
+  },
+  "b:21408": {
+    "en": "The sign shown is part of the mandatory signs (segnali di obbligo).",
+    "pa": "Dikhaya gaya sign segnali di obbligo (mandatory signs) da hissa aa",
+    "ur": "دکھایا گیا نشان لازمی نشانات (segnali di obbligo) کا حصہ ہے۔",
+    "hi": "दिखाया गया चिह्न अनिवार्य चिह्नों (segnali di obbligo) का हिस्सा है।"
+  },
+  "b:21409": {
+    "en": "The sign shown indicates that it is not possible to reach S. Giovanni.",
+    "pa": "Dassya hoya sign eh dassda aa ke S. Giovanni tak nahi pohanch sakde",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ S. Giovanni تک پہنچنا ممکن نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि S. Giovanni तक पहुँचना संभव नहीं है।"
+  },
+  "b:21410": {
+    "en": "The sign shown gives advance warning of an urban intersection with a residential area to the left.",
+    "pa": "Eh sign pehlan ton khabardar karda aa ke agge shehar wala chowk aa te khabbe passe residential area aa",
+    "ur": "دکھایا گیا نشان بائیں طرف رہائشی علاقے والے شہری چوراہے (incrocio urbano) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर रिहायशी इलाके वाले शहरी चौराहे (incrocio urbano) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21411": {
+    "en": "The sign shown is placed on roads outside built-up areas divided into two lanes.",
+    "pa": "Eh sign shehar ton bahar waliyan sadkan te laya gaya aa jo do lanes vich vandiyan ne",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی ایسی سڑکوں پر لگا ہے جو دو لین (lane) میں تقسیم ہیں۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर की ऐसी सड़कों पर लगा है जो दो लेन में बँटी हुई हैं।"
+  },
+  "b:21412": {
+    "en": "The sign shown gives advance warning of a pre-selection zone with two destinations.",
+    "pa": "Dassya gaya sign pehlan ton khabardar karda aa ikk preselezione zone di jis de do destinations ne",
+    "ur": "دکھایا گیا نشان دو منزلوں والے پری-سلیکشن (pre-selection) زون کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दो मंजिलों वाले प्री-सिलेक्शन (pre-selection) ज़ोन के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21413": {
+    "en": "The sign shown tells the driver going to Bari to move to the left lane.",
+    "pa": "Dikhaya gaya sign Bari vall jaan wale driver nu khabbe wali lane vich jaan layi kehnda aa",
+    "ur": "دکھایا گیا نشان باری (Bari) جانے والے ڈرائیور کو بائیں لین میں جانے کا کہتا ہے۔",
+    "hi": "दिखाया गया चिह्न बारी (Bari) जाने वाले चालक को बाईं लेन में जाने के लिए कहता है।"
+  },
+  "b:21414": {
+    "en": "The sign shown tells the driver going to Pescara to move to the right lane.",
+    "pa": "Dikhaya gaya sign Pescara vall jaan wale driver nu dassda aa ke oh sajje wali lane vich chala jave",
+    "ur": "دکھایا گیا نشان پیسکارا (Pescara) جانے والے ڈرائیور کو دائیں لین میں جانے کا کہتا ہے۔",
+    "hi": "दिखाया गया चिह्न पेस्कारा (Pescara) जाने वाले चालक को दाईं लेन में जाने के लिए कहता है।"
+  },
+  "b:21415": {
+    "en": "The sign shown is placed where it is still possible to change the canalisation lane.",
+    "pa": "Dassya hoya sign os thaan te laggaya ae jithe hale vi canalizzazione lane badalna mumkin aa",
+    "ur": "دکھایا گیا نشان وہاں لگا ہے جہاں کینالائزیشن (canalisation) لین بدلنا ابھی بھی ممکن ہے۔",
+    "hi": "दिखाया गया चिह्न वहाँ लगा है जहाँ कनालाइज़ेशन (canalisation) लेन बदलना अभी भी मुमकिन है।"
+  },
+  "b:21416": {
+    "en": "The sign shown indicates the obligation to overtake on the right.",
+    "pa": "Dikhaya gaya sign sajje overtake karan da hukam denda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف سے اوورٹیک (overtaking) کرنے کا پابند کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर से ओवरटेक (overtaking) करने की अनिवार्यता बताता है।"
+  },
+  "b:21417": {
+    "en": "The sign shown indicates that the road to Bari is closed",
+    "pa": "Dassya hoya sign eh dassda aa ke Bari wali sadak band aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ باری (Bari) جانے والا راستہ بند ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि बारी (Bari) जाने वाला रास्ता बंद है"
+  },
+  "b:21418": {
+    "en": "The sign shown gives advance warning of a long straight road to the right",
+    "pa": "Dikhaya gaya sign sajje paasi ik lambay sidhay raste di pehlan ton khabardar karda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف ایک لمبے سیدھے راستے کی پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर एक लंबे सीधे रास्ते की पहले से चेतावनी देता है"
+  },
+  "b:21419": {
+    "en": "The sign shown gives advance warning of a dangerous curve to the left",
+    "pa": "Dikhaya gaya sign khabbe vall ik khatre wale morh (curva pericolosa) di pehlan ton khabardar karda aa",
+    "ur": "دکھایا گیا نشان بائیں طرف ایک خطرناک موڑ کی پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न बाईं ओर एक खतरनाक मोड़ की पहले से चेतावनी देता है"
+  },
+  "b:21420": {
+    "en": "The sign shown gives advance warning of an obligation to turn around",
+    "pa": "Is sign vich pehlan ton khabardar karda aa ke U-turn lena zaroori aa",
+    "ur": "دکھایا گیا نشان گاڑی واپس موڑنے کے حکم کی پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न गाड़ी वापस मोड़ने के आदेश की पहले से चेतावनी देता है"
+  },
+  "b:21421": {
+    "en": "The sign shown gives advance warning of a flyover to the left",
+    "pa": "Dikhaya gaya sign khabbe paasi ikk flyover di pehlan ton khabardar karda aa",
+    "ur": "دکھایا گیا نشان بائیں طرف ایک فلائی اوور (cavalcavia) کی پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न बाईं ओर एक फ्लाईओवर (cavalcavia) की पहले से चेतावनी देता है"
+  },
+  "b:21422": {
+    "en": "The sign shown is placed on urban roads",
+    "pa": "Dassya hoya sign shehar waliyan sadkan te laya gaya aa",
+    "ur": "دکھایا گیا نشان شہر کی سڑکوں پر لگا ہوتا ہے",
+    "hi": "दिखाया गया चिह्न शहर की सड़कों पर लगा होता है"
+  },
+  "b:21423": {
+    "en": "In urban roads with more than one lane, the sign shown allows you to enter the guidance lanes",
+    "pa": "Shehar waliyan zyada lanes waliyan sadkan te dikhaya gaya sign canalizzazione lanes vich jaan di ijazat denda aa",
+    "ur": "شہر کی زیادہ لین والی سڑکوں پر، دکھایا گیا نشان گائیڈنس لین (canalizzazione) میں داخل ہونے کی اجازت دیتا ہے",
+    "hi": "शहर की एक से ज़्यादा लेन वाली सड़कों पर, दिखाया गया चिह्न गाइडेंस लेन (canalizzazione) में जाने की अनुमति देता है"
+  },
+  "b:21424": {
+    "en": "The sign shown tells drivers going to the tourist area to enter the middle lane",
+    "pa": "Dassya hoya sign driver nu, jo tourist area val ja rahe ne, vichkarli lane vich jaan layi kehnda aa",
+    "ur": "دکھایا گیا نشان ان ڈرائیورز کو بتاتا ہے جو سیاحتی علاقے کی طرف جا رہے ہیں کہ وہ درمیان والی لین میں چلے جائیں",
+    "hi": "दिखाया गया चिह्न उन चालकों को बताता है जो टूरिस्ट एरिया की तरफ जा रहे हैं कि वे बीच वाली लेन में चले जाएं"
+  },
+  "b:21425": {
+    "en": "The sign shown tells drivers going to Terni to move into the left lane",
+    "pa": "Dassya hoya sign Terni vall jaan wale driveran nu khabbe lane vich jaan layi kehnda aa",
+    "ur": "دکھایا گیا نشان ان ڈرائیورز کو بتاتا ہے جو Terni جا رہے ہیں کہ وہ بائیں لین میں چلے جائیں",
+    "hi": "दिखाया गया चिह्न Terni जाने वाले चालकों को बाईं लेन में जाने के लिए बताता है"
+  },
+  "b:21426": {
+    "en": "The sign shown tells drivers going to the city centre to use the right lane",
+    "pa": "Dassya hoya sign shehar de center vall jaan wale driveran nu sajji lane istemal karan layi kehnda aa",
+    "ur": "دکھایا گیا نشان شہر کے مرکز جانے والے ڈرائیورز کو بتاتا ہے کہ وہ دائیں لین استعمال کریں",
+    "hi": "दिखाया गया चिह्न शहर के सेंटर जाने वाले चालकों को दाईं लेन इस्तेमाल करने के लिए बताता है"
+  },
+  "b:21427": {
+    "en": "The sign shown gives advance warning of a motorway intersection",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke agge motorway wala chowk aa",
+    "ur": "دکھایا گیا نشان موٹروے چوراہے کے بارے میں پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न मोटरवे चौराहे के बारे में पहले से चेतावनी देता है"
+  },
+  "b:21428": {
+    "en": "The sign shown indicates how to reach a parking area.",
+    "pa": "Dikhaya gaya sign dassda aa ke parking kivein pahunchana ae",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ پارکنگ تک کیسے پہنچنا ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि पार्किंग तक कैसे पहुँचना है।"
+  },
+  "b:21429": {
+    "en": "The sign shown indicates that Terni is 500 metres after making the turn.",
+    "pa": "Dassya gaya sign eh dassda aa ke Terni mod len ton 500 metre baad aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ موڑ لینے کے 500 میٹر بعد Terni ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि मोड़ लेने के 500 मीटर बाद Terni है।"
+  },
+  "b:21430": {
+    "en": "The sign shown indicates to reverse the direction of travel in the side lanes (corsie).",
+    "pa": "Dikhaya gaya sign dasda aa ke side waliyan lanes (corsie) vich direction ulti karni aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ سائیڈ والی لین (corsie) میں گاڑی کا رخ الٹا کریں۔",
+    "hi": "दिखाया गया चिह्न बताता है कि साइड वाली लेन (corsie) में गाड़ी का रास्ता उल्टा करें।"
+  },
+  "b:21431": {
+    "en": "The sign shown indicates that the road to Terni is interrupted.",
+    "pa": "Dikhaya gaya sign dassda aa ke Terni wali sadak band aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ Terni جانے والا راستہ بند ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि Terni जाने वाला रास्ता बंद है।"
+  },
+  "b:21432": {
+    "en": "The sign shown indicates that it is no longer possible to change lane (corsia).",
+    "pa": "Dassya gaya sign eh dassda aa ke hun lane (corsia) badalna hor mumkin nahi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ اب لین (corsia) بدلنا ممکن نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि अब लेन (corsia) बदलना मुमकिन नहीं है।"
+  },
+  "b:21433": {
+    "en": "The sign shown indicates the entrance to a hospital",
+    "pa": "Dassya hoya sign hospital de entrance nu dassda aa",
+    "ur": "دکھایا گیا نشان ہسپتال کے داخلے کا اشارہ دیتا ہے",
+    "hi": "दिखाया गया चिह्न अस्पताल के प्रवेश द्वार का संकेत देता है"
+  },
+  "b:21434": {
+    "en": "The sign shown, which indicates the proximity of a hospital, asks you not to make annoying noises nearby",
+    "pa": "Eh sign, jo hospital de nede hon da ishara karda aa, eh kehnda aa ke hospital de aas-paas shore-sharaba na karo",
+    "ur": "دکھایا گیا نشان، جو ہسپتال کے قریب ہونے کا اشارہ دیتا ہے، آپ کو اس کے آس پاس شور نہ کرنے کی ہدایت دیتا ہے",
+    "hi": "दिखाया गया चिह्न, जो अस्पताल के पास होने का संकेत देता है, आपसे उसके आस-पास शोर न करने को कहता है"
+  },
+  "b:21435": {
+    "en": "The sign shown indicates the direction to enter the hospital",
+    "pa": "Dikhaya gaya sign hospital vichon andar jaan layi direction dassda aa",
+    "ur": "دکھایا گیا نشان ہسپتال میں داخل ہونے کی سمت بتاتا ہے",
+    "hi": "दिखाया गया चिह्न अस्पताल में प्रवेश करने की दिशा बताता है"
+  },
+  "b:21436": {
+    "en": "The sign shown is placed at a hospital",
+    "pa": "Dassya gaya sign hospital de kol laya gaya aa",
+    "ur": "دکھایا گیا نشان ایک ہسپتال کے پاس لگا ہوا ہے",
+    "hi": "दिखाया गया चिह्न एक अस्पताल के पास लगा है"
+  },
+  "b:21437": {
+    "en": "The sign shown indicates the proximity of a hotel",
+    "pa": "Dikhaya gaya sign hotel de nede hon da pata denda aa",
+    "ur": "دکھایا گیا نشان ہوٹل کے قریب ہونے کا اشارہ دیتا ہے",
+    "hi": "दिखाया गया चिह्न होटल के पास होने का संकेत देता है"
+  },
+  "b:21438": {
+    "en": "The sign shown indicates the proximity of a railway station with sleeping cars",
+    "pa": "Dikhaya gaya sign railway station de nede hon da pata denda aa jis vich sleeper coaches ne",
+    "ur": "دکھایا گیا نشان ایسی ریلوے اسٹیشن کے قریب ہونے کا اشارہ دیتا ہے جہاں سونے والی بوگیاں (vagoni letto) ہوں",
+    "hi": "दिखाया गया चिह्न ऐसी रेलवे स्टेशन के पास होने का संकेत देता है जहाँ सोने वाली बोगियाँ (vagoni letto) हों"
+  },
+  "b:21439": {
+    "en": "The sign shown indicates a parking area reserved for doctors.",
+    "pa": "Dassya hoya sign doctors layi reserved parking dassda aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ یہ پارکنگ صرف ڈاکٹروں کے لیے ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि यह पार्किंग केवल डॉक्टरों के लिए है।"
+  },
+  "b:21440": {
+    "en": "The sign shown indicates a public dormitory.",
+    "pa": "Dikhaya gaya sign ik public dormitory (dormitorio pubblico) nu dikhaunda aa",
+    "ur": "دکھایا گیا نشان ایک عوامی سونے کے کمرے (dormitory) کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक पब्लिक डॉर्मिटरी (dormitory) की ओर इशारा करता है।"
+  },
+  "b:21441": {
+    "en": "The sign shown indicates that to reach Bologna you must go straight.",
+    "pa": "Dikhaya gaya sign dassda aa ke Bologna puhanchan layi sidha jana zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بولونیا (Bologna) پہنچنے کے لیے سیدھا جانا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि बोलोग्ना (Bologna) पहुँचने के लिए सीधा जाना ज़रूरी है।"
+  },
+  "b:21442": {
+    "en": "The sign shown gives advance warning of two specific destinations.",
+    "pa": "Dikhaya gaya sign pehlan ton do khaas destinations bare khabardar karda aa",
+    "ur": "دکھایا گیا نشان دو خاص منزلوں کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दो खास मंजिलों के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21443": {
+    "en": "The sign shown gives advance warning of an exit with a turn left for Linate airport.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke Linate airport layi khabbe mudan wala ek exit aa",
+    "ur": "دکھایا گیا نشان لینیٹ (Linate) ایئرپورٹ کے لیے بائیں مڑنے والے ایک موڑ (svincolo) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न लीनेट (Linate) एयरपोर्ट के लिए बाईं ओर मुड़ने वाले एक मोड़ (svincolo) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21444": {
+    "en": "The sign shown gives advance warning of a motorway exit.",
+    "pa": "Dikhaya gaya sign pehlan ton motorway exit (svincolo autostradale) di khabardar karda aa",
+    "ur": "دکھایا گیا نشان موٹروے کے ایک موڑ (svincolo) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटरवे के एक मोड़ (svincolo) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21445": {
+    "en": "The sign shown gives advance warning of an exit where you must go straight to go to Bologna.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ikk svincolo (exit) bare jithe Bologna jaan layi seedha jana zaroori aa",
+    "ur": "دکھایا گیا نشان ایک ایسے موڑ (svincolo) کے بارے میں پہلے سے خبردار کرتا ہے جہاں بولونیا (Bologna) جانے کے لیے سیدھا جانا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे मोड़ (svincolo) के बारे में पहले से चेतावनी देता है जहाँ बोलोग्ना (Bologna) जाने के लिए सीधा जाना ज़रूरी है।"
+  },
+  "b:21446": {
+    "en": "The sign shown is found on roads outside built-up areas",
+    "pa": "Dassya hoya sign shehar ton bahar waliyan sadkan te milda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی سڑکوں پر ہوتا ہے",
+    "hi": "दिखाया गया चिह्न शहर से बाहर की सड़कों पर होता है"
+  },
+  "b:21447": {
+    "en": "The sign shown forbids turning left.",
+    "pa": "Dikhaya gaya sign khabbe mudna mana karda aa",
+    "ur": "دکھایا گیا نشان بائیں مڑنے سے منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने से मना करता है।"
+  },
+  "b:21448": {
+    "en": "The sign shown indicates that there is one kilometer left to reach Bologna",
+    "pa": "Dassya hoya sign eh dassda aa ke Bologna puhanchan layi ik kilometer baki aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بولونیا پہنچنے میں 1 کلومیٹر باقی ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि बोलोग्ना पहुँचने में 1 किलोमीटर बाकी है"
+  },
+  "b:21449": {
+    "en": "The sign shown forces you to change lane to reach Bologna",
+    "pa": "Dassya hoya sign Bologna puhanchan layi lane badalna zaroori karda aa",
+    "ur": "دکھایا گیا نشان بولونیا پہنچنے کے لیے لین (lane) بدلنا لازمی قرار دیتا ہے",
+    "hi": "दिखाया गया चिह्न बोलोग्ना पहुँचने के लिए लेन (lane) बदलना ज़रूरी बनाता है"
+  },
+  "b:21450": {
+    "en": "The sign shown is placed at the entrance of an airport",
+    "pa": "Dikhaya gaya sign airport de entrance te laya gaya aa",
+    "ur": "دکھایا گیا نشان ایئرپورٹ کے داخلے پر لگا ہوا ہے",
+    "hi": "दिखाया गया चिह्न एयरपोर्ट के प्रवेश द्वार पर लगा है"
+  },
+  "b:21451": {
+    "en": "The sign shown indicates a playground on the left",
+    "pa": "Dassya hoya sign khabbe paasi ikk playground dassda aa",
+    "ur": "دکھایا گیا نشان بائیں طرف ایک پلے گراؤنڈ (playground) کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न बाईं ओर एक प्लेग्राउंड (playground) की ओर इशारा करता है"
+  },
+  "b:21452": {
+    "en": "The sign shown indicates that to reach Milano you must go straight.",
+    "pa": "Ditta hoya sign eh dasda aa ke Milano puhanchan layi seedha jana zaroori aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ میلان (Milano) پہنچنے کے لیے سیدھا جانا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि मिलान (Milano) पहुँचने के लिए सीधा जाना ज़रूरी है।"
+  },
+  "b:21453": {
+    "en": "The sign shown indicates two specific destinations.",
+    "pa": "Dikhaya gaya sign do khaas destinations dassda aa",
+    "ur": "دکھایا گیا نشان دو خاص منزلوں کے بارے میں بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न दो खास मंजिलों के बारे में बताता है।"
+  },
+  "b:21454": {
+    "en": "The sign shown gives advance warning of an intersection with a turn right for the city centre.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke agge chowk aa jithe shehar de center layi sajje mudna (svolta a destra) aa",
+    "ur": "دکھایا گیا نشان ایک چوراہے کے بارے میں پہلے سے خبردار کرتا ہے جہاں شہر کے مرکز کے لیے دائیں مڑنا ہے۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे के बारे में पहले से चेतावनी देता है जहाँ शहर के केंद्र के लिए दाईं ओर मुड़ना है।"
+  },
+  "b:21455": {
+    "en": "The sign shown can be found on urban roads.",
+    "pa": "Dassya hoya sign shehar waliyan sadkan te mil sakda aa",
+    "ur": "دکھایا گیا نشان شہر کی سڑکوں پر مل سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर की सड़कों पर मिल सकता है।"
+  },
+  "b:21456": {
+    "en": "The sign shown gives advance warning of an intersection where you must go straight to go to Milano.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ik chowk bare, jithe Milano jaan layi sidha jana zaroori aa",
+    "ur": "دکھایا گیا نشان ایک چوراہے کے بارے میں پہلے سے خبردار کرتا ہے جہاں میلان (Milano) جانے کے لیے سیدھا جانا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे के बारे में पहले से चेतावनी देता है जहाँ मिलान (Milano) जाने के लिए सीधा जाना ज़रूरी है।"
+  },
+  "b:21457": {
+    "en": "The sign shown is found only on one-way roads.",
+    "pa": "Is sign da matlab sirf ikk-tarfa (senso unico) sadkan te hi aa",
+    "ur": "دکھایا گیا نشان صرف یک طرفہ (senso unico) سڑکوں پر پایا جاتا ہے۔",
+    "hi": "दिखाया गया चिह्न सिर्फ एकतरफ़ा (senso unico) सड़कों पर पाया जाता है।"
+  },
+  "b:21458": {
+    "en": "The sign shown gives advance warning of an intersection for the shooting range",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke agge shooting range wala chowk aa",
+    "ur": "دکھایا گیا نشان شوٹنگ رینج کے چوراہے کے بارے میں پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न शूटिंग रेंज के चौराहे के बारे में पहले से चेतावनी देता है"
+  },
+  "b:21459": {
+    "en": "The sign shown indicates that by turning right you will meet a secondary road",
+    "pa": "Dassya hoya sign eh dasda aa ke je sajje murrde o te ikk secondary road milegi",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دائیں مڑنے سے آپ کو ایک سیکنڈری روڈ ملے گی",
+    "hi": "दिखाया गया चिह्न बताता है कि दाईं ओर मुड़ने पर आपको एक सेकेंडरी रोड मिलेगी"
+  },
+  "b:21460": {
+    "en": "The sign shown gives advance warning of the end of two-way traffic and the start of a one-way street",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke do-tarfa traffic khatam ho reha aa te ikk-tarfa traffic shuru ho reha aa",
+    "ur": "دکھایا گیا نشان دو طرفہ ٹریفک کے خاتمے اور یک طرفہ سڑک کے شروع ہونے کے بارے میں پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न (segnale) दोतरफ़ा ट्रैफ़िक (doppio senso di circolazione) के खत्म होने और एकतरफ़ा (senso unico) सड़क के शुरू होने की पहले से चेतावनी देता है।"
+  },
+  "b:21461": {
+    "en": "The sign shown indicates to turn right to reach a shopping centre",
+    "pa": "Dikhaya gaya sign dassda aa ke shopping centre pohnchan layi sajje mudna aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ شاپنگ سینٹر پہنچنے کے لیے دائیں مڑنا ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि शॉपिंग सेंटर पहुँचने के लिए दाईं ओर मुड़ना है"
+  },
+  "b:21462": {
+    "en": "The sign shown is found on main roads outside built-up areas.",
+    "pa": "Eh sign shehar ton bahar di main sadak te milda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی بڑی سڑکوں پر ہوتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर की मुख्य सड़क पर होता है।"
+  },
+  "b:21463": {
+    "en": "The sign shown indicates that the exit junction for Frosinone is in 500 metres.",
+    "pa": "Dassya gaya sign eh dassda aa ke Frosinone wala exit junction 500 metres baad aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ Frosinone کے لیے نکلنے والا موڑ 500 میٹر پر ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि Frosinone के लिए निकलने वाला मोड़ 500 मीटर पर है।"
+  },
+  "b:21464": {
+    "en": "The sign shown shows the names of the places you can reach by exiting the main road outside built-up areas.",
+    "pa": "Dikhaya gaya sign ohna thavan de naam dassda aa jinna tak shehar ton bahar di main sadak ton bahar nikal ke pahuncheya ja sakda aa",
+    "ur": "دکھایا گیا نشان ان جگہوں کے نام بتاتا ہے جہاں شہر سے باہر کی بڑی سڑک سے نکل کر پہنچا جا سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न उन जगहों के नाम बताता है जहाँ शहर से बाहर की मुख्य सड़क से निकलकर पहुँचा जा सकता है।"
+  },
+  "b:21465": {
+    "en": "The sign shown indicates tourist places with writing on a brown background.",
+    "pa": "Dassya gaya sign, bhoore background te likhay hoye lafazan naal, tourist jagah-an nu dassda aa",
+    "ur": "دکھایا گیا نشان بھورے رنگ کے پس منظر پر لکھائی کے ذریعے سیاحتی مقامات کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न भूरे रंग के बैकग्राउंड पर लिखे शब्दों के साथ टूरिस्ट जगहों को बताता है।"
+  },
+  "b:21466": {
+    "en": "The sign shown indicates the distance between the sign and the next exit junction.",
+    "pa": "Ditta hoya sign eh dasda aa ke sign te agle exit junction (svincolo d'uscita) vich kinni doori aa",
+    "ur": "دکھایا گیا نشان نشان اور اگلے نکلنے والے موڑ کے درمیان کا فاصلہ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न निशान और अगले निकलने वाले मोड़ के बीच की दूरी बताता है।"
+  },
+  "b:21467": {
+    "en": "The sign shown is found when exiting the municipality of Frosinone.",
+    "pa": "Eh sign Frosinone municipality ton bahar nikalde hoye milda aa",
+    "ur": "دکھایا گیا نشان Frosinone کے علاقے سے باہر نکلتے وقت ہوتا ہے۔",
+    "hi": "दिखाया गया चिह्न Frosinone नगर पालिका से बाहर निकलते समय होता है।"
+  },
+  "b:21468": {
+    "en": "The sign shown indicates that you will reach the municipality of Frosinone in 500 metres.",
+    "pa": "Dassya gaya sign dassda aa ke 500 metre te Frosinone municipality aa jandi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ 500 میٹر بعد فروسینون (Frosinone) کا علاقہ آئے گا۔",
+    "hi": "दिखाया गया चिह्न बताता है कि 500 मीटर में फ्रोसिनोन (Frosinone) शहर आ जाएगा।"
+  },
+  "b:21469": {
+    "en": "The sign shown indicates that all the places listed on the sign are 500 metres away.",
+    "pa": "Dassya hoya sign eh dasda aa ke board vich likhe hoye saare thaan 500 metre door ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بورڈ پر لکھی ہوئی تمام جگہیں 500 میٹر دور ہیں۔",
+    "hi": "दिखाया गया चिह्न बताता है कि बोर्ड पर लिखी हुई सभी जगहें 500 मीटर दूर हैं।"
+  },
+  "b:21470": {
+    "en": "The sign shown indicates that the road is no longer drivable and that the last exit is Frosinone.",
+    "pa": "Dassya hoya sign eh dassda aa ke eh sadak hun chalan layi nahi rahi te akhri exit Frosinone aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ راستہ اب مزید نہیں چل سکتا اور آخری ایگزٹ (uscita) فروسینون (Frosinone) ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि रास्ता अब आगे नहीं जा सकता और आखिरी एग्जिट (uscita) फ्रोसिनोन (Frosinone) है।"
+  },
+  "b:21471": {
+    "en": "The sign shown indicates the start of a built-up area (centro abitato).",
+    "pa": "Dikhaya gaya sign shehri ilaqa (centro abitato) shuru hon da ishara aa",
+    "ur": "دکھایا گیا نشان آبادی کا علاقہ (centro abitato) شروع ہونے کا بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न आबादी वाले क्षेत्र (centro abitato) की शुरुआत बताता है।"
+  },
+  "b:21472": {
+    "en": "The sign shown indicates the end of the built-up area",
+    "pa": "Dassya hoya sign shehri ilaqa (centro abitato) de khatam hon da ishara aa",
+    "ur": "دکھایا گیا نشان آبادی کا علاقہ ختم ہونے کا اشارہ دیتا ہے",
+    "hi": "दिखाया गया चिह्न आबादी वाले क्षेत्र का अंत बताता है"
+  },
+  "b:21473": {
+    "en": "The sign shown in the first top row of the blue panel indicates the next built-up area",
+    "pa": "Blue panel di pehli line vich upron wala sign agla shehri ilaqa dasda aa",
+    "ur": "نیلے پینل کی پہلی اوپر والی لائن میں دکھایا گیا نشان اگلے آبادی کے علاقے کا اشارہ دیتا ہے",
+    "hi": "नीले पैनल की पहली ऊपर वाली लाइन में दिखाया गया चिह्न अगले आबादी वाले क्षेत्र का संकेत देता है"
+  },
+  "b:21474": {
+    "en": "The sign shown indicates the end of the built-up area and the following locations",
+    "pa": "Dassya hoya sign shehri ilaqa de khatam hon te agge waliyan jagahan nu dassda aa",
+    "ur": "دکھایا گیا نشان آبادی کا علاقہ اور اس کے بعد آنے والی جگہیں ختم ہونے کا اشارہ دیتا ہے",
+    "hi": "दिखाया गया चिह्न आबादी वाले क्षेत्र और उसके बाद आने वाली जगहों के खत्म होने का संकेत देता है"
+  },
+  "b:21475": {
+    "en": "The sign shown in the blue panel indicates, for each location, its respective distance in kilometres",
+    "pa": "Blue panel vich ditta hoya sign, har jagah layi, ohda kilometer wala fasla dassda aa",
+    "ur": "نیلے پینل میں دکھایا گیا نشان، ہر جگہ کے لیے، اس کا متعلقہ کلومیٹر کا فاصلہ بتاتا ہے",
+    "hi": "नीले पैनल में दिखाया गया चिह्न, हर जगह के लिए, उसका संबंधित किलोमीटर का फासला बताता है"
+  },
+  "b:21476": {
+    "en": "The sign shown indicates that Napoli is 190 kilometres away",
+    "pa": "Dassya gaya sign dassda aa ke Napoli vall 190 kilometer reh gaye ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ نیپلس (Napoli) ابھی 190 کلومیٹر دور ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि नेपल्स (Napoli) अभी 190 किलोमीटर दूर है"
+  },
+  "b:21477": {
+    "en": "The sign shown indicates that S. Cesareo is 7 kilometres away",
+    "pa": "Dikhaya gaya sign dassda aa ke S. Cesareo layi 7 kilometer baki ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ ایس سیزیریو (S. Cesareo) ابھی 7 کلومیٹر دور ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि एस सेज़ेरियो (S. Cesareo) अभी 7 किलोमीटर दूर है"
+  },
+  "b:21478": {
+    "en": "The sign shown indicates the start of an uphill road to reach Montecompatri",
+    "pa": "Dassya hoya sign Montecompatri puhanchan layi chadhayi wali sadak da aghaz dassda aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ مونٹے کومپاری پہنچنے کے لیے چڑھائی والی سڑک شروع ہو رہی ہے",
+    "hi": "दिखाया गया चिह्न यह बताता है कि मोंटे कॉम्पटारी पहुँचने के लिए चढ़ाई वाली सड़क शुरू हो रही है"
+  },
+  "b:21479": {
+    "en": "The sign shown indicates that it is not possible to reach Montecompatri",
+    "pa": "Dassya gaya sign eh dassda aa ke Montecompatri nahi pohanch sakde",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ مونٹے کومپاری پہنچنا ممکن نہیں ہے",
+    "hi": "दिखाया गया चिह्न यह बताता है कि मोंटे कॉम्पटारी पहुँचना मुमकिन नहीं है"
+  },
+  "b:21480": {
+    "en": "The sign shown indicates that to reach Napoli you must take state road no. 190",
+    "pa": "Dassya hoya sign eh dasda aa ke Napoli pahunchan layi state road n. 190 te chalna zaroori aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ نیپلس پہنچنے کے لیے اسٹیٹ روڈ نمبر 190 سے گزرنا ضروری ہے",
+    "hi": "दिखाया गया चिह्न यह बताता है कि नेपल्स पहुँचने के लिए स्टेट रोड नंबर 190 से जाना ज़रूरी है"
+  },
+  "b:21481": {
+    "en": "The sign shown indicates a road closed to traffic",
+    "pa": "Dassya hoya sign eh dassda aa ke sadak traffic layi band aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ ٹریفک کے لیے سڑک بند ہے",
+    "hi": "दिखाया गया चिह्न यह बताता है कि ट्रैफिक के लिए सड़क बंद है"
+  },
+  "b:21482": {
+    "en": "The sign shown is found on main road outside built-up areas (strade extraurbane principali)",
+    "pa": "Eh sign shehar ton bahar di main sadak (strade extraurbane principali) te milda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی بڑی سڑکوں (strade extraurbane principali) پر ہوتا ہے",
+    "hi": "दिखाया गया चिह्न शहर से बाहर की मुख्य सड़क (strade extraurbane principali) पर पाया जाता है"
+  },
+  "b:21483": {
+    "en": "The sign shown indicates the start of the built-up area (centro abitato)",
+    "pa": "Dassya gaya sign shehri ilaqa (centro abitato) di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان آبادی کا علاقہ (centro abitato) شروع ہونے کا بتاتا ہے",
+    "hi": "दिखाया गया चिह्न आबादी वाले क्षेत्र (centro abitato) की शुरुआत बताता है"
+  },
+  "b:21484": {
+    "en": "The sign shown indicates the start of a pedestrian area",
+    "pa": "Dikhaya gaya sign pedestrian area (area pedonale) di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان پیدل چلنے والوں کے علاقے کے شروع ہونے کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न पैदल चलने वालों के क्षेत्र की शुरुआत बताता है"
+  },
+  "b:21485": {
+    "en": "The sign shown indicates, in the extra panel, the vehicles that can enter",
+    "pa": "Ditta hoya sign extra panel vich ohna vehicles nu dasda aa jo andar aa sakde ne",
+    "ur": "دکھایا گیا نشان، اضافی پینل میں، ان گاڑیوں کو بتاتا ہے جو اندر جا سکتی ہیں",
+    "hi": "दिखाया गया चिह्न, एक्स्ट्रा पैनल में, उन गाड़ियों के बारे में बताता है जो अंदर जा सकती हैं"
+  },
+  "b:21486": {
+    "en": "The sign shown allows the traffic of vehicles for loading and unloading goods (merci)",
+    "pa": "Is sign naal saman (merci) chadhon te utaran layi vehicles de traffic di ijazat hai",
+    "ur": "دکھایا گیا نشان سامان (merci) لوڈ کرنے اور اتارنے کے لیے گاڑیوں کی ٹریفک (circolazione) کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न माल (merci) लादने और उतारने के लिए गाड़ियों की ट्रैफ़िक (circolazione) की अनुमति देता है"
+  },
+  "b:21487": {
+    "en": "The sign shown allows the traffic of vehicles for disabled people",
+    "pa": "Dassya gaya sign disabled lokan layi vehicles de traffic di ijazat denda aa",
+    "ur": "دکھایا گیا نشان معذور افراد کے لیے گاڑیوں کی ٹریفک (circolazione) کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न विकलांग लोगों के लिए गाड़ियों की ट्रैफ़िक (circolazione) की अनुमति देता है"
+  },
+  "b:21488": {
+    "en": "The sign shown indicates a police station",
+    "pa": "Dikhaya gaya sign police station dassda aa",
+    "ur": "دکھایا گیا نشان پولیس اسٹیشن کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न पुलिस स्टेशन बताता है"
+  },
+  "b:21489": {
+    "en": "The sign shown indicates an area reserved only for disabled people",
+    "pa": "Dikhaya gaya sign sirf disabled lokan layi reserved area dasda aa",
+    "ur": "دکھایا گیا نشان صرف معذور افراد کے لیے مخصوص علاقے کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न केवल विकलांग लोगों के लिए आरक्षित क्षेत्र बताता है"
+  },
+  "b:21490": {
+    "en": "The sign shown indicates the presence of police on foot",
+    "pa": "Dassya hoya sign paidal police di maujoodgi dassda aa",
+    "ur": "دکھایا گیا نشان پیدل پولیس کی موجودگی کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न पैदल पुलिस की मौजूदगी को दर्शाता है"
+  },
+  "b:21491": {
+    "en": "The sign shown indicates the presence of street vendors",
+    "pa": "Dassya gaya sign vendariyan (venditori ambulanti) di maujoodgi dassda aa",
+    "ur": "دکھایا گیا نشان پھیری والوں کی موجودگی کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न फेरीवालों की मौजूदगी को दर्शाता है"
+  },
+  "b:21492": {
+    "en": "The sign shown indicates the start of a limited traffic zone.",
+    "pa": "Dikhaya gaya sign zone a limited traffic (zona a traffico limitato) di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان (segnale) ٹریفک کی پابندی والے علاقے کے شروع ہونے کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) लिमिटेड ट्रैफिक ज़ोन के शुरू होने का संकेत देता है।"
+  },
+  "b:21493": {
+    "en": "The sign shown indicates the start of the area where passage is allowed only to some categories of vehicles.",
+    "pa": "Dikhaya gaya sign us area di shuruat dassda aa jithe traffic sirf kujh khaas qism diyan gaddiyan layi ijazat aa",
+    "ur": "دکھایا گیا نشان (segnale) اس علاقے کے شروع ہونے کی نشاندہی کرتا ہے جہاں گزرنا (transito) صرف گاڑیوں کے کچھ خاص گروہوں کے لیے جائز ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) उस इलाके के शुरू होने का संकेत देता है जहाँ गुज़रना (transito) सिर्फ गाड़ियों की कुछ खास श्रेणियों के लिए ही जायज़ है।"
+  },
+  "b:21494": {
+    "en": "The sign shown shows which vehicles can enter.",
+    "pa": "Dikhaya gaya sign dassda aa ke kehre vehicles andar aa sakde ne",
+    "ur": "دکھایا گیا نشان (segnale) بتاتا ہے کہ کون سی گاڑیاں اندر جا سکتی ہیں۔",
+    "hi": "दिखाया गया चिह्न (segnale) बताता है कि कौन सी गाड़ियाँ अंदर जा सकती हैं।"
+  },
+  "b:21495": {
+    "en": "The sign shown shows the categories of vehicles allowed for passage.",
+    "pa": "Dikhaya gaya sign ohna vehicles diyan categories dassda aa jinna nu langhne di ijazat aa",
+    "ur": "دکھایا گیا نشان (segnale) ان گاڑیوں کے گروہوں کو بتاتا ہے جنہیں گزرنے (transito) کی اجازت ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) उन गाड़ियों की श्रेणियों को बताता है जिन्हें गुज़रने (transito) की अनुमति है।"
+  },
+  "b:21496": {
+    "en": "The sign shown indicates a one-way street.",
+    "pa": "Dassya hoya sign ikk-tarfa (senso unico) sadak dassda aa",
+    "ur": "دکھایا گیا نشان (segnale) ایک طرفہ (senso unico) سڑک کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) एकतरफ़ा (senso unico) सड़क का संकेत देता है।"
+  },
+  "b:21497": {
+    "en": "The sign shown forbids the passage of all vehicles.",
+    "pa": "Dassya hoya sign sare vehicles de langhne te mana karda aa",
+    "ur": "دکھایا گیا نشان (segnale) تمام گاڑیوں کے گزرنے (transito) پر پابندی لگاتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) सभी गाड़ियों के गुज़रने (transito) पर रोक लगाता है।"
+  },
+  "b:21498": {
+    "en": "The sign shown indicates a military zone",
+    "pa": "Dikhaya gaya sign ik military zone dassda aa",
+    "ur": "دکھایا گیا نشان فوجی علاقہ بتاتا ہے",
+    "hi": "दिखाया गया चिह्न सैन्य क्षेत्र (military zone) बताता है"
+  },
+  "b:21499": {
+    "en": "The sign shown indicates that the road is closed due to heavy traffic",
+    "pa": "Dassya gaya sign eh dassda aa ke zyada traffic karke sadak band aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ زیادہ ٹریفک کی وجہ سے راستہ بند ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि भारी ट्रैफिक की वजह से रास्ता बंद है"
+  },
+  "b:21500": {
+    "en": "The sign shown allows passage only to residents",
+    "pa": "Dikhaya gaya sign sirf residentan nu hi langhne di ijazat denda aa",
+    "ur": "دکھایا گیا نشان صرف رہنے والوں کو گزرنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न केवल रहने वालों को गुज़रने (passage) की अनुमति देता है"
+  },
+  "b:21501": {
+    "en": "The sign shown indicates the start of a pedestrian area",
+    "pa": "Dikhaya gaya sign pedestrian area (area pedonale) di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان پیدل چلنے والوں کے علاقے کے شروع ہونے کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न पैदल चलने वालों के क्षेत्र की शुरुआत बताता है"
+  },
+  "b:21502": {
+    "en": "The sign shown allows you to know if the Stelvio Pass is passable.",
+    "pa": "Dikhaya gaya sign Stelvio Pass di transitability (langhan di salahiyat) diyan conditions dass dinda aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ کیا اسٹلویو پاس (Stelvio Pass) سے گزرنا ممکن ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि क्या स्टेलवियो पास (Stelvio Pass) से गुजरना संभव है।"
+  },
+  "b:21503": {
+    "en": "The sign shown indicates that it is necessary to drive only with snow chains or winter tyres (pneumatici).",
+    "pa": "Dassya hoya sign eh dassda aa ke sirf catena ya winter tyre (pneumatici) naal hi guzarna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ صرف برف کی زنجیروں یا ونٹر ٹائر (pneumatici) کے ساتھ گزرنا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि केवल स्नो चेन या विंटर टायर (pneumatici) के साथ ही निकलना ज़रूरी है।"
+  },
+  "b:21504": {
+    "en": "The sign shown indicates that the road is open, but only to vehicles equipped with snow chains or winter tyres (pneumatici).",
+    "pa": "Dassya gaya sign eh dasda aa ke sadak khulli aa, par sirf unna vehicles layi jinna kol snow chains ya winter tyres (pneumatici) ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ راستہ کھلا ہے، لیکن صرف ان گاڑیوں کے لیے جن میں برف کی زنجیریں یا ونٹر ٹائر (pneumatici) لگے ہوں۔",
+    "hi": "दिखाया गया चिह्न बताता है कि रास्ता खुला है, लेकिन केवल उन गाड़ियों के लिए जिनमें स्नो चेन या विंटर टायर (pneumatici) लगे हों।"
+  },
+  "b:21505": {
+    "en": "The sign shown is placed on mountain roads.",
+    "pa": "Dassya hoya sign pahari sadkan te laya gaya aa",
+    "ur": "دکھایا گیا نشان پہاڑی راستوں پر لگایا جاتا ہے۔",
+    "hi": "दिखाया गया चिह्न पहाड़ी रास्तों पर लगाया जाता है।"
+  },
+  "b:21506": {
+    "en": "The sign shown indicates that it is possible to reach the Stelvio Pass.",
+    "pa": "Dassya hoya sign eh dassda aa ke Stelvio Pass tak pahunch sakde ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ اسٹلویو پاس (Stelvio Pass) تک پہنچنا ممکن ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि स्टेलवियो पास (Stelvio Pass) तक पहुँचना संभव है।"
+  },
+  "b:21507": {
+    "en": "The sign shown indicates the road is open only to vehicles with new tyres (pneumatici).",
+    "pa": "Eh sign dassda aa ke sadak sirf naye tyre (pneumatici) waliyan gaddiyan layi khulli aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ راستہ صرف نئے ٹائر (pneumatici) والی گاڑیوں کے لیے کھلا ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि रास्ता केवल नए टायर (pneumatici) वाली गाड़ियों के लिए खुला है।"
+  },
+  "b:21508": {
+    "en": "The sign shown suggests mounting chains.",
+    "pa": "Dassya hoya sign eh mashwara denda aa ke chains (catene) la lo",
+    "ur": "دکھایا گیا نشان زنجیریں چڑھانے کا مشورہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न चेन (chains) लगाने की सलाह देता है।"
+  },
+  "b:21509": {
+    "en": "The sign shown obliges mounting chains on all four wheels.",
+    "pa": "Dassya hoya sign saare charon pahiye te chains launa zaroori karda aa",
+    "ur": "دکھایا گیا نشان چاروں پہیوں پر زنجیریں چڑھانا لازمی قرار دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न चारों पहियों पर चेन (chains) लगाना अनिवार्य करता है।"
+  },
+  "b:21510": {
+    "en": "The sign shown obliges removing the chains so as not to damage the asphalt.",
+    "pa": "Dassya hoya sign eh zaroori karda aa ke chains kadh deo taakay asfalto kharab na hove",
+    "ur": "دکھایا گیا نشان (segnale) آپ کو زنجیریں اتارنے کا پابند کرتا ہے تاکہ اسفالٹ خراب نہ ہو۔",
+    "hi": "दिखाया गया चिह्न (segnale) आपको चेन हटाने के लिए मजबूर करता है ताकि डामर (asphalt) खराब न हो।"
+  },
+  "b:21511": {
+    "en": "The sign shown indicates the opening of a ski resort.",
+    "pa": "Dassya hoya sign ikk ski resort de khulne nu dassda aa",
+    "ur": "دکھایا گیا نشان اسکی ریزورٹ (ski resort) کے کھلنے کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न स्की रिसॉर्ट (ski resort) के खुलने का संकेत देता है।"
+  },
+  "b:21512": {
+    "en": "The sign shown advises to proceed with particular caution and attention.",
+    "pa": "Dikhaya gaya sign mashwara denda aa ke khaas ehtiyat te dhyan naal agge vadho",
+    "ur": "دکھایا گیا نشان مشورہ دیتا ہے کہ خاص احتیاط اور توجہ کے ساتھ آگے بڑھیں۔",
+    "hi": "दिखाया गया चिह्न सलाह देता है कि विशेष सावधानी और ध्यान के साथ आगे बढ़ें।"
+  },
+  "b:21513": {
+    "en": "The sign shown indicates that the Stelvio Pass is not reachable.",
+    "pa": "Dikhaya gaya sign dassda aa ke Stelvio Pass tak nahi pohanch sakde",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ Stelvio Pass تک نہیں پہنچا جا سکتا۔",
+    "hi": "दिखाया गया चिह्न बताता है कि Stelvio Pass तक नहीं पहुँचा जा सकता।"
+  },
+  "b:21514": {
+    "en": "The sign shown recommends the use of chains or winter tyres (pneumatici invernali) until Trafoi.",
+    "pa": "Dikhaya gaya sign Trafoi tak chains ya winter tyres (pneumatici invernali) istemal karan di salah denda aa",
+    "ur": "دکھایا گیا نشان Trafoi تک زنجیروں یا ونٹر ٹائر (pneumatici invernali) کے استعمال کی سفارش کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न Trafoi तक चेन या विंटर टायर (pneumatici invernali) के इस्तेमाल की सलाह देता है।"
+  },
+  "b:21515": {
+    "en": "The sign shown indicates that it is possible to arrive up to Trafoi.",
+    "pa": "Dassya hoya sign eh dassda aa ke Trafoi tak pahunch sakde ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ Trafoi تک پہنچنا ممکن ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि Trafoi तक पहुँचना संभव है।"
+  },
+  "b:21516": {
+    "en": "The sign shown indicates that the petrol stations are closed.",
+    "pa": "Dassya hoya sign eh dassda aa ke petrol stations band ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ پیٹرول اسٹیشن بند ہیں۔",
+    "hi": "दिखाया गया चिह्न बताता है कि पेट्रोल स्टेशन बंद हैं।"
+  },
+  "b:21517": {
+    "en": "The sign shown indicates that it is mandatory to fit winter tyres (pneumatici invernali).",
+    "pa": "Dassya gaya sign eh dassda aa ke winter tyres (pneumatici invernali) launa zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ ونٹر ٹائر (pneumatici invernali) لگانا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि विंटर टायर (pneumatici invernali) लगाना ज़रूरी है।"
+  },
+  "b:21518": {
+    "en": "The sign shown forbids passage to vehicles that do not have snow chains.",
+    "pa": "Dikhaya gaya sign un gaddiyan nu langhna mana karda aa jinna kol snow chains nahi ne",
+    "ur": "دکھایا گیا نشان ان گاڑیوں کے گزرنے (transito) پر پابندی لگاتا ہے جن کے پاس برفانی زنجیریں نہیں ہیں۔",
+    "hi": "दिखाया गया चिह्न उन गाड़ियों के गुज़रने (transito) पर रोक लगाता है जिनके पास बर्फ की चेन नहीं है।"
+  },
+  "b:21519": {
+    "en": "The sign shown indicates that vehicles must have chains on board to be able to pass.",
+    "pa": "Dassya hoya sign eh dasda aa ke vehicles nu nikalne layi apne naal chains rakhna zaroori aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ گزرنے (transito) کے لیے گاڑیوں کے پاس زنجیریں ہونا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि गुज़रने (transito) के लिए गाड़ियों के पास चेन होना ज़रूरी है।"
+  },
+  "b:21520": {
+    "en": "The sign shown indicates the start of a main road outside built-up areas.",
+    "pa": "Dassya gaya sign shehar ton bahar di main sadak (strada extraurbana principale) di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی بڑی سڑک (strada extraurbana principale) کے شروع ہونے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर की मुख्य सड़क (strada extraurbana principale) की शुरुआत का संकेत देता है।"
+  },
+  "b:21521": {
+    "en": "The sign shown, if crossed out by a red stripe, indicates the end of a main road outside built-up areas.",
+    "pa": "Eh sign, je laal patti naal kattya hoya hove, te shehar ton bahar di main sadak (strada extraurbana principale) de khatam hon da ishara karda aa",
+    "ur": "دکھایا گیا نشان، اگر اس پر سرخ لکیر کھینچی ہوئی ہو، تو شہر سے باہر کی بڑی سڑک (strada extraurbana principale) کے ختم ہونے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न, अगर उस पर लाल पट्टी खींची हुई हो, तो शहर से बाहर की मुख्य सड़क (strada extraurbana principale) के खत्म होने का संकेत देता है।"
+  },
+  "b:21522": {
+    "en": "The sign shown is placed at the start of a main road outside built-up areas.",
+    "pa": "Dassya gaya sign shehar ton bahar di main sadak de shuru vich laya gaya aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی بڑی سڑک (strada extraurbana principale) کے شروع میں لگایا گیا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर की मुख्य सड़क (strada extraurbana principale) की शुरुआत में लगाया गया है।"
+  },
+  "b:21523": {
+    "en": "The sign shown indicates a road with separate carriageways.",
+    "pa": "Dassya gaya sign eh dassda aa ke eh alag alag carreggiate wali sadak aa",
+    "ur": "دکھایا گیا نشان الگ الگ کیرج وے (carreggiate) والی سڑک کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न अलग-अलग कैरिजवे (carreggiate) वाली सड़क का संकेत देता है।"
+  },
+  "b:21524": {
+    "en": "The sign shown indicates the presence of a flyover that allows a U-turn.",
+    "pa": "Dassya gaya sign eh dassda aa ke ikk flyover aa jo U-turn lain di ijazat dinda aa",
+    "ur": "دکھایا گیا نشان ایک فلائی اوور (cavalcavia) کی موجودگی کا اشارہ دیتا ہے جہاں سے یو ٹرن (inversione di marcia) لیا جا سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक फ्लाईओवर (cavalcavia) की मौजूदगी का संकेत देता है जहाँ से यू-टर्न (inversione di marcia) लिया जा सकता है।"
+  },
+  "b:21525": {
+    "en": "The sign shown gives advance warning of an uphill stretch of road.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke agge sadak chadhayi wali aa",
+    "ur": "دکھایا گیا نشان چڑھائی والی سڑک کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न चढ़ाई वाली सड़क के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21526": {
+    "en": "The sign shown indicates the proximity of an underpass for vehicles",
+    "pa": "Dassya hoya sign vehicles layi sottopassaggio (underpass) de nede hon da ishara denda aa",
+    "ur": "دکھایا گیا نشان گاڑیوں کے لیے انڈر پاس (sottopassaggio) کے قریب ہونے کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न गाड़ियों के लिए अंडरपास (sottopassaggio) के पास होने का संकेत देता है"
+  },
+  "b:21527": {
+    "en": "The sign shown indicates that the road is blocked",
+    "pa": "Dikhaya gaya sign dassda aa ke sadak band aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ راستہ بند ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि रास्ता बंद है"
+  },
+  "b:21528": {
+    "en": "The sign shown prescribes traffic in parallel lanes",
+    "pa": "Dassya hoya sign traffic nu naal-naal qataran vich chalan da kehnda aa",
+    "ur": "دکھایا گیا نشان متوازی لائنوں (file parallele) میں ٹریفک چلانے کا حکم دیتا ہے",
+    "hi": "दिखाया गया चिह्न पैरेलल लेन (file parallele) में ट्रैफ़िक चलाने का निर्देश देता है"
+  },
+  "b:21529": {
+    "en": "The sign shown gives advance warning of the start of a long straight road",
+    "pa": "Is sign da matlab aa ke eh pehlan ton khabardar karda aa ke ik lamba sidha rasta (rettilineo) shuru hon wala aa",
+    "ur": "دکھایا گیا نشان ایک لمبے سیدھے راستے کے شروع ہونے کی پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न एक लंबे सीधे रास्ते के शुरू होने की पहले से चेतावनी देता है"
+  },
+  "b:21530": {
+    "en": "The sign shown is placed near the Italian border, visible to drivers coming from a foreign country.",
+    "pa": "Dassya gaya sign Italian border de kol laya janda aa, te bahar de mulk ton aun wale driver nu dikhda aa",
+    "ur": "دکھایا گیا نشان اطالوی سرحد کے قریب لگایا جاتا ہے، تاکہ دوسرے ملک سے آنے والے ڈرائیور اسے دیکھ سکیں۔",
+    "hi": "दिखाया गया निशान इटली की सीमा के पास लगाया जाता है, ताकि दूसरे देश से आने वाले चालक इसे देख सकें।"
+  },
+  "b:21531": {
+    "en": "The sign shown indicates the general maximum speed limits that apply in Italy.",
+    "pa": "Dikhaya gaya sign Italy vich aam zyada ton zyada speed limits dassda aa",
+    "ur": "دکھایا گیا نشان اٹلی میں لاگو ہونے والی رفتار کی عام زیادہ سے زیادہ حد بتاتا ہے۔",
+    "hi": "दिखाया गया निशान इटली में लागू होने वाली अधिकतम स्पीड की सामान्य सीमा बताता है।"
+  },
+  "b:21532": {
+    "en": "The sign shown indicates in the first top box the maximum speed limit in built-up areas.",
+    "pa": "Is sign vich upar wala pehla box shehri ilaqa (centri abitati) vich maximum speed limit dassda aa",
+    "ur": "دکھایا گیا نشان پہلے اوپر والے خانے میں آبادی کے علاقوں (centri abitati) میں رفتار کی زیادہ سے زیادہ حد بتاتا ہے۔",
+    "hi": "दिखाया गया निशान पहले ऊपर वाले बॉक्स में आबादी वाले क्षेत्र (centri abitati) में अधिकतम स्पीड की सीमा बताता है।"
+  },
+  "b:21533": {
+    "en": "The sign shown indicates 90 km/h as the maximum speed limit on secondary roads outside built-up areas.",
+    "pa": "Dikhaya gaya sign shehar ton bahar di choti sadak te 90 km/h di maximum speed limit dassda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی چھوٹی سڑک (strade extraurbane secondarie) پر رفتار کی زیادہ سے زیادہ حد 90 km/h بتاتا ہے۔",
+    "hi": "दिखाया गया निशान शहर से बाहर की छोटी सड़क (strade extraurbane secondarie) पर अधिकतम स्पीड की सीमा 90 km/h बताता है।"
+  },
+  "b:21534": {
+    "en": "The sign shown indicates 110 km/h as the maximum speed limit on main roads outside built-up areas.",
+    "pa": "Eh sign dasda aa ke shehar ton bahar di main sadak te 110 km/h maximum speed limit aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی بڑی سڑک (strade extraurbane principali) پر رفتار کی زیادہ سے زیادہ حد 110 km/h بتاتا ہے۔",
+    "hi": "दिखाया गया निशान शहर से बाहर की मुख्य सड़क (strade extraurbane principali) पर अधिकतम स्पीड की सीमा 110 km/h बताता है।"
+  },
+  "b:21535": {
+    "en": "The sign shown indicates 130 km/h as the maximum speed limit on motorways.",
+    "pa": "Dassya gaya sign motorway te 130 km/h di maximum speed limit dassda aa",
+    "ur": "دکھایا گیا نشان موٹروے (autostrade) پر رفتار کی زیادہ سے زیادہ حد 130 km/h بتاتا ہے۔",
+    "hi": "दिखाया गया निशान मोटरवे (autostrade) पर अधिकतम स्पीड की सीमा 130 km/h बताता है।"
+  },
+  "b:21536": {
+    "en": "The sign (segnale) shown indicates a maximum speed limit of 90 km/h in built-up areas (centri abitati).",
+    "pa": "Dikhaya gaya sign (segnale) shehri ilaqa (centri abitati) vich 90 km/h di maximum speed limit dassda aa",
+    "ur": "دکھایا گیا نشان (segnale) آبادی کے علاقے (centri abitati) میں 90 km/h کی زیادہ سے زیادہ رفتار کی حد بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) आबादी वाले क्षेत्र (centri abitati) में 90 km/h की अधिकतम गति सीमा बताता है।"
+  },
+  "b:21537": {
+    "en": "The sign (segnale) shown indicates the number of motorways (autostrade) in Italy that can be used without paying a toll.",
+    "pa": "Dikhaya gaya sign (segnale) Italy vich unna motorways (autostrade) di ginti dassda aa jinna te toll pay kite baghair challeya ja sakda aa",
+    "ur": "دکھایا گیا نشان (segnale) اٹلی میں ان موٹروے (autostrade) کی تعداد بتاتا ہے جنہیں بغیر ٹول دیے استعمال کیا جا سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) इटली में उन मोटरवे (autostrade) की संख्या बताता है जिन्हें बिना टोल दिए इस्तेमाल किया जा सकता है।"
+  },
+  "b:21538": {
+    "en": "The sign (segnale) shown indicates a maximum speed limit of 130 km/h on main roads outside built-up areas (strade extraurbane principali).",
+    "pa": "Eh sign dikhaunda aa ke shehar ton bahar di main sadak (strade extraurbane principali) te speed di maximum limit 130 km/h aa",
+    "ur": "دکھایا گیا نشان (segnale) شہر سے باہر کی بڑی سڑکوں (strade extraurbane principali) پر 130 km/h کی زیادہ سے زیادہ رفتار کی حد بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) शहर से बाहर की मुख्य सड़कों (strade extraurbane principali) पर 130 km/h की अधिकतम गति सीमा बताता है।"
+  },
+  "b:21539": {
+    "en": "The sign (segnale) shown is found at the entrance of every city.",
+    "pa": "Eh sign (segnale) har shehar de entrance te milda aa",
+    "ur": "دکھایا گیا نشان (segnale) ہر شہر کے داخلے پر پایا جاتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) हर शहर के प्रवेश द्वार पर पाया जाता है।"
+  },
+  "b:21540": {
+    "en": "The sign (segnale) shown indicates the minimum speed limits that apply in Italy.",
+    "pa": "Ditta hoya sign (segnale) eh dassda aa ke Italy vich minimum speed limits ki ne",
+    "ur": "دکھایا گیا نشان (segnale) اٹلی میں لاگو ہونے والی کم سے کم رفتار کی حدیں بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) इटली में लागू होने वाली कम से कम गति की सीमा बताता है।"
+  },
+  "b:21541": {
+    "en": "The sign shown indicates the motorway number.",
+    "pa": "Dassya hoya sign motorway da number dassda aa",
+    "ur": "دکھایا گیا نشان موٹروے (autostrada) کا نمبر بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटरवे (autostrada) का नंबर बताता है।"
+  },
+  "b:21542": {
+    "en": "The sign shown can be found inside a sign warning of a motorway exit.",
+    "pa": "Dassya hoya sign motorway exit de preavviso (warning) sign de andar mil sakda aa",
+    "ur": "دکھایا گیا نشان موٹروے کے ایگزٹ (svincolo) کی وارننگ والے نشان کے اندر ہو سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटरवे एग्जिट (svincolo) की चेतावनी वाले चिह्न के अंदर हो सकता है।"
+  },
+  "b:21543": {
+    "en": "The sign shown, combined with an arrow, indicates the direction for a motorway toll booth.",
+    "pa": "Dikhaya gaya sign, ikk arrow naal mil ke, motorway toll booth di direction dassda aa",
+    "ur": "دکھایا گیا نشان، اگر تیر (arrow) کے ساتھ ہو، تو موٹروے کے ٹول پلازہ (casello) کا راستہ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न, अगर तीर (arrow) के साथ हो, तो मोटरवे टोल बूथ (casello) की दिशा बताता है।"
+  },
+  "b:21544": {
+    "en": "The sign shown identifies motorway no. 25.",
+    "pa": "Dikhaya gaya sign motorway n. 25 nu pehchan da aa",
+    "ur": "دکھایا گیا نشان موٹروے نمبر 25 کی پہچان کرواتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटरवे नंबर 25 की पहचान कराता है।"
+  },
+  "b:21545": {
+    "en": "The sign shown is located at the border with Austria.",
+    "pa": "Dassya hoya sign Austria di border te aa",
+    "ur": "دکھایا گیا نشان آسٹریا کی سرحد پر ہے۔",
+    "hi": "दिखाया गया चिह्न ऑस्ट्रिया की सीमा पर है।"
+  },
+  "b:21546": {
+    "en": "The sign shown indicates the number of the flyover",
+    "pa": "Dikhaya gaya sign flyover da number dassda aa",
+    "ur": "دکھایا گیا نشان فلائی اوور کا نمبر بتاتا ہے",
+    "hi": "दिखाया गया चिह्न फ्लाईओवर का नंबर बताता है"
+  },
+  "b:21547": {
+    "en": "The sign shown indicates the safe following distance to keep from the vehicle in front.",
+    "pa": "Dassya hoya sign agge wali gaddi ton safe faasla rakhan bare dassda aa",
+    "ur": "دکھایا گیا نشان آگے والے گاڑی سے رکھنے والا محفوظ فاصلہ (distanza di sicurezza) بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न आगे वाली गाड़ी से रखने वाली सुरक्षित दूरी (distanza di sicurezza) बताता है।"
+  },
+  "b:21548": {
+    "en": "The sign shown indicates an assistance centre 25 kilometres away.",
+    "pa": "Dikhaya gaya sign 25 kilometer te assistance centre dassda aa",
+    "ur": "دکھایا گیا نشان 25 کلومیٹر دور ایک امدادی مرکز (assistance centre) کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न 25 किलोमीटर दूर एक सहायता केंद्र (assistance centre) की जानकारी देता है।"
+  },
+  "b:21549": {
+    "en": "The sign shown indicates that the next motorway junction is 25 kilometres away.",
+    "pa": "Ditta hoya sign dassda aa ke agla motorway junction 25 kilometre door aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ اگلا موٹروے جنکشن (motorway junction) 25 کلومیٹر دور ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि अगला मोटरवे जंक्शन (motorway junction) 25 किलोमीटर दूर है।"
+  },
+  "b:21550": {
+    "en": "The sign shown indicates the minimum speed limit that it is advised not to exceed.",
+    "pa": "Dassya hoya sign minimum speed di limit dassda aa jis nu na paar karan di salah ditti jandi aa",
+    "ur": "دکھایا گیا نشان کم سے کم رفتار کی حد (speed limit) بتاتا ہے جس سے آگے نہ جانے کا مشورہ دیا جاتا ہے۔",
+    "hi": "दिखाया गया चिह्न कम से कम स्पीड लिमिट (speed limit) बताता है जिससे आगे न जाने की सलाह दी जाती है।"
+  },
+  "b:21551": {
+    "en": "The sign shown indicates the start of a built-up area (centro abitato).",
+    "pa": "Dikhaya gaya sign shehri ilaqa (centro abitato) shuru hon da ishara aa",
+    "ur": "دکھایا گیا نشان آبادی کا علاقہ (centro abitato) شروع ہونے کا بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न आबादी वाले क्षेत्र (centro abitato) की शुरुआत बताता है।"
+  },
+  "b:21552": {
+    "en": "The sign shown identifies the place reached",
+    "pa": "Dikhaya gaya sign us jagah nu dasda aa jithe asin pahunch gaye aan",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ وہ جگہ آ گئی ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि वह जगह आ गई है"
+  },
+  "b:21553": {
+    "en": "The sign shown is placed at the beginning of the built-up area, on all roads entering the indicated place",
+    "pa": "Dikhaya gaya sign shehri ilaqa (centro abitato) de shuru vich, dasse hoye thaan vich jaan waliyan saariyan sadkan te laya gaya aa",
+    "ur": "دکھایا گیا نشان آبادی کا علاقہ (centro abitato) شروع ہونے پر، اس جگہ میں داخل ہونے والی تمام سڑکوں پر لگایا جاتا ہے",
+    "hi": "दिखाया गया चिह्न आबादी वाले क्षेत्र (centro abitato) की शुरुआत में, उस जगह में जाने वाली सभी सड़कों पर लगाया जाता है"
+  },
+  "b:21554": {
+    "en": "The sign shown, if crossed by a red stripe, indicates the end of the built-up area",
+    "pa": "Je eh sign laal stripe naal cross kita gaya hove, te eh shehri ilaqa (centro abitato) khatam hon da sign aa",
+    "ur": "دکھایا گیا نشان، اگر اس پر سرخ لائن ہو، تو آبادی کا علاقہ (centro abitato) ختم ہونے کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न, अगर उस पर लाल पट्टी हो, तो आबादी वाले क्षेत्र (centro abitato) के खत्म होने को बताता है"
+  },
+  "b:21555": {
+    "en": "The sign shown indicates a tourist place",
+    "pa": "Dikhaya gaya sign ik tourist jagah dassda aa",
+    "ur": "دکھایا گیا نشان ایک سیاحتی جگہ بتاتا ہے",
+    "hi": "दिखाया गया चिह्न एक टूरिस्ट जगह बताता है"
+  },
+  "b:21556": {
+    "en": "The sign shown is placed to indicate the end of a province",
+    "pa": "Dikhaya gaya sign province de khatam hon da pata den layi laya gaya aa",
+    "ur": "دکھایا گیا نشان ایک صوبے کے خاتمے کو بتانے کے لیے لگایا جاتا ہے",
+    "hi": "दिखाया गया चिह्न एक प्रांत (province) के खत्म होने को बताने के लिए लगाया जाता है"
+  },
+  "b:21557": {
+    "en": "The sign shown indicates the direction to follow to reach Taranto",
+    "pa": "Dikhaya gaya sign eh direction dassda aa jis te chal ke Taranto pohanch sakde ne",
+    "ur": "دکھایا گیا نشان Taranto پہنچنے کے لیے جانے والا راستہ بتاتا ہے",
+    "hi": "दिखाया गया चिह्न Taranto पहुँचने के लिए जाने वाला रास्ता बताता है"
+  },
+  "b:21558": {
+    "en": "The sign shown identifies a viaduct.",
+    "pa": "Dikhaya gaya sign ik viadotto nu dasda aa",
+    "ur": "دکھایا گیا نشان ایک ویاڈکٹ (viaduct) کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक वायाडक्ट (viaduct) की पहचान करता है।"
+  },
+  "b:21559": {
+    "en": "The sign shown indicates the entrance to a medical emergency room.",
+    "pa": "Dassya hoya sign medical pronto soccorso (emergency room) de entrance nu dassda aa",
+    "ur": "دکھایا گیا نشان میڈیکل ایمرجنسی روم کے داخلے کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न मेडिकल इमरजेंसी रूम के प्रवेश द्वार को दर्शाता है।"
+  },
+  "b:21560": {
+    "en": "The sign shown indicates the direction to enter the emergency room.",
+    "pa": "Dikhaya gaya sign pronto soccorso (emergency room) vich jaan layi direction dassda aa",
+    "ur": "دکھایا گیا نشان ایمرجنسی روم میں داخل ہونے کی سمت بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न इमरजेंसी रूम में जाने की दिशा बताता है।"
+  },
+  "b:21561": {
+    "en": "The sign shown is placed at an emergency room.",
+    "pa": "Dassya gaya sign pronto soccorso (emergency room) de kol laya gaya aa",
+    "ur": "دکھایا گیا نشان ایک ایمرجنسی روم کے پاس لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न एक इमरजेंसी रूम के पास लगा हुआ है।"
+  },
+  "b:21562": {
+    "en": "The sign shown indicates a border crossing with Switzerland.",
+    "pa": "Dassya hoya sign Switzerland naal border crossing dassda aa",
+    "ur": "دکھایا گیا نشان سوئٹزرلینڈ کے ساتھ سرحد (border) کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न स्विट्जरलैंड के साथ बॉर्डर (सीमा) को दर्शाता है।"
+  },
+  "b:21563": {
+    "en": "The sign shown indicates a pharmacy.",
+    "pa": "Dikhaya gaya sign ikk farmacia dasda aa",
+    "ur": "دکھایا گیا نشان فارمیسی کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न फार्मेसी को दर्शाता है।"
+  },
+  "b:21564": {
+    "en": "The sign shown indicates the road to follow to reach the cemetery.",
+    "pa": "Dikhaya gaya sign us sadak da pata dassda aa jis te chal ke qabristan tak pahuncha ja sakda aa",
+    "ur": "دکھایا گیا نشان قبرستان پہنچنے کے لیے اس راستے کی نشاندہی کرتا ہے جس پر جانا ہے۔",
+    "hi": "दिखाया गया चिह्न कब्रिस्तान पहुँचने के लिए उस रास्ते को दर्शाता है जिस पर जाना है।"
+  },
+  "b:21565": {
+    "en": "The sign shown gives advance warning of a four-way intersection.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke agge chowk (incrocio) aa",
+    "ur": "دکھایا گیا نشان چوراہے (incrocio) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न चार रास्तों वाले चौराहे (incrocio) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21566": {
+    "en": "The sign shown indicates a parking area reserved for doctors.",
+    "pa": "Dassya hoya sign doctors layi reserved parking dassda aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ یہ پارکنگ صرف ڈاکٹروں کے لیے ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि यह पार्किंग केवल डॉक्टरों के लिए है।"
+  },
+  "b:21567": {
+    "en": "The sign (segnale) shown is located near a bridge that crosses the Arno river.",
+    "pa": "Dikhaya gaya sign Arno nadi de paar karan wale pul de kol aa",
+    "ur": "دکھایا گیا نشان (segnale) ارنو دریا کے اوپر بنے پل کے قریب ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) आर्नो नदी के ऊपर बने पुल के पास है।"
+  },
+  "b:21568": {
+    "en": "The sign (segnale) shown indicates the name of the river near the bridge that crosses it.",
+    "pa": "Dikhaya gaya sign us darya da naam dasda aa jo us pull de kol aa jo usnu paar karda aa",
+    "ur": "دکھایا گیا نشان (segnale) اس پل کے قریب دریا کا نام بتاتا ہے جو اس کے اوپر سے گزرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) उस पुल के पास नदी का नाम बताता है जो उसके ऊपर से गुजरता है।"
+  },
+  "b:21569": {
+    "en": "The sign (segnale) shown is part of the indication signs (segnali di indicazione).",
+    "pa": "Dikhaya gaya sign (segnale) indication signs (segnali di indicazione) da hissa aa",
+    "ur": "دکھایا گیا نشان (segnale) اشارے والے نشانات (segnali di indicazione) کا حصہ ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) दिशा बताने वाले चिह्नों (segnali di indicazione) का हिस्सा है।"
+  },
+  "b:21570": {
+    "en": "The sign (segnale) shown is placed where the road can flood in case of rain.",
+    "pa": "Eh sign (segnale) os thaan te laya gaya aa jithe meeh payan de case vich sadak vich pani bhar sakda aa",
+    "ur": "دکھایا گیا نشان (segnale) وہاں لگا ہوا ہے جہاں بارش کی صورت میں سڑک پر پانی بھر سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) वहां लगा है जहां बारिश होने पर सड़क पर पानी भर सकता है।"
+  },
+  "b:21571": {
+    "en": "The sign (segnale) shown indicates the danger of sea storms.",
+    "pa": "Dikhaya gaya sign (segnale) samundari tufaan (mareggiate) da khatra dasda aa",
+    "ur": "دکھایا گیا نشان (segnale) سمندری طوفان کے خطرے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) समुद्र में तूफान के खतरे को बताता है।"
+  },
+  "b:21572": {
+    "en": "The sign (segnale) shown indicates the possibility of water skiing.",
+    "pa": "Dikhaya gaya sign (segnale) eh dasda aa ke water skiing karan di possibility aa",
+    "ur": "دکھایا گیا نشان (segnale) واٹر اسکیئنگ (sci nautico) کرنے کے امکان کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) वाटर स्कीइंग (sci nautico) करने की संभावना को बताता है।"
+  },
+  "b:21573": {
+    "en": "The sign shown indicates a road with curves in succession.",
+    "pa": "Dassya hoya sign ikk aisi sadak dassda aa jis vich lagatar morh (curve) ne",
+    "ur": "دکھایا گیا نشان ایسی سڑک کی نشاندہی کرتا ہے جس میں ایک کے بعد ایک موڑ آتے ہیں۔",
+    "hi": "दिखाया गया चिह्न ऐसी सड़क बताता है जिसमें एक के बाद एक मोड़ आते हैं।"
+  },
+  "b:21574": {
+    "en": "The sign shown gives advance warning of a tourist and hotel information office",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ik tourist-hotel information office de baare vich",
+    "ur": "دکھایا گیا نشان سیاحوں اور ہوٹلوں کے معلومات کے دفتر کے بارے میں پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न पर्यटकों और होटलों के सूचना कार्यालय के बारे में पहले से चेतावनी देता है"
+  },
+  "b:21575": {
+    "en": "The sign shown indicates the possibility of getting information about hotels and motels",
+    "pa": "Dassya gaya sign eh dassda aa ke hotels te motels bare information mil sakdi aa",
+    "ur": "دکھایا گیا نشان ہوٹلوں اور موٹل کے بارے میں معلومات حاصل کرنے کے امکان کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न होटलों और मोटलों के बारे में जानकारी मिलने की संभावना बताता है"
+  },
+  "b:21576": {
+    "en": "The sign shown indicates a place where you can ask for information about hotels",
+    "pa": "Dassya gaya sign ikk aisi jagah dassda aa jithe hotels bare information mangi ja sakdi aa",
+    "ur": "دکھایا گیا نشان ایک ایسی جگہ کی نشاندہی کرتا ہے جہاں ہوٹلوں کے بارے میں معلومات مانگی جا سکتی ہیں",
+    "hi": "दिखाया गया चिह्न एक ऐसी जगह बताता है जहाँ होटलों के बारे में जानकारी माँगी जा सकती है"
+  },
+  "b:21577": {
+    "en": "The sign shown indicates the number of hotels located nearby",
+    "pa": "Dikhaya gaya sign aas-paas de hotels di tadad dassda aa",
+    "ur": "دکھایا گیا نشان آس پاس موجود ہوٹلوں کی تعداد بتاتا ہے",
+    "hi": "दिखाया गया चिह्न पास में मौजूद होटलों की संख्या बताता है"
+  },
+  "b:21578": {
+    "en": "The sign shown indicates, at 150 metres, the entrance of a hospital",
+    "pa": "Dassya hoya sign 150 metres te hospital da entrance dassda aa",
+    "ur": "دکھایا گیا نشان، 150 میٹر کے فاصلے پر، ایک ہسپتال کا داخلہ بتاتا ہے",
+    "hi": "दिखाया गया चिह्न, 150 मीटर की दूरी पर, एक अस्पताल का प्रवेश द्वार बताता है"
+  },
+  "b:21579": {
+    "en": "The sign shown indicates the hospital reception office",
+    "pa": "Dassya hoya sign hospital de reception office nu dassda aa",
+    "ur": "دکھایا گیا نشان ہسپتال کا استقبالیہ دفتر بتاتا ہے",
+    "hi": "दिखाया गया चिह्न अस्पताल का रिसेप्शन ऑफिस बताता है"
+  },
+  "b:21580": {
+    "en": "The sign shown indicates that in 150 metres there is a hotel with interpreter staff for foreign customers.",
+    "pa": "Dassya hoya sign eh dassda aa ke 150 metres te ikk hotel aa jis vich videshi customers layi interpreter staff hai",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ 150 میٹر کے بعد ایک ہوٹل ہے جہاں غیر ملکی گاہکوں کے لیے ترجمان عملہ موجود ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि 150 मीटर पर एक होटल है जहाँ विदेशी ग्राहकों के लिए इंटरप्रेटर (interpreter) स्टाफ मौजूद है।"
+  },
+  "b:21581": {
+    "en": "The sign shown indicates an unregulated pedestrian crossing.",
+    "pa": "Dikhaya gaya sign ik unregulated zebra crossing (attraversamento pedonale) dassda aa",
+    "ur": "دکھایا گیا نشان ایک ایسی زیبرا کراسنگ (attraversamento pedonale) کی نشاندہی کرتا ہے جس پر کوئی اصول یا ٹریفک لائٹ نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसी ज़ेब्रा क्रॉसिंग (attraversamento pedonale) की ओर इशारा करता है जो रेगुलेटेड नहीं है।"
+  },
+  "b:21582": {
+    "en": "Outside of built-up areas, the sign shown is placed after the danger sign PEDESTRIAN CROSSING.",
+    "pa": "Shehri ilaqa ton bahar jo sign dikhaya gaya aa, oh ATTRAVERSAMENTO PEDONALE (zebra crossing) de khatre de sign ton baad aaunda aa",
+    "ur": "آبادی کے علاقوں (centri abitati) سے باہر، دکھایا گیا نشان PEDESTRIAN CROSSING کے خطرے والے نشان کے بعد آتا ہے۔",
+    "hi": "आबादी वाले क्षेत्र (centri abitati) के बाहर, दिखाया गया चिह्न PEDESTRIAN CROSSING के खतरे वाले निशान के बाद आता है।"
+  },
+  "b:21583": {
+    "en": "The sign shown is located exactly at the pedestrian crossing stripes.",
+    "pa": "Dikhaya gaya sign seedha zebra crossing diyan lines de bilkul upar aa",
+    "ur": "دکھایا گیا نشان بالکل زیبرا کراسنگ (attraversamento pedonale) کی پٹیوں کے پاس ہے۔",
+    "hi": "दिखाया गया चिह्न ठीक ज़ेब्रा क्रॉसिंग (attraversamento pedonale) की पट्टियों के पास है।"
+  },
+  "b:21584": {
+    "en": "The sign shown forces drivers to stop when pedestrians are crossing at the pedestrian crossings.",
+    "pa": "Dassya hoya sign driver nu rukkan layi majboor karda aa jadon paidal chalan wale zebra crossing (attraversamenti pedonali) ton guzarde ne",
+    "ur": "دکھایا گیا نشان ڈرائیورز (conducenti) کو مجبور کرتا ہے کہ وہ رک جائیں جب پیدل چلنے والے (pedoni) زیبرا کراسنگ (attraversamento pedonale) سے گزر رہے ہوں۔",
+    "hi": "दिखाया गया चिह्न चालकों (conducenti) को रुकने के लिए मजबूर करता है जब पैदल यात्री (pedoni) ज़ेब्रा क्रॉसिंग (attraversamento pedonale) से गुजर रहे हों।"
+  },
+  "b:21585": {
+    "en": "The sign shown indicates an underpass.",
+    "pa": "Dassya hoya sign ikk sottopassaggio (underpass) dassda aa",
+    "ur": "دکھایا گیا نشان ایک انڈر پاس (sottopassaggio) کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक अंडरपास (sottopassaggio) की ओर इशारा करता है।"
+  },
+  "b:21586": {
+    "en": "The sign shown is placed 150 metres before a pedestrian crossing.",
+    "pa": "Dikhaya gaya sign zebra crossing ton 150 metre pehlan laya gaya aa",
+    "ur": "دکھایا گیا نشان زیبرا کراسنگ (attraversamento pedonale) سے 150 میٹر پہلے لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न ज़ेब्रा क्रॉसिंग (attraversamento pedonale) से 150 मीटर पहले लगा है।"
+  },
+  "b:21587": {
+    "en": "The sign shown, if it is green, is placed on a motorway.",
+    "pa": "Je dikhaya gaya sign (segnale) hare rang da aa, te eh motorway (autostrada) te laya gaya aa",
+    "ur": "اگر دکھایا گیا نشان سبز رنگ کا ہے، تو یہ موٹروے پر لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न, अगर वह हरे रंग का है, तो मोटरवे पर लगा हुआ है।"
+  },
+  "b:21588": {
+    "en": "The sign shown gives advance warning of a primary school.",
+    "pa": "Dassya hoya sign pehlan ton khabardar karda aa ke agge primary school aa",
+    "ur": "دکھایا گیا نشان ایک پرائمری اسکول کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक प्राइमरी स्कूल के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21589": {
+    "en": "The sign shown allows overtaking a vehicle that has stopped to give way to pedestrians.",
+    "pa": "Dassya hoya sign us gaddi nu overtake karan di ijazat denda aa jo paidal chalan waleyan nu pehal den layi ruki hoyi aa",
+    "ur": "دکھایا گیا نشان اس گاڑی کو اوورٹیک کرنے کی اجازت دیتا ہے جو پیدل چلنے والوں کو راستہ دینے کے لیے رکی ہوئی ہے۔",
+    "hi": "दिखाया गया चिह्न उस गाड़ी को ओवरटेक करने की अनुमति देता है जो पैदल यात्रियों को रास्ता देने के लिए रुकी हुई है।"
+  },
+  "b:21590": {
+    "en": "The sign shown, if placed on the edge of the pavement, indicates a short stop (fermata) for a school bus.",
+    "pa": "Eh sign, je footpath de kinare te laya jave, te school bus de thori der rukna (fermata) nu dikhaunda aa",
+    "ur": "دکھایا گیا نشان، اگر فٹ پاتھ (marciapiede) کے کنارے پر لگایا جائے، تو اسکول بس کے تھوڑی دیر رکنے (fermata) کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न, अगर फुटपाथ (marciapiede) के किनारे पर लगाया जाए, तो स्कूल बस के थोड़ी देर रुकने (fermata) का संकेत देता है।"
+  },
+  "b:21591": {
+    "en": "The sign shown, if placed on the outside of a bus, signals that it is carrying schoolchildren.",
+    "pa": "Eh sign, je bus de bahar laya jave, te eh dassda aa ke bus school de bacheyan nu le ke ja rahi aa",
+    "ur": "دکھایا گیا نشان، اگر بس کے باہر لگایا جائے، تو یہ بتاتا ہے کہ اس میں اسکول کے بچے سوار ہیں۔",
+    "hi": "दिखाया गया चिह्न, अगर बस के बाहर लगाया जाए, तो यह संकेत देता है कि इसमें स्कूल के बच्चे सवार हैं।"
+  },
+  "b:21592": {
+    "en": "The sign shown can indicate a short stop (fermata) for a school bus.",
+    "pa": "Eh sign school bus di thori der rukna (fermata) layi ho sakda aa",
+    "ur": "دکھایا گیا نشان اسکول بس کے تھوڑی دیر رکنے (fermata) کی نشاندہی کر سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न स्कूल बस के थोड़ी देर रुकने (fermata) का संकेत दे सकता है।"
+  },
+  "b:21593": {
+    "en": "The sign shown invites you to pay attention to children who may suddenly cross the road.",
+    "pa": "Ditta hoya sign bachiyan vall dhyan den layi kehnda aa, jo achanak sadak cross kar sakde ne",
+    "ur": "دکھایا گیا نشان بچوں پر توجہ دینے کی ہدایت کرتا ہے جو اچانک سڑک پار کر سکتے ہیں۔",
+    "hi": "दिखाया गया चिह्न बच्चों पर ध्यान देने के लिए कहता है जो अचानक सड़क पार कर सकते हैं।"
+  },
+  "b:21594": {
+    "en": "The sign shown invites you to pay attention because there may be children who have got off the school bus and may suddenly cross the road.",
+    "pa": "Dassya gaya sign dhyan den layi kehnda aa kyunke school bus ton utre hoye bache ho sakde ne jo achanak sadak cross kar sakde ne",
+    "ur": "دکھایا گیا نشان توجہ دینے کی ہدایت کرتا ہے کیونکہ اسکول بس سے اترے ہوئے بچے اچانک سڑک پار کر سکتے ہیں۔",
+    "hi": "दिखाया गया चिह्न ध्यान देने के लिए कहता है क्योंकि स्कूल बस से उतरे हुए बच्चे अचानक सड़क पार कर सकते हैं।"
+  },
+  "b:21595": {
+    "en": "The sign shown forbids the passage (transito) of unaccompanied children.",
+    "pa": "Is sign da matlab hai ke bina kise de naal bachiyan da langhna mana aa",
+    "ur": "دکھایا گیا نشان اکیلے بچوں کے گزرنے (transito) سے منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बिना किसी साथी के बच्चों के गुज़रने (transito) पर रोक लगाता है।"
+  },
+  "b:21596": {
+    "en": "The sign shown indicates the presence of public gardens.",
+    "pa": "Dassya hoya sign public gardens di maujoodgi dassda aa",
+    "ur": "دکھایا گیا نشان پبلک گارڈن (public gardens) کی موجودگی کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पब्लिक गार्डन (public gardens) की मौजूदगी को दर्शाता है।"
+  },
+  "b:21597": {
+    "en": "The sign shown indicates that you must give way to children crossing.",
+    "pa": "Dassya hoya sign eh dassda aa ke rasta paar karan wale bacheyan nu zaroori taur te pehal deni chahidi aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ راستہ دینا (dare precedenza) لازمی ہے ان بچوں کو جو سڑک پار کر رہے ہیں۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि रास्ता देना (dare precedenza) ज़रूरी है उन बच्चों को जो सड़क पार कर रहे हैं।"
+  },
+  "b:21598": {
+    "en": "The sign shown indicates the presence of a device to be used in case of a request for road assistance.",
+    "pa": "Dikhaya gaya sign eh dasda aa ke road assistance (soccorso stradale) mangne de case vich istemal karan layi koi device (dispositivo) othe maujood aa",
+    "ur": "دکھایا گیا نشان اس بات کی نشاندہی کرتا ہے کہ یہاں ایک ایسا آلہ موجود ہے جسے سڑک پر مدد مانگنے کے لیے استعمال کیا جا سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि यहाँ एक ऐसा उपकरण मौजूद है जिसे सड़क पर मदद मांगने के लिए इस्तेमाल किया जा सकता है।"
+  },
+  "b:21599": {
+    "en": "The sign shown is placed on a device for calling road assistance.",
+    "pa": "Dikhaya gaya sign road assistance layi call karan wale device te laya gaya aa",
+    "ur": "دکھایا گیا نشان سڑک پر مدد کے لیے کال کرنے والے آلے پر لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क पर मदद के लिए कॉल करने वाले उपकरण पर लगा हुआ है।"
+  },
+  "b:21600": {
+    "en": "The sign shown indicates the presence of an apparatus for calling road assistance.",
+    "pa": "Dassya gaya sign eh dassda aa ke road assistance (soccorso stradale) bulon layi ik machine/apparatus maujood aa",
+    "ur": "دکھایا گیا نشان سڑک پر مدد بلانے کے لیے ایک مشین کی موجودگی کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क पर मदद बुलाने के लिए एक मशीन की मौजूदगी बताता है।"
+  },
+  "b:21601": {
+    "en": "The sign shown indicates a hospital zone.",
+    "pa": "Dikhaya gaya sign hospital zone dassda aa",
+    "ur": "دکھایا گیا نشان ہسپتال کے علاقے کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न अस्पताल के इलाके (hospital zone) को बताता है।"
+  },
+  "b:21602": {
+    "en": "The sign shown indicates the presence of a public telephone.",
+    "pa": "Dassya gaya sign public telephone di maujoodgi dassda aa",
+    "ur": "دکھایا گیا نشان ایک پبلک فون کی موجودگی کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक पब्लिक फोन की मौजूदगी बताता है।"
+  },
+  "b:21603": {
+    "en": "The sign shown indicates a parking area for ambulances.",
+    "pa": "Dassya hoya sign ambulances layi parking area dassda aa",
+    "ur": "دکھایا گیا نشان ایمبولینس کے لیے پارکنگ (sosta) ایریا کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एम्बुलेंस के लिए पार्किंग (sosta) एरिया बताता है।"
+  },
+  "b:21604": {
+    "en": "The sign shown gives advance warning of a state secondary school.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ikk sarkari secondary school de baare vich",
+    "ur": "دکھایا گیا نشان ایک سرکاری سیکنڈری اسکول کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक सरकारी सेकेंडरी स्कूल के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21605": {
+    "en": "The sign shown is placed at the beginning of a dead-end road for vehicles.",
+    "pa": "Dikhaya gaya sign gaddiyan layi dead-end sadak de shuru vich laya gaya aa",
+    "ur": "دکھایا گیا نشان گاڑیوں کے لیے ایک ایسی سڑک کے شروع میں لگا ہوا ہے جس کا کوئی راستہ نہیں نکلتا۔",
+    "hi": "दिखाया गया चिह्न गाड़ियों के लिए एक ऐसी सड़क की शुरुआत में लगा है जिसका कोई रास्ता नहीं निकलता।"
+  },
+  "b:21606": {
+    "en": "The sign shown also applies to motorcycles.",
+    "pa": "Ditta hoyi sign motorcycle layi vi hai",
+    "ur": "دکھایا گیا نشان موٹر سائیکل (motocicli) کے لیے بھی ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) मोटरसाइकिल के लिए भी है।"
+  },
+  "b:21607": {
+    "en": "The sign shown indicates a dead-end road for vehicles.",
+    "pa": "Dassya hoya sign vehicles layi band sadak (senza sbocco) dassda aa",
+    "ur": "دکھایا گیا نشان گاڑیوں کے لیے بند سڑک (dead-end) کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ियों के लिए बंद सड़क (dead-end) की जानकारी देता है।"
+  },
+  "b:21608": {
+    "en": "The sign shown forbids parking.",
+    "pa": "Dassya hoya sign parking te mana karda aa",
+    "ur": "دکھایا گیا نشان پارکنگ (sosta) کرنے سے منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पार्किंग (sosta) करने से मना करता है।"
+  },
+  "b:21609": {
+    "en": "The sign shown gives advance warning of a \"T\"-shaped intersection.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke agge \"T\" shape da chowk aa",
+    "ur": "دکھایا گیا نشان \"T\" شکل کے چوراہے (incrocio) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया निशान \"T\" आकार के चौराहे (incrocio) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21610": {
+    "en": "The sign shown is placed near a tobacco shop.",
+    "pa": "Dikhaya gaya sign ikk tabaccheria (tobacco shop) de kol laya gaya aa",
+    "ur": "دکھایا گیا نشان ایک تمباکو فروش کی دکان کے قریب لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न एक तंबाकू की दुकान के पास लगा है।"
+  },
+  "b:21611": {
+    "en": "The sign shown indicates roadworks in progress",
+    "pa": "Dassya hoya sign dassda aa ke kamm chal rahe ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ کام جاری ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि काम चल रहा है"
+  },
+  "b:21612": {
+    "en": "The sign shown forbids a U-turn",
+    "pa": "Dassya hoya sign U-turn (inversione di marcia) mana karda aa",
+    "ur": "دکھایا گیا نشان یو ٹرن (inversione di marcia) کرنے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न यू-टर्न (inversione di marcia) करने से मना करता है"
+  },
+  "b:21613": {
+    "en": "The sign shown also forbids pedestrians (pedoni) from entering",
+    "pa": "Dassya hoya sign paidal chalan waleya nu vi andar jaan ton mana karda aa",
+    "ur": "دکھایا گیا نشان پیدل چلنے والوں (pedoni) کے داخل ہونے سے بھی منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न पैदल यात्रियों (pedoni) के अंदर आने से भी मना करता है"
+  },
+  "b:21614": {
+    "en": "The sign shown gives advance warning that the road on the right is a dead end",
+    "pa": "Is sign ton pehlan ton khabardar karda aa ke sajje wali sadak vehicles layi band aa",
+    "ur": "دکھایا گیا نشان پہلے سے خبردار کرتا ہے کہ دائیں طرف والی سڑک بند ہے",
+    "hi": "दिखाया गया चिह्न पहले से चेतावनी देता है कि दाईं ओर वाली सड़क बंद है"
+  },
+  "b:21615": {
+    "en": "The sign shown allows turning right",
+    "pa": "Dikhaya gaya sign sajje mudan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان دائیں مڑنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने की अनुमति देता है"
+  },
+  "b:21616": {
+    "en": "The sign shown allows going straight ahead",
+    "pa": "Dikhaya gaya sign sidha agge jaan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان سیدھا جانے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न सीधा जाने की अनुमति देता है"
+  },
+  "b:21617": {
+    "en": "The sign shown also applies to motorcycles.",
+    "pa": "Ditta hoyi sign motorcycle layi vi hai",
+    "ur": "دکھایا گیا نشان موٹر سائیکل (motocicli) کے لیے بھی ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) मोटरसाइकिल के लिए भी है।"
+  },
+  "b:21618": {
+    "en": "The sign (segnale) shown is part of the indication signs (segnali di indicazione).",
+    "pa": "Dikhaya gaya sign (segnale) indication signs (segnali di indicazione) da hissa aa",
+    "ur": "دکھایا گیا نشان (segnale) اشارے والے نشانات (segnali di indicazione) کا حصہ ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) दिशा बताने वाले चिह्नों (segnali di indicazione) का हिस्सा है।"
+  },
+  "b:21619": {
+    "en": "The sign shown forbids the U-turn manoeuvre",
+    "pa": "Dassya hoya sign U-turn karan ton mana karda aa",
+    "ur": "دکھایا گیا نشان یو ٹرن (inversione di marcia) کرنے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न यू-टर्न (inversione di marcia) करने से मना करता है"
+  },
+  "b:21620": {
+    "en": "The sign shown forbids turning right",
+    "pa": "Dikhaya gaya sign sajje mudna mana karda aa",
+    "ur": "دکھایا گیا نشان دائیں مڑنے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने से मना करता है"
+  },
+  "b:21621": {
+    "en": "The sign shown indicates a parking (sosta) lay-by on the right",
+    "pa": "Eh sign dikhaunda aa ke sajje passe sadak kinare rukan di jagah (sosta) aa",
+    "ur": "دکھایا گیا نشان دائیں طرف پارکنگ (sosta) کے لیے سڑک کنارے رکنے کی جگہ (piazzola) کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर पार्किंग (sosta) के लिए सड़क किनारे रुकने की जगह (piazzola) बताता है"
+  },
+  "b:21622": {
+    "en": "The sign shown gives advance warning of a parking area on the right",
+    "pa": "Dikhaya gaya sign sajje passe parking area di pehlan ton khabardar karda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف پارکنگ ایریا کے بارے میں پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर पार्किंग एरिया के बारे में पहले से चेतावनी देता है"
+  },
+  "b:21623": {
+    "en": "The sign shown also applies to pedestrians",
+    "pa": "Dikhaya gaya sign paidal chalan waleya layi vi valid aa",
+    "ur": "دکھایا گیا نشان پیدل چلنے والوں کے لیے بھی ہے",
+    "hi": "दिखाया गया चिह्न पैदल यात्रियों के लिए भी है"
+  },
+  "b:21624": {
+    "en": "The sign shown indicates the speed that is advised not to exceed in optimal traffic conditions",
+    "pa": "Dassya hoya sign oh speed dassda aa jisnu traffic di vadiya halat vich na paar karan di salah ditti jandi aa",
+    "ur": "دکھایا گیا نشان اس رفتار کو بتاتا ہے جس سے ٹریفک کے بہترین حالات میں اوپر نہ جانے کا مشورہ دیا جاتا ہے",
+    "hi": "दिखाया गया चिह्न उस स्पीड को बताता है जिससे ट्रैफिक के अच्छे हालातों में ऊपर न जाने की सलाह दी जाती है"
+  },
+  "b:21625": {
+    "en": "The sign shown allows travelling at 50 km/h",
+    "pa": "Dassya gaya sign 50 km/h te chalan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان 50 km/h کی رفتار سے چلنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न 50 km/h की स्पीड से चलने की अनुमति देता है"
+  },
+  "b:21626": {
+    "en": "The sign shown can be combined with a panel that indicates the length of the road section where it is advised not to exceed the indicated speed",
+    "pa": "Dassya gaya sign ikk panel naal jorrya ja sakda aa jo us sadak de hisse di lambayi dassda aa jithe eh salah ditti jandi aa ke dassi gayi speed ton zyada na jao",
+    "ur": "دکھایا گیا نشان ایک ایسے پینل کے ساتھ لگایا جا سکتا ہے جو سڑک کے اس حصے کی لمبائی بتاتا ہے جہاں اس بتائی گئی رفتار سے اوپر نہ جانے کا مشورہ دیا جاتا ہے",
+    "hi": "दिखाया गया चिह्न एक ऐसे पैनल के साथ लगाया जा सकता है जो सड़क के उस हिस्से की लंबाई बताता है जहाँ दी गई स्पीड से ऊपर न जाने की सलाह दी जाती है"
+  },
+  "b:21627": {
+    "en": "The sign shown, if crossed by a red stripe, indicates the end of its validity",
+    "pa": "Je dikhaya gaya sign je laal patti naal cross kita gaya hove, te eh us di validity khatam hon da ishara aa",
+    "ur": "دکھایا گیا نشان، اگر اس پر سرخ لکیر کھینچی ہو، تو اس کے لاگو ہونے کے خاتمے کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न, अगर उस पर लाल पट्टी खींची हो, तो इसके लागू होने के खत्म होने को दर्शाता है"
+  },
+  "b:21628": {
+    "en": "The sign shown allows, on extraurbane (outside built-up areas) roads, travelling at 70 km/h",
+    "pa": "Is sign naal, shehar ton bahar waliyan sadkan te, 70 km/h di speed naal challeya ja sakda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر (extraurbane) سڑکوں پر 70 km/h کی رفتار سے چلنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न शहर से बाहर (extraurbane) सड़कों पर 70 km/h की स्पीड से चलने की अनुमति देता है"
+  },
+  "b:21629": {
+    "en": "The sign shown forbids passage (transito) to vehicles that exceed a full load of 60 tons",
+    "pa": "Eh sign unna vehicles nu langhne ton mana karda aa jo 60 ton ton zyada load (pūri load) naal ne",
+    "ur": "دکھایا گیا نشان ان گاڑیوں کے گزرنے (transito) پر پابندی لگاتا ہے جن کا پورا وزن 60 ٹن سے زیادہ ہو",
+    "hi": "दिखाया गया चिह्न उन गाड़ियों के गुज़रने (transito) पर रोक लगाता है जिनका पूरा वजन 60 टन से ज़्यादा हो"
+  },
+  "b:21630": {
+    "en": "The sign shown indicates a minimum speed limit",
+    "pa": "Dikhaya gaya sign speed di minimum limit dassda aa",
+    "ur": "دکھایا گیا نشان کم از کم رفتار کی حد بتاتا ہے",
+    "hi": "दिखाया गया चिह्न कम से कम स्पीड की सीमा बताता है"
+  },
+  "b:21631": {
+    "en": "The sign shown forbids exceeding the indicated speed",
+    "pa": "Dassya hoya sign dassi gayi speed ton zyada speed naal chalan ton mana karda aa",
+    "ur": "دکھایا گیا نشان بتائی گئی رفتار سے زیادہ تیز چلنے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न बताई गई स्पीड से तेज़ चलने से मना करता है"
+  },
+  "b:21632": {
+    "en": "The sign shown indicates the safe following distance to keep from the vehicle in front.",
+    "pa": "Dassya hoya sign agge wali gaddi ton safe faasla rakhan bare dassda aa",
+    "ur": "دکھایا گیا نشان آگے والے گاڑی سے رکھنے والا محفوظ فاصلہ (distanza di sicurezza) بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न आगे वाली गाड़ी से रखने वाली सुरक्षित दूरी (distanza di sicurezza) बताता है।"
+  },
+  "b:21633": {
+    "en": "The sign shown indicates that it is not possible to travel at a speed lower than the one indicated",
+    "pa": "Dassya gaya sign eh dassda aa ke dikhayi gayi speed ton ghatt speed te chalna mumkin nahi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بتائی گئی رفتار سے کم رفتار پر گاڑی چلانا ممکن نہیں ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि बताई गई स्पीड से कम स्पीड पर गाड़ी चलाना मुमकिन नहीं है"
+  },
+  "b:21634": {
+    "en": "The sign shown indicates the kilometres already travelled from the starting point of the road",
+    "pa": "Dassya gaya sign eh dassda aa ke sadak de shuruati point ton kinne kilometer pehlan hi tay kar liye ne",
+    "ur": "دکھایا گیا نشان سڑک کے شروع ہونے والے پوائنٹ سے طے کیے گئے کلومیٹر بتاتا ہے",
+    "hi": "दिखाया गया चिह्न सड़क के शुरू होने वाले पॉइंट से तय किए गए किलोमीटर बताता है"
+  },
+  "b:21635": {
+    "en": "The sign shown indicates a road reserved only for the traffic of motor vehicles.",
+    "pa": "Dikhaya gaya sign dassda aa ke eh sadak sirf motor vehicles de traffic layi reserved aa",
+    "ur": "دکھایا گیا نشان ایسی سڑک کی نشاندہی کرتا ہے جو صرف موٹر گاڑیوں کے ٹریفک کے لیے مخصوص ہے۔",
+    "hi": "दिखाया गया चिह्न ऐसी सड़क बताता है जो सिर्फ मोटर वाहनों के ट्रैफ़िक के लिए है।"
+  },
+  "b:21636": {
+    "en": "The sign shown forbids the passage of bicycles.",
+    "pa": "Dassya hoya sign bicycles nu langhne ton mana karda aa",
+    "ur": "دکھایا گیا نشان سائیکلوں کا گزرنا منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न साइकिलों का गुज़रना मना करता है।"
+  },
+  "b:21637": {
+    "en": "The sign shown is placed at the beginning of a road reserved for the traffic of motor vehicles.",
+    "pa": "Dikhaya gaya sign us sadak de shuru vich laya janda aa jo sirf motor vehicles de traffic layi reserved aa",
+    "ur": "دکھایا گیا نشان ایسی سڑک کے شروع میں لگایا جاتا ہے جو موٹر گاڑیوں کے ٹریفک کے لیے مخصوص ہو۔",
+    "hi": "दिखाया गया चिह्न ऐसी सड़क की शुरुआत में लगाया जाता है जो मोटर वाहनों के ट्रैफ़िक के लिए है।"
+  },
+  "b:21638": {
+    "en": "The sign shown forbids the passage of vehicles without a motor.",
+    "pa": "Eh sign bina engine waliyan gaddiyan de langhne te mana karda aa",
+    "ur": "دکھایا گیا نشان بغیر انجن والی گاڑیوں کا گزرنا منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बिना मोटर वाले वाहनों का गुज़रना मना करता है।"
+  },
+  "b:21639": {
+    "en": "The sign shown allows the passage of buses.",
+    "pa": "Dikhaya gaya sign busan nu langhne di ijazat denda aa",
+    "ur": "دکھایا گیا نشان بسوں کو گزرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न बसों को गुज़रने की अनुमति देता है।"
+  },
+  "b:21640": {
+    "en": "The sign shown, if crossed by a red stripe, indicates the end of its validity",
+    "pa": "Je dikhaya gaya sign je laal patti naal cross kita gaya hove, te eh us di validity khatam hon da ishara aa",
+    "ur": "دکھایا گیا نشان، اگر اس پر سرخ لکیر کھینچی ہو، تو اس کے لاگو ہونے کے خاتمے کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न, अगर उस पर लाल पट्टी खींची हो, तो इसके लागू होने के खत्म होने को दर्शाता है"
+  },
+  "b:21641": {
+    "en": "The sign shown indicates a road reserved only for taxis.",
+    "pa": "Dassya hoya sign eh dassda aa ke eh sadak sirf taxi layi reserved aa",
+    "ur": "دکھایا گیا نشان ایسی سڑک کی نشاندہی کرتا ہے جو صرف ٹیکسیوں کے لیے مخصوص ہو۔",
+    "hi": "दिखाया गया चिह्न ऐसी सड़क बताता है जो सिर्फ टैक्सियों के लिए है।"
+  },
+  "b:21642": {
+    "en": "The sign shown indicates a parking area for cars only.",
+    "pa": "Dassya hoya sign sirf car (autovetture) layi parking dassda aa",
+    "ur": "دکھایا گیا نشان صرف کاروں (autovetture) کے لیے پارکنگ کی جگہ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न सिर्फ कारों (autovetture) के लिए पार्किंग की जगह बताता है।"
+  },
+  "b:21643": {
+    "en": "The sign shown allows a bicycle to travel on that road.",
+    "pa": "Dassya hoya sign cycle nu os sadak te chalan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان ایک سائیکل کو اس سڑک پر گزرنے (transito) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक साइकिल को उस सड़क पर चलने की अनुमति देता है।"
+  },
+  "b:21644": {
+    "en": "The sign shown forbids the passage of a lorry.",
+    "pa": "Is sign te truck da langhna mana aa",
+    "ur": "دکھایا گیا نشان ایک ٹرک (autocarro) کے گزرنے (transito) پر پابندی لگاتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक ट्रक (autocarro) के गुज़रने (transito) पर रोक लगाता है।"
+  },
+  "b:21645": {
+    "en": "The sign shown is placed at the beginning of a tunnel.",
+    "pa": "Dikhaya gaya sign surang (galleria) de shuru vich laya gaya aa",
+    "ur": "دکھایا گیا نشان ایک سرنگ (galleria) کے شروع میں لگا ہوا ہے۔",
+    "hi": "दिखाया गया निशान एक सुरंग (galleria) की शुरुआत में लगा है।"
+  },
+  "b:21646": {
+    "en": "The sign shown gives advance warning of a motorway tunnel.",
+    "pa": "Dikhaya gaya sign pehlan ton motorway tunnel (galleria) bare khabardar karda aa",
+    "ur": "دکھایا گیا نشان ایک موٹروے سرنگ (galleria) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया निशान एक मोटरवे सुरंग (galleria) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21647": {
+    "en": "The sign shown reminds to turn off the engine in case of a long stop in a tunnel.",
+    "pa": "Dikhaya gaya sign yaad dilaunda aa ke tunnel (galleria) vich zyada der rukna peye te engine band kar dena chahida aa",
+    "ur": "دکھایا گیا نشان یاد دلاتا ہے کہ اگر سرنگ (galleria) میں زیادہ دیر رکنا (arresto) پڑے تو انجن بند کر دیں۔",
+    "hi": "दिखाया गया निशान याद दिलाता है कि अगर सुरंग (galleria) में लंबे समय तक रुकना (arresto) पड़े, तो इंजन बंद कर दें।"
+  },
+  "b:21648": {
+    "en": "The sign shown reminds not to park and not to stop in a tunnel, unless signs say otherwise.",
+    "pa": "Ditta hoya sign yaad dilaunda aa ke tunnel (galleria) vich na parking karo te na hi ruko, je koi hor sign na hove",
+    "ur": "دکھایا گیا نشان یاد دلاتا ہے کہ سرنگ (galleria) میں پارکنگ نہ کریں اور نہ ہی رکیں (arresto)، اگر کوئی اور سائن (salvo diversa segnalazione) نہ ہو۔",
+    "hi": "दिखाया गया निशान याद दिलाता है कि सुरंग (galleria) में पार्किंग न करें और न ही रुकें (arresto), अगर कोई और साइन (salvo diversa segnalazione) न हो।"
+  },
+  "b:21649": {
+    "en": "The sign shown invites you to hold the steering wheel firmly to face possible wind gusts at the exit of the tunnel.",
+    "pa": "Ditta hoyi sign eh kehndi aa ke surang (galleria) ton bahar nikalde waqt hawa de jhonke (colpi di vento) da samna karan layi steering nu mazbooti naal fad ke rakho",
+    "ur": "دکھایا گیا نشان یہ کہتا ہے کہ سرنگ (galleria) سے نکلتے وقت ہوا کے جھونکوں کا مقابلہ کرنے کے لیے اسٹیئرنگ کو مضبوطی سے پکڑیں۔",
+    "hi": "दिखाया गया निशान बताता है कि सुरंग (galleria) से बाहर निकलते समय हवा के झोंकों का सामना करने के लिए स्टीयरिंग को मजबूती से पकड़ें।"
+  },
+  "b:21650": {
+    "en": "The sign (segnale) shown indicates a closed road.",
+    "pa": "Dikhaya gaya sign (segnale) band sadak dassda aa",
+    "ur": "دکھایا گیا نشان (segnale) بند سڑک کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) बंद सड़क बताता है।"
+  },
+  "b:21651": {
+    "en": "The sign shown indicates roadworks in progress",
+    "pa": "Dassya hoya sign dassda aa ke kamm chal rahe ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ کام جاری ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि काम चल रहा है"
+  },
+  "b:21652": {
+    "en": "The sign shown indicates a tunnel that is not lit.",
+    "pa": "Dassya hoya sign ikk aisi galleria (surang) dassda aa jis vich roshni nahi aa",
+    "ur": "دکھایا گیا نشان ایک ایسی سرنگ (galleria) کی نشاندہی کرتا ہے جس میں روشنی نہیں ہے۔",
+    "hi": "दिखाया गया निशान एक ऐसी सुरंग (galleria) की तरफ इशारा करता है जिसमें रोशनी नहीं है।"
+  },
+  "b:21653": {
+    "en": "The sign shown forbids passage to vehicles taller than 3.5 metres.",
+    "pa": "Dassya hoya sign unna vehicles da langhna mana karda aa jinna di height 3.5 metre ton zyada aa",
+    "ur": "دکھایا گیا نشان 3.5 میٹر سے زیادہ اونچائی والے گاڑیوں کے گزرنا (transito) پر پابندی لگاتا ہے۔",
+    "hi": "दिखाया गया चिह्न 3.5 मीटर से ज़्यादा ऊँचाई वाली गाड़ियों के गुज़रना (transito) पर रोक लगाता है।"
+  },
+  "b:21654": {
+    "en": "The sign shown indicates the start of a bridge.",
+    "pa": "Dassya hoya sign bridge (pul) di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان پل کے شروع ہونے کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पुल के शुरू होने का संकेत देता है।"
+  },
+  "b:21655": {
+    "en": "The sign shown forbids overtaking (sorpasso).",
+    "pa": "Dassya hoya sign overtake karna mana karda aa",
+    "ur": "دکھایا گیا نشان اوورٹیک کرنا (sorpasso) منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न ओवरटेक करना (sorpasso) मना करता है।"
+  },
+  "b:21656": {
+    "en": "The sign shown can be found at the beginning of a bridge, a viaduct or a flyover.",
+    "pa": "Eh sign bridge, viaduct ya flyover de shuru vich mil sakda aa",
+    "ur": "دکھایا گیا نشان کسی پل، ویاڈکٹ یا فلائی اوور کے شروع میں مل سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न किसी पुल, वियाडक्ट या फ्लाईओवर की शुरुआत में मिल सकता है।"
+  },
+  "b:21657": {
+    "en": "The sign shown can be combined with a panel that indicates the length of the flyover.",
+    "pa": "Dikhaya gaya sign ikk aise panel naal laya ja sakda aa jo flyover di lambai dassda hove",
+    "ur": "دکھایا گیا نشان ایک ایسے پینل کے ساتھ لگایا جا سکتا ہے جو فلائی اوور کی لمبائی بتاتا ہو۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे पैनल के साथ लगाया जा सकता है जो फ्लाईओवर की लंबाई बताता हो।"
+  },
+  "b:21658": {
+    "en": "The sign shown tells you to pay particular attention in case of strong wind.",
+    "pa": "Dassya hoya sign tez hawa de case vich khaas dhyan den layi kehnda aa",
+    "ur": "دکھایا گیا نشان تیز ہوا کی صورت میں خاص توجہ دینے کا کہتا ہے۔",
+    "hi": "दिखाया गया चिह्न तेज़ हवा की स्थिति में खास ध्यान देने के लिए कहता है।"
+  },
+  "b:21659": {
+    "en": "The sign shown tells you to hold the steering wheel firmly to deal with any side wind.",
+    "pa": "Dikhaya gaya sign kehnda aa ke steering nu mazbooti naal fad ke rakho taake side ton aun wali hawa de jhatkeyan da samna kita ja sake",
+    "ur": "دکھایا گیا نشان کہتا ہے کہ سائیڈ سے آنے والی ہوا کے جھٹکوں سے نمٹنے کے لیے اسٹیئرنگ کو مضبوطی سے پکڑ کر رکھیں۔",
+    "hi": "दिखाया गया चिह्न कहता है कि बगल से आने वाली हवा के झटकों से निपटने के लिए स्टीयरिंग को मजबूती से पकड़ कर रखें।"
+  },
+  "b:21660": {
+    "en": "The sign shown forbids overtaking between motor vehicles.",
+    "pa": "Dassya gaya sign gaddiyan de vichkar overtake karan ton mana karda aa",
+    "ur": "دکھایا گیا نشان موٹر گاڑیوں کے درمیان اوورٹیک کرنے سے منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटर गाड़ियों के बीच ओवरटेक करने से मना करता है।"
+  },
+  "b:21661": {
+    "en": "The sign shown indicates the beginning of a tunnel.",
+    "pa": "Dassya hoya sign surang (galleria) de shuru hon da ishara karda aa",
+    "ur": "دکھایا گیا نشان سرنگ کے شروع ہونے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सुरंग की शुरुआत का संकेत देता है।"
+  },
+  "b:21662": {
+    "en": "The sign shown indicates that you are about to pass under a bridge.",
+    "pa": "Dassya hoya sign eh dassda aa ke tusi jald hi ik bridge (ponte) de thalleon langan wale ho",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ آپ ایک پل کے نیچے سے گزرنے والے ہیں۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि आप एक पुल के नीचे से गुजरने वाले हैं।"
+  },
+  "b:21663": {
+    "en": "The sign shown indicates a cycle crossing.",
+    "pa": "Dassya hoya sign cycle crossing (attraversamento ciclabile) dassda aa",
+    "ur": "دکھایا گیا نشان سائیکل والے کراسنگ کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न साइकिल क्रॉसिंग को दर्शाता है।"
+  },
+  "b:21664": {
+    "en": "The sign shown is placed at the cycle crossing stripes.",
+    "pa": "Dikhaya gaya sign cycle crossing diyan stripes de bilkul kol laya gaya aa",
+    "ur": "دکھایا گیا نشان سائیکل کراسنگ کی پٹیوں کے پاس لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न साइकिल क्रॉसिंग की पट्टियों (stripes) के पास लगा है।"
+  },
+  "b:21665": {
+    "en": "The sign shown indicates that you must give way to cyclists crossing on the stripes.",
+    "pa": "Is sign da matlab ae ke jo cyclists strisce (stripes) ton cross kar rahe ne, ohna nu pehal deni chahidi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ پٹیوں پر سے گزرنے والے سائیکل سواروں کو راستہ دینا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि पट्टियों (stripes) से पार करने वाले साइकिल चलाने वालों को रास्ता देना ज़रूरी है।"
+  },
+  "b:21666": {
+    "en": "The sign shown is combined with the cycle crossing stripes.",
+    "pa": "Dassya gaya sign cycle crossing diyan stripes naal milaya hoya aa",
+    "ur": "دکھایا گیا نشان سائیکل کراسنگ کی پٹیوں کے ساتھ ملا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न साइकिल क्रॉसिंग की पट्टियों (stripes) के साथ दिया गया है।"
+  },
+  "b:21667": {
+    "en": "The sign shown invites you to use caution because we might find cyclists crossing the carriageway.",
+    "pa": "Dassya gaya sign ehtiyat (prudenza) naal chalan layi kehnda aa kyunke asin aise cyclists mil sakde ne jo carreggiata cross kar rahe hon",
+    "ur": "دکھایا گیا نشان احتیاط برتنے کا کہتا ہے کیونکہ ہمیں کیرج وے (carriageway) پار کرنے والے سائیکل سوار مل سکتے ہیں۔",
+    "hi": "दिखाया गया चिह्न सावधानी बरतने को कहता है क्योंकि हमें कैरिजवे (carriageway) पार करने वाले साइकिल चलाने वाले मिल सकते हैं।"
+  },
+  "b:21668": {
+    "en": "The sign shown forbids the passage of vehicles without a motor.",
+    "pa": "Eh sign bina engine waliyan gaddiyan de langhne te mana karda aa",
+    "ur": "دکھایا گیا نشان بغیر انجن والی گاڑیوں کا گزرنا منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बिना मोटर वाले वाहनों का गुज़रना मना करता है।"
+  },
+  "b:21669": {
+    "en": "The sign shown forbids passage to cyclists.",
+    "pa": "Dikhaya gaya sign ciclist (cycle chalan waleya) nu langhne ton mana karda aa",
+    "ur": "دکھایا گیا نشان سائیکل سواروں کے گزرنے پر پابندی لگاتا ہے۔",
+    "hi": "दिखाया गया चिह्न साइकिल चलाने वालों के गुज़रने (transito) पर रोक लगाता है"
+  },
+  "b:21670": {
+    "en": "The sign shown indicates a cycle lane.",
+    "pa": "Dassya hoya sign cycle da rasta dassda aa",
+    "ur": "دکھایا گیا نشان سائیکل کا راستہ (pista ciclabile) ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न साइकिल का रास्ता (pista ciclabile) बताता है।"
+  },
+  "b:21671": {
+    "en": "The sign shown tells cyclists to turn left.",
+    "pa": "Dassya hoya sign cyclists nu khabbe mudan layi kehnda aa",
+    "ur": "دکھایا گیا نشان سائیکل سواروں کو بائیں مڑنے (svoltare a sinistra) کا کہتا ہے۔",
+    "hi": "दिखाया गया चिह्न साइकिल चलाने वालों को बाईं ओर मुड़ने (svoltare a sinistra) के लिए कहता है।"
+  },
+  "b:21672": {
+    "en": "The sign shown forces cyclists to give way to vehicles.",
+    "pa": "Dikhaya gaya sign cyclists nu vehicles nu pehal den layi majboor karda aa",
+    "ur": "دکھایا گیا نشان سائیکل سواروں کو گاڑیوں کو راستہ دینے (dare la precedenza) پر مجبور کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न साइकिल चलाने वालों को गाड़ियों को रास्ता देने (dare la precedenza) के लिए मजबूर करता है।"
+  },
+  "b:21673": {
+    "en": "The sign shown indicates the route to take to go to the left road.",
+    "pa": "Dassya gaya sign oh rasta dassda aa jo khabbe wali sadak te jaan layi lena ae",
+    "ur": "دکھایا گیا نشان بائیں سڑک پر جانے کے لیے راستہ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर वाली सड़क पर जाने के लिए रास्ता बताता है।"
+  },
+  "b:21674": {
+    "en": "The sign shown indicates that it is not possible to turn left directly.",
+    "pa": "Dikhaya gaya sign dassda aa ke sidha khabbe mudna mumkin nahi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ براہ راست بائیں مڑنا ممکن نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि सीधे बाईं ओर मुड़ना संभव नहीं है।"
+  },
+  "b:21675": {
+    "en": "The sign shown allows going straight ahead",
+    "pa": "Dikhaya gaya sign sidha agge jaan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان سیدھا جانے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न सीधा जाने की अनुमति देता है"
+  },
+  "b:21676": {
+    "en": "The sign shown allows turning right",
+    "pa": "Dikhaya gaya sign sajje mudan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان دائیں مڑنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने की अनुमति देता है"
+  },
+  "b:21677": {
+    "en": "The sign shown is for drivers who intend to take the left road.",
+    "pa": "Dassya hoya sign unna driveran layi aa jo khabbe raste te jana chaunde ne",
+    "ur": "دکھایا گیا نشان ان ڈرائیورز کے لیے ہے جو بائیں سڑک پر جانا چاہتے ہیں۔",
+    "hi": "दिखाया गया चिह्न उन चालकों के लिए है जो बाईं ओर वाली सड़क पर जाना चाहते हैं।"
+  },
+  "b:21678": {
+    "en": "The sign shown forces you to turn left at the next intersection.",
+    "pa": "Dassya hoya sign agle chowk te khabbe mudna zaroori karda aa",
+    "ur": "دکھایا گیا نشان اگلے چوراہے پر بائیں مڑنے پر مجبور کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न अगले चौराहे पर बाईं ओर मुड़ने के लिए मजबूर करता है।"
+  },
+  "b:21679": {
+    "en": "The sign shown indicates a parking area on the left.",
+    "pa": "Dassya hoya sign khabbe passe parking dassda aa",
+    "ur": "دکھایا گیا نشان بائیں طرف پارکنگ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर पार्किंग बताता है।"
+  },
+  "b:21680": {
+    "en": "The sign shown does not apply to bicycles and mopeds (ciclomotori).",
+    "pa": "Is sign da matlab bicycles te moped (ciclomotori) layi nahi aa",
+    "ur": "دکھایا گیا نشان سائیکلوں اور موپیڈ (ciclomotori) کے لیے نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न साइकिलों और मोपेड (ciclomotori) के लिए नहीं है।"
+  },
+  "b:21681": {
+    "en": "The sign shown forbids turning right",
+    "pa": "Dikhaya gaya sign sajje mudna mana karda aa",
+    "ur": "دکھایا گیا نشان دائیں مڑنے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने से मना करता है"
+  },
+  "b:21682": {
+    "en": "The sign shown indicates the route of buses that have stops nearby",
+    "pa": "Dikhaya gaya sign un busan da rasta dassda aa jinna de stops kol ne",
+    "ur": "دکھایا گیا نشان ان بسوں کا راستہ بتاتا ہے جن کے اسٹاپ قریب ہی ہیں",
+    "hi": "दिखाया गया चिह्न उन बसों का रास्ता बताता है जिनके स्टॉप पास में हैं"
+  },
+  "b:21683": {
+    "en": "The sign shown indicates, on roads with separate carriageways, the presence of a flyover to make a U-turn.",
+    "pa": "Dikhaya gaya sign, alag-alag carreggiata waliyan sadkan te, U-turn lain layi flyover di maujoodgi dassda aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ الگ الگ کیرج وے (carriageway) والی سڑکوں پر، یو ٹرن (U-turn) لینے کے لیے ایک فلائی اوور (flyover) موجود ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि अलग-अलग कैरिजवे (carriageway) वाली सड़कों पर, यू-टर्न (U-turn) लेने के लिए एक फ्लाईओवर (flyover) मौजूद है।"
+  },
+  "b:21684": {
+    "en": "The sign shown indicates, on roads with separate carriageways, an underpass to reverse the direction of travel.",
+    "pa": "Is sign da matlab aa, alag-alag carreggiata waliyan sadkan te, U-turn (invertire il senso di marcia) layi ikk sottopassaggio (underpass)",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ الگ الگ کیرج وے (carriageway) والی سڑکوں پر، راستہ بدلنے کے لیے ایک انڈر پاس موجود ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि अलग-अलग कैरिजवे (carriageway) वाली सड़कों पर, दिशा बदलने के लिए एक अंडरपास मौजूद है।"
+  },
+  "b:21685": {
+    "en": "The sign shown is placed on a road with separate carriageways.",
+    "pa": "Dikhaya gaya sign separate carreggiate wali sadak te laya gaya aa",
+    "ur": "دکھایا گیا نشان الگ الگ کیرج وے (carriageway) والی سڑک پر لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न अलग-अलग कैरिजवे (carriageway) वाली सड़क पर लगा हुआ है।"
+  },
+  "b:21686": {
+    "en": "The sign shown indicates the presence of a structure (flyover or underpass) that allows you to go back.",
+    "pa": "Dassya hoya sign eh dassda aa ke othe ikk structure (flyover ya underpass) aa jo piche mudan di ijazat dinda aa",
+    "ur": "دکھایا گیا نشان ایک ایسی بنائی ہوئی چیز (فلائی اوور یا انڈر پاس) کی موجودگی بتاتا ہے جو واپس جانے کی اجازت دیتی ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसी संरचना (फ्लाईओवर या अंडरपास) की मौजूदगी बताता है जो वापस जाने की अनुमति देती है।"
+  },
+  "b:21687": {
+    "en": "The sign shown, if on a green background, indicates, on a motorway, the presence of a flyover to make a U-turn.",
+    "pa": "Dikhaya gaya sign, je green background te hove, te motorway te eh dasda aa ke U-turn (inversione di marcia) lain layi ikk flyover (cavalcavia) aa",
+    "ur": "دکھایا گیا نشان، اگر سبز رنگ کے بیک گراؤنڈ پر ہو، تو موٹروے (motorway) پر یو ٹرن (U-turn) لینے کے لیے ایک فلائی اوور (flyover) کی موجودگی بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न, अगर हरे रंग के बैकग्राउंड पर हो, तो मोटरवे (motorway) पर यू-टर्न (U-turn) लेने के लिए एक फ्लाईओवर (flyover) की मौजूदगी बताता है।"
+  },
+  "b:21688": {
+    "en": "The sign shown indicates that the road is closed because of roadworks.",
+    "pa": "Dassya gaya sign eh dassda aa ke road works karke sadak band aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ کام چلنے کی وجہ سے سڑک بند ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि काम चलने की वजह से सड़क बंद है।"
+  },
+  "b:21689": {
+    "en": "The sign shown indicates the start of a long straight road.",
+    "pa": "Dikhaya gaya sign ik lambe sidhe raste (rettilineo) di shuruat dasda aa",
+    "ur": "دکھایا گیا نشان ایک لمبی سیدھی سڑک کے شروع ہونے کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक लंबी सीधी सड़क की शुरुआत बताता है।"
+  },
+  "b:21690": {
+    "en": "The sign shown indicates the start of a main road outside built-up areas.",
+    "pa": "Dassya gaya sign shehar ton bahar di main sadak (strada extraurbana principale) di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر کی بڑی سڑک (strada extraurbana principale) کے شروع ہونے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर की मुख्य सड़क (strada extraurbana principale) की शुरुआत का संकेत देता है।"
+  },
+  "b:21691": {
+    "en": "The sign shown indicates the proximity of an intersection at grade (at the same level as the road surface).",
+    "pa": "Dikhaya gaya sign dassda aa ke ikk chowk (incrocio) nede aa (sadak de level te hi)",
+    "ur": "دکھایا گیا نشان ایک چوراہے کے قریب ہونے کی نشاندہی کرتا ہے جو زمین کی سطح پر ہی ہے (اسی لیول پر جس پر سڑک ہے)۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे के पास होने का संकेत देता है जो सड़क की सतह के स्तर पर ही है (उसी लेवल पर जिस पर सड़क है)।"
+  },
+  "b:21692": {
+    "en": "The sign shown forces you to reverse the direction of travel.",
+    "pa": "Dassya hoya sign direction badlan (invertire il senso di marcia) layi majboor karda aa",
+    "ur": "دکھایا گیا نشان گاڑی چلانے کی سمت بدلنے (الٹی سمت میں جانے) پر مجبور کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ी चलाने की दिशा बदलने (उल्टी दिशा में जाने) के लिए मजबूर करता है।"
+  },
+  "b:21693": {
+    "en": "The sign shown indicates a lay-by (piazzola) at the side of the carriageway to make a short stop (fermata).",
+    "pa": "Dikhaya gaya sign carreggiata de kinare rukan di jagah (piazzola) dassda aa thori der rukna (fermata) layi",
+    "ur": "دکھایا گیا نشان کیرج وے (carriageway) کے کنارے ایک سڑک کنارے رکنے کی جگہ (piazzola) کی نشاندہی کرتا ہے تاکہ تھوڑی دیر رکنا (fermata) ممکن ہو۔",
+    "hi": "दिखाया गया चिह्न कैरिजवे (carriageway) के किनारे एक सड़क किनारे रुकने की जगह (piazzola) की जानकारी देता है ताकि थोड़ी देर रुकना (fermata) संभव हो सके।"
+  },
+  "b:21694": {
+    "en": "The sign shown is placed near a lay-by (piazzola) to make a short stop (fermata).",
+    "pa": "Dikhaya gaya sign sadak kinare rukan di jagah (piazzola) de kol laya gaya aa thori der rukna (fermata) layi",
+    "ur": "دکھایا گیا نشان تھوڑی دیر رکنے (fermata) کے لیے ایک سڑک کنارے رکنے کی جگہ (piazzola) کے قریب لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न थोड़ी देर रुकने (fermata) के लिए एक सड़क किनारे रुकने की जगह (piazzola) के पास लगा हुआ है।"
+  },
+  "b:21695": {
+    "en": "The sign shown is on an extraurbana (outside built-up areas) road.",
+    "pa": "Eh sign shehar ton bahar wali sadak te aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر (extraurbana) سڑک پر ہے۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर (extraurbana) सड़क पर है।"
+  },
+  "b:21696": {
+    "en": "The sign shown can be combined with a panel that shows the distance between the sign and the lay-by (piazzola).",
+    "pa": "Is sign nu ikk panel naal jora ja sakda aa jo sign te sadak kinare rukan di jagah (piazzola) de vichkarle fasle nu dasda hove",
+    "ur": "دکھایا گیا نشان ایک ایسے پینل کے ساتھ لگایا جا سکتا ہے جو نشان اور سڑک کنارے رکنے کی جگہ (piazzola) کے درمیان فاصلہ بتاتا ہو۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे पैनल के साथ लगाया जा सकता है जो चिह्न और सड़क किनारे रुकने की जगह (piazzola) के बीच की दूरी बताता हो।"
+  },
+  "b:21697": {
+    "en": "The sign shown gives advance warning of a widening of the carriageway.",
+    "pa": "Dassya hoya sign pehlan ton khabardar karda aa ke carreggiata chauri hon wali aa",
+    "ur": "دکھایا گیا نشان کیرج وے (carriageway) کے چوڑے ہونے کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न कैरिजवे (carriageway) के चौड़ा होने के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21698": {
+    "en": "The sign shown indicates that parking (sosta) is allowed only for 3 hours.",
+    "pa": "Eh sign dassda aa ke parking (sosta) sirf 3 ghantay layi hi ijazat aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ پارکنگ (sosta) صرف 3 گھنٹوں کے لیے جائز ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि पार्किंग (sosta) केवल 3 घंटे के लिए ही मान्य है।"
+  },
+  "b:21699": {
+    "en": "The sign shown indicates a camping area",
+    "pa": "Dikhaya gaya sign camping area dassda aa",
+    "ur": "دکھایا گیا نشان کیمپنگ ایریا کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न कैंपिंग एरिया को दर्शाता है"
+  },
+  "b:21700": {
+    "en": "The sign shown indicates a short stop (fermata) for a bus",
+    "pa": "Dikhaya gaya sign bus di thori der rukna (fermata) dassda aa",
+    "ur": "دکھایا گیا نشان بس کے تھوڑی دیر رکنے (fermata) کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न बस के थोड़ी देर रुकने (fermata) को दर्शाता है"
+  },
+  "b:21701": {
+    "en": "The sign shown indicates a parking area for caravans",
+    "pa": "Dassya hoya sign caravan layi parking area dassda aa",
+    "ur": "دکھایا گیا نشان کاروان کے لیے پارکنگ ایریا کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न कारवां के लिए पार्किंग एरिया को दर्शाता है"
+  },
+  "b:21702": {
+    "en": "The sign shown is placed only on motorways (autostrade)",
+    "pa": "Eh sign sirf autostrade (motorway) te laya gaya aa",
+    "ur": "دکھایا گیا نشان صرف موٹروے (autostrade) پر لگا ہوتا ہے",
+    "hi": "दिखाया गया चिह्न केवल मोटरवे (autostrade) पर लगाया जाता है"
+  },
+  "b:21703": {
+    "en": "The sign shown indicates how to use the lanes of a carriageway.",
+    "pa": "Eh sign dassda aa ke carreggiata diyan lanes kivein istemal karni ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ کیرج وے (carriageway) کی لین کیسے استعمال کرنی ہیں۔",
+    "hi": "दिखाया गया चिह्न बताता है कि कैरिजवे (carriageway) की लेन का उपयोग कैसे करना है।"
+  },
+  "b:21704": {
+    "en": "The sign shown allows motorcycle traffic on both lanes.",
+    "pa": "Dikhaya gaya sign motorcycle traffic nu dono lanes te chalan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان دونوں لین میں موٹر سائیکل کی ٹریفک کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न दोनों लेन में मोटरसाइकिल ट्रैफ़िक की अनुमति देता है।"
+  },
+  "b:21705": {
+    "en": "The sign shown indicates that the left lane is forbidden for lorries that exceed the maximum laden mass of 3.5 tonnes.",
+    "pa": "Is sign da matlab ae ke khabbi lane ohna truck'an layi mana hai jina da poore load naal wazan 3.5 ton ton zyada aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بائیں لین ان ٹرکوں کے لیے منع ہے جن کا پورے بوجھ کے ساتھ وزن (massa a pieno carico) 3.5 ٹن سے زیادہ ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि बाईं लेन उन ट्रकों के लिए मना है जिनका पूरे भार सहित वज़न (massa a pieno carico) 3.5 टन से ज़्यादा है।"
+  },
+  "b:21706": {
+    "en": "The sign shown is installed on roads outside built-up areas.",
+    "pa": "Dikhaya gaya sign shehar ton bahar waliyan sadkan te laya gaya aa",
+    "ur": "دکھایا گیا نشان شہر سے باہر (extraurbane) سڑکوں پر لگایا جاتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर (extraurbane) सड़कों पर लगाया जाता है।"
+  },
+  "b:21707": {
+    "en": "The sign shown allows car traffic on both lanes.",
+    "pa": "Dikhaya gaya sign car traffic nu dono lanes te chalan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان دونوں لین میں کار کی ٹریفک کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न दोनों लेन में कार ट्रैफ़िक की अनुमति देता है।"
+  },
+  "b:21708": {
+    "en": "The sign shown allows all lorries to overtake on the right.",
+    "pa": "Dassya gaya sign saare truckaan nu sajje overtake karan di ijazat dinda aa",
+    "ur": "دکھایا گیا نشان تمام ٹرکوں کو دائیں طرف سے اوورٹیک کرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सभी ट्रकों को दाईं ओर से ओवरटेक करने की अनुमति देता है।"
+  },
+  "b:21709": {
+    "en": "The sign shown indicates that lorries over 3.5 tonnes can only travel in the left lane.",
+    "pa": "Dassya gaya sign eh dassda aa ke 3.5 ton ton zyada wazan wale truck sirf khabbe lane vich hi chal sakde ne",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ 3.5 ٹن سے زیادہ وزن والے ٹرک صرف بائیں لین میں گزر سکتے ہیں۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि 3.5 टन से ज़्यादा वज़न वाले ट्रक सिर्फ बाईं लेन में चल सकते हैं।"
+  },
+  "b:21710": {
+    "en": "The sign shown forbids all lorries from travelling in the left lane.",
+    "pa": "Dassya gaya sign saare truckan nu khabbe lane vich chalan ton mana karda aa",
+    "ur": "دکھایا گیا نشان تمام ٹرکوں کو بائیں لین میں گزرنے سے روکتا ہے۔",
+    "hi": "दिखाया गया चिह्न सभी ट्रकों को बाईं लेन में चलने से रोकता है।"
+  },
+  "b:21711": {
+    "en": "The sign shown also forbids passage to buses.",
+    "pa": "Is sign vich dikhaya gaya sign buses layi vi langhna mana karda aa",
+    "ur": "دکھایا گیا نشان بسوں کے گزرنے پر بھی پابندی لگاتا ہے۔",
+    "hi": "दिखाया गया चिह्न बसों के गुज़रने पर भी रोक लगाता है।"
+  },
+  "b:21712": {
+    "en": "The sign shown is only found on two-way traffic roads.",
+    "pa": "Is sign da matlab hai ke eh sirf do-tarfa traffic waliyan sadkan te hi milda aa",
+    "ur": "دکھایا گیا نشان صرف دو طرفہ ٹریفک والی سڑکوں پر ہوتا ہے۔",
+    "hi": "दिखाया गया चिह्न सिर्फ दोतरफ़ा ट्रैफ़िक वाली सड़कों पर पाया जाता है।"
+  },
+  "b:21713": {
+    "en": "The sign (segnale) shown indicates the minimum speeds that must be kept in the indicated lanes (corsie).",
+    "pa": "Eh sign dasda aa ke dasiyan hoyian lanes (corsie) vich minimum speed rakhna zaroori aa",
+    "ur": "دکھایا گیا نشان (segnale) ان کم از کم رفتاروں کو بتاتا ہے جو بتائی گئی لین (corsie) میں برقرار رکھنا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) उन कम से कम स्पीड को बताता है जिन्हें बताई गई लेन (corsie) में बनाए रखना ज़रूरी है।"
+  },
+  "b:21714": {
+    "en": "The sign (segnale) shown is placed on motorways (autostrade).",
+    "pa": "Dikhaya gaya sign (segnale) motorway (autostrade) te laya gaya aa",
+    "ur": "دکھایا گیا نشان (segnale) موٹروے (autostrade) پر لگا ہوتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) मोटरवे (autostrade) पर लगाया जाता है।"
+  },
+  "b:21715": {
+    "en": "The sign (segnale) shown allows a vehicle travelling at 100 km/h to use the middle lane (corsia).",
+    "pa": "Dikhaya gaya sign 100 km/h di speed naal chalde hoye vehicle nu vichkarli lane istemal karan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان (segnale) 100 km/h کی رفتار سے چلنے والی گاڑی کو درمیان والی لین (corsia) استعمال کرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) 100 km/h की स्पीड से चलने वाले वाहन को बीच वाली लेन (corsia) इस्तेमाल करने की अनुमति देता है।"
+  },
+  "b:21716": {
+    "en": "The sign (segnale) shown forces vehicles travelling at 50 km/h to stay in the first lane on the right (destra).",
+    "pa": "Is sign (segnale) karke 50 km/h di speed te chalde hoye vehicles layi zaroori aa ke oh sajje wali pehli lane (corsia) vich hi rehan",
+    "ur": "دکھایا گیا نشان (segnale) 50 km/h کی رفتار سے چلنے والی گاڑیوں کو دائیں (destra) طرف کی پہلی لین (corsia) میں رہنے پر مجبور کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) 50 km/h की स्पीड से चलने वाले वाहनों को दाईं (destra) तरफ की पहली लेन (corsia) में रहने के लिए मजबूर करता है।"
+  },
+  "b:21717": {
+    "en": "The sign (segnale) shown allows driving at 160 km/h in all three lanes (corsie).",
+    "pa": "Dikhaya gaya sign tinnon lanes vich 160 km/h te chalan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان (segnale) تینوں لین (corsie) میں 160 km/h کی رفتار سے چلنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) तीनों लेन (corsie) में 160 km/h की स्पीड से चलने की अनुमति देता है।"
+  },
+  "b:21718": {
+    "en": "The sign (segnale) shown shows the speeds that it is advised not to exceed.",
+    "pa": "Dassya gaya sign oh speed dasda aa jisnu cross na karan di salah ditti jandi aa",
+    "ur": "دکھایا گیا نشان (segnale) وہ رفتار بتاتا ہے جس سے آگے نہ جانے کا مشورہ دیا جاتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) वह स्पीड बताता है जिससे आगे न जाने की सलाह दी जाती है।"
+  },
+  "b:21719": {
+    "en": "The sign shown allows a vehicle travelling at a speed of 80 km/h to stay in the left lane.",
+    "pa": "Dikhaya gaya sign 80 km/h di speed te chalde hoye vehicle nu khabbe lane vich rehn di ijazat dinda aa",
+    "ur": "دکھایا گیا نشان 80 km/h کی رفتار سے چلنے والی گاڑی کو بائیں لین (left lane) میں رہنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न 80 km/h की रफ़्तार से चलने वाले वाहन को बाईं लेन (left lane) में रहने की अनुमति देता है।"
+  },
+  "b:21720": {
+    "en": "The sign shown indicates a two-way traffic road.",
+    "pa": "Dikhaya gaya sign do-tarfa traffic wali sadak dassda aa",
+    "ur": "دکھایا گیا نشان دو طرفہ (two-way) ٹریفک والی سڑک کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दोतरफ़ा (two-way) ट्रैफ़िक वाली सड़क बताता है।"
+  },
+  "b:21721": {
+    "en": "The sign shown indicates recommended speeds.",
+    "pa": "Dikhaya gaya sign recommended speeds dassda aa",
+    "ur": "دکھایا گیا نشان تجویز کردہ رفتار (recommended speeds) بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न सुझाई गई रफ़्तार (recommended speeds) बताता है।"
+  },
+  "b:21722": {
+    "en": "The sign shown indicates how the lanes must be used",
+    "pa": "Dikhaya gaya sign dassda aa ke lanes kivein istemal karni chahidiyaan ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ لین (lane) کیسے استعمال کی جانی چاہئیں",
+    "hi": "दिखाया गया चिह्न बताता है कि लेन (lane) का इस्तेमाल कैसे किया जाना चाहिए"
+  },
+  "b:21723": {
+    "en": "The sign shown indicates that the right lane is reserved for urban public service buses",
+    "pa": "Is sign da matlab ae ke sajji lane shehar diyan public service bus'an layi reserved aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دائیں لین (lane) شہر کی عوامی سروس والی بسوں کے لیے مخصوص ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि दाईं लेन (lane) शहर की पब्लिक सर्विस वाली बसों के लिए रिजर्व है"
+  },
+  "b:21724": {
+    "en": "The sign shown indicates that the left lanes are for the normal passage of all vehicles",
+    "pa": "Eh sign dassda aa ke khabbe waliyan lanes saare vehicles de aam langhne layi ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بائیں لین (lane) تمام گاڑیوں کے عام گزرنے کے لیے ہیں",
+    "hi": "दिखाया गया चिह्न बताता है कि बाईं लेन (lane) सभी गाड़ियों के सामान्य गुज़रने के लिए हैं"
+  },
+  "b:21725": {
+    "en": "The sign shown is placed on urban roads",
+    "pa": "Dassya hoya sign shehar waliyan sadkan te laya gaya aa",
+    "ur": "دکھایا گیا نشان شہر کی سڑکوں پر لگا ہوتا ہے",
+    "hi": "दिखाया गया चिह्न शहर की सड़कों पर लगा होता है"
+  },
+  "b:21726": {
+    "en": "The sign shown allows taxis to stay in the right lane",
+    "pa": "Dikhaya gaya sign taxi'an nu sajje lane vich rehna ijazat denda aa",
+    "ur": "دکھایا گیا نشان ٹیکسیوں کو دائیں لین (lane) میں رہنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न टैक्सियों को दाईं लेन (lane) में रहने की अनुमति देता है"
+  },
+  "b:21727": {
+    "en": "The sign shown indicates a cycle lane on the right",
+    "pa": "Dassya gaya sign sajje passe cycle da rasta dassda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف سائیکل کا راستہ (pista ciclabile) بتاتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर साइकिल का रास्ता (pista ciclabile) बताता है"
+  },
+  "b:21728": {
+    "en": "The sign shown can be found on motorways",
+    "pa": "Dikhaya gaya sign motorway te mil sakda aa",
+    "ur": "دکھایا گیا نشان موٹروے (autostrade) پر مل سکتا ہے",
+    "hi": "दिखाया गया चिह्न मोटरवे (autostrade) पर मिल सकता है"
+  },
+  "b:21729": {
+    "en": "The sign shown indicates that buses can overtake on the right.",
+    "pa": "Dikhaya gaya sign dassda aa ke busan sajje ton overtake kar sakdiyan ne",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ بسیں دائیں طرف سے اوورٹیک (overtaking) کر سکتی ہیں۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि बसें दाईं ओर से ओवरटेक (overtaking) कर सकती हैं।"
+  },
+  "b:21730": {
+    "en": "The sign shown indicates a change in the number of lanes available.",
+    "pa": "Dikhaya gaya sign lanes di tadad vich tabdeeli dassda aa",
+    "ur": "دکھایا گیا نشان دستیاب لین (lane) کی تعداد میں تبدیلی کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न उपलब्ध लेन (lane) की संख्या में बदलाव को दर्शाता है।"
+  },
+  "b:21731": {
+    "en": "The sign shown indicates an increase from one to two lanes.",
+    "pa": "Dikhaya gaya sign ikk ton do lane vich izafa dasda aa",
+    "ur": "دکھایا گیا نشان ایک لین سے دو لین میں اضافے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक लेन से दो लेन में बढ़ोतरी को दर्शाता है।"
+  },
+  "b:21732": {
+    "en": "The sign shown can be combined with a panel that indicates the distance from the point where the lane increase occurs.",
+    "pa": "Is sign nu ikk panel naal jora ja sakda aa jo us point ton doori dasda hove jithon lane vadhni shuru hundi aa",
+    "ur": "دکھایا گیا نشان ایک ایسے پینل کے ساتھ لگایا جا سکتا ہے جو اس جگہ سے فاصلہ بتاتا ہے جہاں لین میں اضافہ ہوگا۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे पैनल के साथ लगाया जा सकता है जो उस जगह से दूरी बताता है जहाँ लेन में बढ़ोतरी होगी।"
+  },
+  "b:21733": {
+    "en": "The sign shown is placed on roads outside built-up areas (extraurbane).",
+    "pa": "Dassya hoya sign shehar ton bahar waliyan sadkan te laya gaya aa",
+    "ur": "دیا گیا نشان شہر سے باہر (extraurbane) سڑکوں پر لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर (extraurbane) सड़कों पर लगा हुआ है।"
+  },
+  "b:21734": {
+    "en": "The sign shown indicates that you are near a flyover that allows you to turn around.",
+    "pa": "Dassya gaya sign eh dassda aa ke tusi ikk flyover de nede ho jo U-turn len di ijazat dinda aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ آپ ایک ایسے فلائی اوور (flyover) کے قریب ہیں جہاں سے راستہ بدلا جا سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि आप एक ऐसे फ्लाईओवर (flyover) के पास हैं जहाँ से रास्ता बदला जा सकता है।"
+  },
+  "b:21735": {
+    "en": "The sign shown gives advance warning of the obligation to turn right.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke sajje mudna zaroori aa",
+    "ur": "دکھایا گیا نشان دائیں مڑنے کی پابندی کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने की अनिवार्यता के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21736": {
+    "en": "The sign shown indicates the possibility of passing to the right or to the left of an obstacle.",
+    "pa": "Dassya gaya sign eh dassda aa ke kise rukawat (ostacolo) de sajje ya khabbe paasiyon ton nikal sakde ne",
+    "ur": "دکھایا گیا نشان کسی رکاوٹ کے دائیں یا بائیں سے گزرنے کے امکان کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न किसी रुकावट के दाईं या बाईं ओर से निकलने की संभावना को दर्शाता है।"
+  },
+  "b:21737": {
+    "en": "The sign shown indicates that it is possible to overtake on the right.",
+    "pa": "Dassya hoya sign eh dassda aa ke sajje ton overtake kar sakde ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دائیں طرف سے اوورٹیک کرنا ممکن ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि दाईं ओर से ओवरटेक करना संभव है।"
+  },
+  "b:21738": {
+    "en": "The sign shown warns of a pre-selection zone ahead.",
+    "pa": "Dikhaya gaya sign agge ton preselezione zone di khabardar karda aa",
+    "ur": "دکھایا گیا نشان آگے آنے والے پری-سلیکشن زون (pre-selection zone) سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न आगे आने वाले प्री-सिलेक्शन ज़ोन (pre-selection zone) की चेतावनी देता है।"
+  },
+  "b:21739": {
+    "en": "The sign shown warns of a deceleration lane ahead.",
+    "pa": "Dikhaya gaya sign agge ton speed ghataun wali lane (corsia di decelerazione) bare khabardar karda aa",
+    "ur": "دکھایا گیا نشان آگے آنے والی رفتار کم کرنے والی لین (deceleration lane) سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न आगे आने वाली रफ़्तार कम करने वाली लेन (deceleration lane) की चेतावनी देता है।"
+  },
+  "b:21740": {
+    "en": "The sign shown indicates a decrease in the number of available lanes.",
+    "pa": "Dikhaya gaya sign eh dasda aa ke lanes di tadad ghatt jandi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دستیاب لین (lane) کی تعداد کم ہو رہی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि उपलब्ध लेन (lane) की संख्या कम हो रही है।"
+  },
+  "b:21741": {
+    "en": "The sign shown indicates a reduction from three lanes to two lanes.",
+    "pa": "Dikhaya gaya sign tinn lanes ton do lanes vich ghatt hon da ishara karda aa",
+    "ur": "دکھایا گیا نشان تین لین سے دو لین میں کمی کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न तीन लेन से दो लेन में कमी को दर्शाता है।"
+  },
+  "b:21742": {
+    "en": "The sign shown advises slowing down because the carriageway is narrowing.",
+    "pa": "Dassya gaya sign eh mashwara dinda aa ke carreggiata tang hon karke speed ghatao",
+    "ur": "دکھایا گیا نشان مشورہ دیتا ہے کہ کیرج وے (carriageway) تنگ ہونے کی وجہ سے رفتار کم کر لیں۔",
+    "hi": "दिखाया गया चिह्न सलाह देता है कि कैरिजवे (carriageway) संकरा होने के कारण गति कम कर दें।"
+  },
+  "b:21743": {
+    "en": "The sign shown can be combined with a panel that indicates the distance to the lane narrowing.",
+    "pa": "Is sign nu ikk panel naal laya ja sakda aa jo lane de narrow hon (restringimento di corsia) ton fasla dasda hove",
+    "ur": "دکھایا گیا نشان ایک ایسے پینل کے ساتھ لگایا جا سکتا ہے جو لین کے تنگ ہونے کا فاصلہ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे पैनल के साथ लगाया जा सकता है जो लेन के संकरे होने की दूरी बताता है।"
+  },
+  "b:21744": {
+    "en": "The sign shown is installed on motorways.",
+    "pa": "Dikhaya gaya sign motorway te laya gaya aa",
+    "ur": "دکھایا گیا نشان موٹروے (motorway) پر لگایا جاتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटरवे (motorway) पर लगाया जाता है।"
+  },
+  "b:21745": {
+    "en": "The sign shown indicates roadworks in progress",
+    "pa": "Dassya hoya sign dassda aa ke kamm chal rahe ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ کام جاری ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि काम चल रहा है"
+  },
+  "b:21746": {
+    "en": "The sign shown gives advance warning of the obligation to turn left.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke khabbe mudna zaroori aa",
+    "ur": "دکھایا گیا نشان بائیں مڑنے کی پابندی کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने की अनिवार्यता के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21747": {
+    "en": "The sign shown gives advance warning of a flyover that allows a U-turn.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ik flyover de baare jo U-turn di ijazat dinda aa",
+    "ur": "دکھایا گیا نشان ایک فلائی اوور (flyover) کے بارے میں پہلے سے خبردار کرتا ہے جہاں یو ٹرن (U-turn) لینا ممکن ہے۔",
+    "hi": "दिखाया गया चिह्न एक फ्लाईओवर (flyover) के बारे में पहले से चेतावनी देता है जहाँ यू-टर्न (U-turn) लेना मुमकिन है।"
+  },
+  "b:21748": {
+    "en": "The sign shown indicates that you must give way to vehicles entering the motorway.",
+    "pa": "Dassya hoya sign eh dasda aa ke motorway vich enter hon waliyan gaddiyan nu pehal deni chahidi aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ موٹروے (motorway) میں داخل ہونے والی گاڑیوں کو راستہ دینا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि मोटरवे (motorway) में प्रवेश करने वाले वाहनों को रास्ता देना ज़रूरी है।"
+  },
+  "b:21749": {
+    "en": "The sign shown advises the vehicles shown in the panel to follow the direction indicated",
+    "pa": "Dassya hoya sign panel vich dassiyan hoyian gaddiyan nu salah denda aa ke oh dassi hoyi direction nu follow karan",
+    "ur": "تصویر میں دکھایا گیا نشان پینل میں دکھائے گئے گاڑیوں کو بتائی گئی سمت پر جانے کا مشورہ دیتا ہے",
+    "hi": "दिखाया गया चिह्न पैनल में दिखाई गई गाड़ियों को बताई गई दिशा में जाने की सलाह देता है"
+  },
+  "b:21750": {
+    "en": "The sign shown gives advance warning of a recommended diversion for passing through autotreni (lorry with trailer) and autoarticolati (articulated lorry)",
+    "pa": "Is sign da matlab aa ke eh langhan wale trailer wale truck (autotreno) te semi-trailer wale truck (autoarticolato) layi ikk recommended rasta pehlan ton khabardar karda aa",
+    "ur": "تصویر میں دکھایا گیا نشان گزرنے والے autotreni (ٹریلر والا ٹرک) اور autoarticolati (سیمی ٹریلر والا ٹرک) کے لیے ایک تجویز کردہ موڑ (deviazione) کی پہلے سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न गुज़रने वाले autotreni (ट्रेलर वाला ट्रक) और autoarticolati (सेमी-ट्रेलर वाला ट्रक) के लिए एक सुझाई गई डाइवर्जन (deviazione) की पहले से चेतावनी देता है"
+  },
+  "b:21751": {
+    "en": "The sign shown advises the categories of vehicles shown to turn right",
+    "pa": "Dassya hoya sign dikhaye gaye vehicles diyan categories nu sajje mudan di salah denda aa",
+    "ur": "تصویر میں دکھایا گیا نشان دکھائی گئی گاڑیوں کی اقسام کو دائیں مڑنے کا مشورہ دیتا ہے",
+    "hi": "दिखाया गया चिह्न दिखाई गई गाड़ियों की श्रेणियों को दाईं ओर मुड़ने की सलाह देता है"
+  },
+  "b:21752": {
+    "en": "The sign shown is not a mandatory sign",
+    "pa": "Dikhaya gaya sign (segnale) obbligo wala sign nahi aa",
+    "ur": "تصویر میں دکھایا گیا نشان لازمی (obbligo) نشان نہیں ہے",
+    "hi": "दिखाया गया चिह्न अनिवार्य (obbligo) चिह्न नहीं है"
+  },
+  "b:21753": {
+    "en": "The sign shown advises autotreni (lorry with trailer) and autoarticolati (articulated lorry) on the direction to not pass through the centro abitato (built-up area)",
+    "pa": "Is sign vich trailer wale truck (autotreno) te semi-trailer wale truck (autoarticolato) nu eh salah ditti gayi aa ke shehri ilaqa (centro abitato) ton guzarna nahi hai te kis direction vich jana hai",
+    "ur": "تصویر میں دکھایا گیا نشان autotreni (ٹریلر والا ٹرک) اور autoarticolati (سیمی ٹریلر والا ٹرک) کو اس سمت کا مشورہ دیتا ہے تاکہ وہ centro abitato (آبادی کا علاقہ) سے نہ گزریں",
+    "hi": "दिखाया गया चिह्न autotreni (ट्रेलर वाला ट्रक) और autoarticolati (सेमी-ट्रेलर वाला ट्रक) को उस दिशा की सलाह देता है जिससे वे centro abitato (आबादी वाले क्षेत्र) से न गुज़रें"
+  },
+  "b:21754": {
+    "en": "The sign shown forbids turning right for autotreni (lorry with trailer) and autoarticolati (articulated lorry)",
+    "pa": "Dassya hoya sign trailer wala truck (autotreno) te semi-trailer wala truck (autoarticolato) layi sajje mudna mana karda aa",
+    "ur": "تصویر میں دکھایا گیا نشان autotreni (ٹریلر والا ٹرک) اور autoarticolati (سیمی ٹریلر والا ٹرک) کے لیے دائیں مڑنے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न autotreni (ट्रेलर वाला ट्रक) और autoarticolati (सेमी-ट्रेलर वाला ट्रक) के लिए दाईं ओर मुड़ने से मना करता है"
+  },
+  "b:21755": {
+    "en": "The sign shown tells lorries to overtake on the right.",
+    "pa": "Dikhaya gaya sign truckan nu sajje overtake karan da kehnda aa",
+    "ur": "دکھایا گیا نشان ٹرکوں کو دائیں طرف سے اوورٹیک کرنے کا کہتا ہے۔",
+    "hi": "दिखाया गया चिह्न ट्रकों को दाईं ओर से ओवरटेक करने के लिए कहता है।"
+  },
+  "b:21756": {
+    "en": "The sign shown tells lorries the direction for the city centre.",
+    "pa": "Dikhaya gaya sign truck-an nu shehar de center wali direction dasda aa",
+    "ur": "دکھایا گیا نشان ٹرکوں کو شہر کے مرکز کا راستہ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न ट्रकों को शहर के केंद्र का रास्ता बताता है।"
+  },
+  "b:21757": {
+    "en": "The sign shown warns of the obligation to turn right immediately for the vehicles shown.",
+    "pa": "Is sign ton agge ton khabardar karda aa ke dikhaye gaye vehicles layi foran sajje murn di zaroori aa",
+    "ur": "دکھایا گیا نشان دکھائے گئے گاڑیوں کے لیے فوراً دائیں مڑنے کی پابندی سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दिखाए गए वाहनों के लिए तुरंत दाईं ओर मुड़ने की अनिवार्यता की चेतावनी देता है।"
+  },
+  "b:21758": {
+    "en": "The sign shown indicates that the vehicles shown in the panel must immediately turn right.",
+    "pa": "Eh sign dassda aa ke panel vich dikhaye gaye vehicles nu foran sajje mudna chahida aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ پینل میں دکھائی گئی گاڑیوں کو فوراً دائیں مڑنا چاہیے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि पैनल में दिखाए गए वाहनों को तुरंत दाईं ओर मुड़ना चाहिए।"
+  },
+  "b:21759": {
+    "en": "The sign shown gives advance warning to lorries to move to the right lane to pass an obstacle.",
+    "pa": "Dikhaya gaya sign truck-an nu pehlan ton khabardar karda aa ke oh rukaawat nu paar karan layi sajje lane vall chale jaan",
+    "ur": "دکھایا گیا نشان ٹرکوں کو پہلے سے خبردار کرتا ہے کہ رکاوٹ سے بچنے کے لیے دائیں لین میں چلے جائیں۔",
+    "hi": "दिखाया गया चिह्न ट्रकों को पहले से चेतावनी देता है कि बाधा से बचने के लिए दाईं लेन में चले जाएं।"
+  },
+  "b:21760": {
+    "en": "The sign shown indicates a short stop (fermata) for public transport buses outside built-up areas (extraurbano).",
+    "pa": "Dikhaya gaya sign shehar ton bahar public transport di bus di thori der rukna (fermata) dassda aa",
+    "ur": "دیا گیا نشان شہر سے باہر (extraurbano) عوامی ٹرانسپورٹ بسوں کے تھوڑی دیر رکنے (fermata) کی جگہ کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर (extraurbano) सार्वजनिक परिवहन बसों के रुकने (fermata) की जगह को दर्शाता है।"
+  },
+  "b:21761": {
+    "en": "The sign shown can be combined with a panel showing the departure times of buses outside built-up areas (extraurbano).",
+    "pa": "Is sign nu ikk panel naal laya ja sakda aa jis te shehar ton bahar waliyan buses de nikalne de time likhe hon",
+    "ur": "دیا گیا نشان ایک ایسے پینل کے ساتھ لگایا جا سکتا ہے جس پر شہر سے باہر (extraurbano) بسوں کے روانگی کے اوقات لکھے ہوں۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे बोर्ड के साथ लगाया जा सकता है जिस पर शहर से बाहर (extraurbano) बसों के छूटने का समय लिखा हो।"
+  },
+  "b:21762": {
+    "en": "The sign shown indicates the place to wait for a public transport bus outside built-up areas (extraurbano).",
+    "pa": "Eh sign dasda aa ke eh oh jagah aa jithe shehar ton bahar (extraurbano) public transport di bus da intezar karna ae",
+    "ur": "دیا گیا نشان شہر سے باہر (extraurbano) عوامی ٹرانسپورٹ بس کا انتظار کرنے کی جگہ کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न शहर से बाहर (extraurbano) सार्वजनिक परिवहन बस का इंतज़ार करने की जगह को दर्शाता है।"
+  },
+  "b:21763": {
+    "en": "The sign shown indicates a ban on passage (transito) for buses.",
+    "pa": "Dassya gaya sign autobusaan layi langhne (transito) te pabandi dassda aa",
+    "ur": "دیا گیا نشان بسوں کے گزرنے (transito) پر پابندی کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बसों के गुज़रने (transito) पर रोक को दर्शाता है।"
+  },
+  "b:21764": {
+    "en": "The sign shown indicates a lane (corsia) reserved for buses.",
+    "pa": "Dassya hoya sign eh dassda aa ke eh lane (corsia) sirf busan layi reserved aa",
+    "ur": "دیا گیا نشان بسوں کے لیے مخصوص لین (corsia) کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बसों के लिए आरक्षित लेन (corsia) को दर्शाता है।"
+  },
+  "b:21765": {
+    "en": "The sign shown indicates a parking (sosta) area for buses and trolleybuses.",
+    "pa": "Dassya gaya sign bus te trolleybus layi parking (sosta) area dassda aa",
+    "ur": "دیا گیا نشان بسوں اور ٹرالی بسوں کے لیے پارکنگ (sosta) ایریا کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बसों और ट्रॉली बसों के लिए पार्किंग (sosta) एरिया को दर्शाता है।"
+  },
+  "b:21766": {
+    "en": "The sign shown indicates a road reserved for buses.",
+    "pa": "Dikhaya gaya sign eh dassda aa ke eh sadak sirf autobus layi reserved aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ یہ سڑک صرف بسوں کے لیے ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि यह सड़क सिर्फ बसों के लिए है।"
+  },
+  "b:21767": {
+    "en": "The sign shown indicates a parking area for vehicles and a short stop for buses nearby",
+    "pa": "Dikhaya gaya sign nazdeek gaddiyan layi parking te bus de thori der rukna (fermata) nu dikhaunda aa",
+    "ur": "دکھایا گیا نشان قریب میں گاڑیوں کی پارکنگ اور بسوں کے تھوڑی دیر رکنے کی جگہ کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न पास में गाड़ियों की पार्किंग और बसों के रुकने की जगह को दर्शाता है"
+  },
+  "b:21768": {
+    "en": "The sign shown is placed near a bus short stop",
+    "pa": "Dikhaya gaya sign bus de thori der rukna (fermata) de kol laya gaya aa",
+    "ur": "دکھایا گیا نشان بس کے تھوڑی دیر رکنے کی جگہ کے قریب لگا ہوا ہے",
+    "hi": "दिखाया गया चिह्न बस के रुकने की जगह के पास लगा है"
+  },
+  "b:21769": {
+    "en": "The sign shown indicates that after parking the car it is possible to take bus no. 8 or no. 45",
+    "pa": "Dassya hoya sign eh dasda aa ke car park karan ton baad bus number 8 ya number 45 lai sakde ne",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ کار پارک کرنے کے بعد بس نمبر 8 یا نمبر 45 لی جا سکتی ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि कार पार्क करने के बाद बस नंबर 8 या नंबर 45 ली जा सकती है"
+  },
+  "b:21770": {
+    "en": "The sign shown indicates the number (8 and 45) of public buses that have short stops nearby",
+    "pa": "Dikhaya gaya sign eh dassda aa ke kol hi public buses di tadad (8 te 45) ne jina de stops ne",
+    "ur": "دکھایا گیا نشان ان پبلک بسوں کی تعداد (8 اور 45) بتاتا ہے جن کے تھوڑی دیر رکنے کے اسٹاپ قریب ہیں",
+    "hi": "दिखाया गया चिह्न पब्लिक बसों की संख्या (8 और 45) बताता है जिनके रुकने के स्टॉप पास में हैं"
+  },
+  "b:21771": {
+    "en": "The sign shown indicates the possibility of parking the car and taking the bus",
+    "pa": "Dassya gaya sign eh dassda aa ke car park karan te bus len di possibility aa",
+    "ur": "دکھایا گیا نشان کار پارک کرنے اور بس لینے کی گنجائش کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न कार पार्क करने और बस लेने की सुविधा को दर्शाता है"
+  },
+  "b:21772": {
+    "en": "The sign shown indicates a lay-by for bus short stops",
+    "pa": "Dikhaya gaya sign sadak kinare rukan di jagah (piazzola di sosta) busan layi dassda aa",
+    "ur": "دکھایا گیا نشان بسوں کے تھوڑی دیر رکنے کے لیے سڑک کنارے رکنے کی جگہ کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न बसों के रुकने के लिए सड़क किनारे रुकने की जगह को दर्शाता है"
+  },
+  "b:21773": {
+    "en": "The sign shown is placed near an emergency room",
+    "pa": "Dikhaya gaya sign pronto soccorso (emergency room) de kol laya gaya aa",
+    "ur": "دکھایا گیا نشان ایمرجنسی روم کے قریب لگا ہوا ہے",
+    "hi": "दिखाया गया चिह्न इमरजेंसी रूम के पास लगा है"
+  },
+  "b:21774": {
+    "en": "The sign shown indicates the maximum number of buses that can park",
+    "pa": "Dassya hoya sign buses di maximum tadad dassda aa jo parking kar sakdiyan ne",
+    "ur": "دکھایا گیا نشان بسوں کی زیادہ سے زیادہ تعداد بتاتا ہے جو پارک ہو سکتی ہیں",
+    "hi": "दिखाया गया चिह्न बसों की अधिकतम संख्या बताता है जो पार्क हो सकती हैं"
+  },
+  "b:21775": {
+    "en": "The sign shown indicates for how many minutes a bus stays stopped",
+    "pa": "Dikhaya gaya sign dassda aa ke bus kinne mintan layi khari rehndi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بس کتنے منٹ کے لیے رکی ہوئی ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि बस कितने मिनट के लिए रुकी हुई है"
+  },
+  "b:21776": {
+    "en": "The sign shown indicates that it is possible to start parking from 8.45",
+    "pa": "Dikhaya gaya sign dassda aa ke 8.45 ton parking shuru kar sakde ne",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ 8.45 سے پارکنگ شروع کرنا ممکن ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि 8.45 से पार्किंग शुरू करना मुमकिन है"
+  },
+  "b:21777": {
+    "en": "The sign shown is near a railway station.",
+    "pa": "Dassya hoya sign railway station de kol aa",
+    "ur": "دکھایا گیا نشان ریلوے اسٹیشن کے قریب ہے۔",
+    "hi": "दिखाया गया चिह्न रेलवे स्टेशन के पास है।"
+  },
+  "b:21778": {
+    "en": "The sign shown indicates the proximity of a large railway station where the traveller can take their car with them.",
+    "pa": "Dikhaya gaya sign dassda aa ke kol ik vaddi railway station aa jithe traveler apni car naal lai jaan sakda aa",
+    "ur": "دکھایا گیا نشان ایک بڑے ریلوے اسٹیشن کے قریب ہونے کی نشاندہی کرتا ہے جہاں مسافر اپنی کار ساتھ لے جا سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक बड़े रेलवे स्टेशन के पास होने का संकेत देता है जहाँ यात्री अपनी कार साथ ले जा सकता है।"
+  },
+  "b:21779": {
+    "en": "The sign shown is near the entrance for cars to be loaded onto the train.",
+    "pa": "Dikhaya gaya sign train te chadhon waliyan caran de raste de kol aa",
+    "ur": "دکھایا گیا نشان ان کاروں کے داخلے کے راستے کے قریب ہے جنہیں ٹرین میں لادنا ہے۔",
+    "hi": "दिखाया गया चिह्न उन कारों के प्रवेश द्वार के पास है जिन्हें ट्रेन में लादना है।"
+  },
+  "b:21780": {
+    "en": "On roads outside built-up areas, the sign shown indicates the presence of a hotel with guarded parking.",
+    "pa": "Eh sign shehar ton bahar, guard diye hoye parking wale hotel di maujoodgi dassda aa",
+    "ur": "شہر سے باہر کی سڑکوں پر، دکھایا گیا نشان ایک ہوٹل کی موجودگی کی نشاندہی کرتا ہے جس کے ساتھ محفوظ پارکنگ ہے۔",
+    "hi": "शहर से बाहर की सड़कों पर, दिखाया गया चिह्न एक होटल की मौजूदगी का संकेत देता है जिसमें सुरक्षित पार्किंग है।"
+  },
+  "b:21781": {
+    "en": "The sign shown indicates the possibility of staying in the car while it is being transported on the train.",
+    "pa": "Dikhaya gaya sign eh dasda aa ke train vich gaddi di transport de dauran gaddi de andar hi rehna mumkin aa",
+    "ur": "دکھایا گیا نشان اس بات کی نشاندہی کرتا ہے کہ ٹرین میں لے جاتے وقت کار کے اندر رہا جا سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि ट्रेन में ले जाते समय कार के अंदर रहा जा सकता है।"
+  },
+  "b:21782": {
+    "en": "The sign shown indicates that the area is covered by a satellite anti-theft sign.",
+    "pa": "Dassya gaya sign eh dassda aa ke eh area satellite anti-theft sign naal cover kita hoya aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ یہ علاقہ سیٹلائٹ اینٹی تھیفٹ (antifurti satellitari) نشان کے دائرے میں ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि यह इलाका सैटेलाइट एंटी-थेफ्ट (antifurti satellitari) चिह्न के दायरे में है।"
+  },
+  "b:21783": {
+    "en": "The sign shown indicates an area reserved for the parking of motorhomes.",
+    "pa": "Dassya hoya sign motorhome di parking layi reserved area dassda aa",
+    "ur": "دکھایا گیا نشان موٹر ہوم (motorhome) کی پارکنگ (parking) کے لیے مخصوص جگہ کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटरहोम (motorhome) की पार्किंग (parking) के लिए आरक्षित जगह को दर्शाता है।"
+  },
+  "b:21784": {
+    "en": "The sign shown indicates an area equipped with drainage systems for vehicles that have toilet facilities.",
+    "pa": "Dikhaya gaya sign us area nu dikhaunda aa jithe drainage systems lage hoye ne unna vehicles layi jinha vich toilet facilities ne",
+    "ur": "دکھایا گیا نشان ایک ایسی جگہ کی نشاندہی کرتا ہے جہاں ان گاڑیوں کے لیے نکاسی کا نظام موجود ہے جن میں ٹوائلٹ کی سہولت ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे इलाके की जानकारी देता है जहाँ उन गाड़ियों के लिए ड्रेनेज सिस्टम है जिनमें टॉयलेट की सुविधा है।"
+  },
+  "b:21785": {
+    "en": "The sign shown indicates an area with toilet facilities to collect waste water from motorhomes.",
+    "pa": "Dassya gaya sign es area nu dikhaunda aa jithe motorhome da ganda pani ikatha karan layi toilet (impianti igienico-sanitari) di facility aa",
+    "ur": "دکھایا گیا نشان ایک ایسی جگہ کی نشاندہی کرتا ہے جہاں موٹر ہوم (motorhome) کے گندے پانی کو جمع کرنے کے لیے ٹوائلٹ کی سہولت موجود ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे इलाके की जानकारी देता है जहाँ मोटरहोम (motorhome) के गंदे पानी को इकट्ठा करने के लिए टॉयलेट की सुविधा है।"
+  },
+  "b:21786": {
+    "en": "The sign shown applies to all vehicles that have toilet facilities.",
+    "pa": "Is sign da matlab oh saariyan gaddiyan layi aa jinna vich toilet (impianti igienico-sanitari) di facility aa",
+    "ur": "دکھایا گیا نشان ان تمام گاڑیوں کے لیے ہے جن میں ٹوائلٹ کی سہولت موجود ہے۔",
+    "hi": "दिखाया गया चिह्न उन सभी गाड़ियों के लिए है जिनमें टॉयलेट की सुविधा है।"
+  },
+  "b:21787": {
+    "en": "The sign shown indicates facilities that allow, for vehicles that have toilet facilities, the disposal of organic waste and clean and dirty water.",
+    "pa": "Dassya gaya sign oh facilities dassda aa jo ohna vehicles layi ne, jinna vich toilet facilities ne, taakay oh organic waste te saaf te ganda pani dispose kar sakan",
+    "ur": "دکھایا گیا نشان ایسی سہولت کی نشاندہی کرتا ہے جو ان گاڑیوں کے لیے ہے جن میں ٹوائلٹ کی سہولت موجود ہے، تاکہ وہ نامیاتی کچرا اور صاف اور گندا پانی نکال سکیں۔",
+    "hi": "दिखाया गया चिह्न ऐसी सुविधाओं की जानकारी देता है जो उन गाड़ियों के लिए हैं जिनमें टॉयलेट की सुविधा है, ताकि वे जैविक कचरा और साफ और गंदा पानी निकाल सकें।"
+  },
+  "b:21788": {
+    "en": "The sign shown indicates the presence of toilets for travellers.",
+    "pa": "Dikhaya gaya sign travelers layi washrooms di maujoodgi dassda aa",
+    "ur": "دکھایا گیا نشان مسافروں کے لیے ٹوائلٹ کی موجودگی کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न यात्रियों के लिए टॉयलेट की मौजूदगी की जानकारी देता है।"
+  },
+  "b:21789": {
+    "en": "The sign shown indicates a road reserved for motorhomes.",
+    "pa": "Dikhaya gaya sign eh dassda aa ke eh sadak motorhome layi reserved aa",
+    "ur": "دکھایا گیا نشان ایک ایسی سڑک کی نشاندہی کرتا ہے جو صرف موٹر ہوم (motorhome) کے لیے مخصوص ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे रास्ते की जानकारी देता है जो सिर्फ मोटरहोम (motorhome) के लिए है।"
+  },
+  "b:21790": {
+    "en": "The sign shown indicates a weighing station for motorhomes.",
+    "pa": "Dassya gaya sign motorhome (autocaravan) de wazan maapan layi station dassda aa",
+    "ur": "دکھایا گیا نشان موٹر ہوم (autocaravan) کے وزن کرنے کا نظام بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटरहोम (autocaravan) के वजन करने का स्टेशन बताता है।"
+  },
+  "b:21791": {
+    "en": "The sign shown warns to watch out for potholes on the carriageway.",
+    "pa": "Dassya hoya sign warn karda aa ke carreggiata te gaddiyan (buche) da dhyan rakhna chahida aa",
+    "ur": "دکھایا گیا نشان کیرج وے (carreggiata) پر گڑھوں سے ہوشیار رہنے کا خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न कैरिजवे (carreggiata) पर गड्ढों से सावधान रहने की चेतावनी देता है।"
+  },
+  "b:21792": {
+    "en": "The sign shown gives advance warning of a dangerous dip in the road (cunetta).",
+    "pa": "Dassya hoya sign pehlan ton khabardar karda aa ke sadak vich neevan hissa (cunetta) khatre wala aa",
+    "ur": "دکھایا گیا نشان سڑک میں خطرناک گڑھے (cunetta) کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क में खतरनाक गड्ढे (cunetta) के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21793": {
+    "en": "The sign shown indicates a vehicle repair shop (officina meccanica).",
+    "pa": "Dassya hoya sign gaddiyan di workshop (officina meccanica) dassda aa",
+    "ur": "دکھایا گیا نشان گاڑیوں کی مکینک ورکشاپ (officina meccanica) کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ियों की रिपेयर शॉप (officina meccanica) को दर्शाता है।"
+  },
+  "b:21794": {
+    "en": "The sign shown indicates that there is a vehicle repair shop (officina meccanica) nearby.",
+    "pa": "Dassya gaya sign eh dassda aa ke kol hi gaddiyan di mechanic di dukan (officina meccanica) aa",
+    "ur": "دکھایا گیا نشان ظاہر کرتا ہے کہ قریب ہی گاڑیوں کی مکینک ورکشاپ (officina meccanica) ہے۔",
+    "hi": "दिखाया गया चिह्न दर्शाता है कि पास में गाड़ियों की रिपेयर शॉप (officina meccanica) है।"
+  },
+  "b:21795": {
+    "en": "The sign shown indicates a vehicle repair shop (officina meccanica) nearby.",
+    "pa": "Dikhaya gaya sign dassda aa ke kol hi gaddiyan di repair shop (officina meccanica) aa",
+    "ur": "دکھایا گیا نشان قریب ہی گاڑیوں کی مرمت کی ورکشاپ (officina meccanica) کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पास में गाड़ियों की रिपेयर शॉप (officina meccanica) को दर्शाता है।"
+  },
+  "b:21796": {
+    "en": "The sign shown indicates that a vehicle repair shop (officina meccanica) can be found at a short distance.",
+    "pa": "Ditta hoya sign dassda aa ke thori doori te gaddiyan layi mechanic di dukan (officina meccanica) mil sakdi aa",
+    "ur": "دکھایا گیا نشان ظاہر کرتا ہے کہ تھوڑے فاصلے پر گاڑیوں کی مکینک ورکشاپ (officina meccanica) مل سکتی ہے۔",
+    "hi": "दिखाया गया चिह्न दर्शाता है कि थोड़ी दूरी पर गाड़ियों की रिपेयर शॉप (officina meccanica) मिल सकती है।"
+  },
+  "b:21797": {
+    "en": "The sign shown indicates to pay attention to workers coming out of a factory.",
+    "pa": "Dassya gaya sign eh dasda aa ke factory ton bahar nikalde mazdooran vall dhyan deo",
+    "ur": "دکھایا گیا نشان فیکٹری سے باہر نکلنے والے مزدوروں پر توجہ دینے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न फैक्ट्री से बाहर निकलने वाले मज़दूरों पर ध्यान देने का संकेत देता है।"
+  },
+  "b:21798": {
+    "en": "The sign shown indicates a fuel station (distributore di carburante).",
+    "pa": "Dikhaya gaya sign distributore di carburante (fuel station) nu dikhaunda aa",
+    "ur": "دکھایا گیا نشان پیٹرول پمپ (distributore di carburante) کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न फ्यूल स्टेशन (distributore di carburante) को दर्शाता है।"
+  },
+  "b:21799": {
+    "en": "The sign shown indicates a parking (sosta) area nearby",
+    "pa": "Dassya hoya sign nazdeek parking (sosta) area dassda aa",
+    "ur": "دکھایا گیا نشان قریب میں پارکنگ (sosta) کا علاقہ بتاتا ہے",
+    "hi": "दिखाया गया चिह्न पास में पार्किंग (sosta) एरिया बताता है"
+  },
+  "b:21800": {
+    "en": "The sign shown indicates road workers on the road",
+    "pa": "Dassya hoya sign dassda aa ke sadak te kam karan wale workers ne",
+    "ur": "دکھایا گیا نشان سڑک پر کام کرنے والے مزدوروں کو بتاتا ہے",
+    "hi": "दिखाया गया चिह्न सड़क पर काम करने वाले मजदूरों को बताता है"
+  },
+  "b:21801": {
+    "en": "The sign shown indicates the State border with a country that is part of the European Union",
+    "pa": "Dassya gaya sign us mulk di border (confine di Stato) dassda aa jo European Union da hissa aa",
+    "ur": "دکھایا گیا نشان اس ملک کے ساتھ ریاستی سرحد کو ظاہر کرتا ہے جو یورپی یونین کا حصہ ہے",
+    "hi": "दिखाया गया चिह्न उस देश के साथ राज्य की सीमा बताता है जो यूरोपीय यूनियन का हिस्सा है"
+  },
+  "b:21802": {
+    "en": "The sign shown is located at the State border with a country of the European Union",
+    "pa": "Dikhaya gaya sign European Union de kise mulk naal border te aa",
+    "ur": "دکھایا گیا نشان یورپی یونین کے کسی ملک کے ساتھ ریاستی سرحد پر ہے",
+    "hi": "दिखाया गया चिह्न यूरोपीय यूनियन के किसी देश के साथ राज्य की सीमा पर स्थित है"
+  },
+  "b:21803": {
+    "en": "The sign shown indicates the border between Italy and a member State of the European Union",
+    "pa": "Dikhaya gaya sign Italy te European Union de ikk member state de border nu dikhaunda aa",
+    "ur": "دکھایا گیا نشان اٹلی اور یورپی یونین کے ایک رکن ملک کے درمیان سرحد کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न इटली और यूरोपीय यूनियन के एक सदस्य देश के बीच की सीमा बताता है"
+  },
+  "b:21804": {
+    "en": "The sign shown does not force you to stop at the State border",
+    "pa": "Dikhaya gaya sign State border te rukun layi majboor nahi karda",
+    "ur": "دکھایا گیا نشان ریاستی سرحد پر رکنا (arrestarsi) لازمی نہیں کرتا",
+    "hi": "दिखाया गया चिह्न राज्य की सीमा पर रुकना (arrestarsi) ज़रूरी नहीं करता"
+  },
+  "b:21805": {
+    "en": "The sign shown gives advance warning of a police checkpoint near the State border",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke State border de kol police checkpoint aa",
+    "ur": "دکھایا گیا نشان ریاستی سرحد کے قریب پولیس چیک پوسٹ کے بارے میں پہلے سے خبردار کرتا ہے (preavvisa)",
+    "hi": "दिखाया गया चिह्न राज्य की सीमा के पास पुलिस चेकपॉइंट के बारे में पहले से चेतावनी देता है (preavvisa)"
+  },
+  "b:21806": {
+    "en": "The sign shown is placed behind the vehicle to indicate the nation where it was registered",
+    "pa": "Dikhaya gaya sign gaddi de pichhe laya gaya ae taakay us mulk nu dasya ja sakay jithe gaddi register karayi gayi si",
+    "ur": "دکھایا گیا نشان گاڑی کے پیچھے اس ملک کو بتانے کے لیے لگایا جاتا ہے جہاں اس کا رجسٹریشن ہوا ہے",
+    "hi": "दिखाया गया चिह्न गाड़ी के पीछे उस देश को बताने के लिए लगाया जाता है जहाँ उसका रजिस्ट्रेशन हुआ है"
+  },
+  "b:21807": {
+    "en": "The sign shown is placed behind the vehicle to indicate that it can only travel in one European State.",
+    "pa": "Dikhaya gaya sign gaddi de pichhe laya gaya aa eh dassan layi ke eh sirf Europe de ikk mulk vich chal sakdi aa",
+    "ur": "دکھایا گیا نشان گاڑی کے پیچھے لگایا جاتا ہے یہ بتانے کے لیے کہ وہ صرف یورپ کے ایک ملک میں چل سکتی ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ी के पीछे लगाया जाता है यह बताने के लिए कि वह केवल यूरोप के एक देश में चल सकती है।"
+  },
+  "b:21808": {
+    "en": "The sign shown obliges you to stop at the border with a European Union State.",
+    "pa": "Dikhaya gaya sign European Union de kise vi border te rukna zaroori karda aa",
+    "ur": "دکھایا گیا نشان یورپی یونین کے کسی ملک کی سرحد پر رکنے کا پابند کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न यूरोपीय संघ के किसी देश की सीमा पर रुकने के लिए मजबूर करता है।"
+  },
+  "b:21809": {
+    "en": "The sign shown gives advance warning of the obligation to stop for customs control when entering Italy.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke Italy vich enter karde waqt customs control layi rukna zaroori aa",
+    "ur": "دکھایا گیا نشان اٹلی میں داخل ہوتے وقت کسٹمز چیک کے لیے رکنے کی پابندی کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न इटली में प्रवेश करते समय कस्टम कंट्रोल के लिए रुकने की मजबूरी के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21810": {
+    "en": "The sign shown gives advance warning of a State border with a country that is part of the European Union",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke agge ikk ajeha mulk di border aa jo European Union da hissa aa",
+    "ur": "دکھایا گیا نشان ایک ایسے ملک کے ساتھ ریاستی سرحد (State border) کی پہلے سے خبردار کرتا ہے جو یورپی یونین کا حصہ ہے",
+    "hi": "दिखाया गया चिह्न एक ऐसे देश के साथ राजकीय सीमा (State border) की पहले से चेतावनी देता है जो यूरोपीय संघ का हिस्सा है"
+  },
+  "b:21811": {
+    "en": "The sign shown is placed on roads that lead to the State border with a European Union country",
+    "pa": "Ditta gaya sign unna sadkan te laya gaya aa jo European Union de kise mulk naal State border (confine di Stato) vall jandiyan ne",
+    "ur": "دکھایا گیا نشان ان سڑکوں پر لگایا جاتا ہے جو یورپی یونین کے ملک کے ساتھ ریاستی سرحد (State border) کی طرف جاتی ہیں",
+    "hi": "दिखाया गया चिह्न उन सड़कों पर लगाया जाता है जो यूरोपीय संघ के देश के साथ राजकीय सीमा (State border) की ओर जाती हैं"
+  },
+  "b:21812": {
+    "en": "The sign shown gives advance warning of the distance from the border with a State that is part of the European Union",
+    "pa": "Eh sign pehlan ton khabardar karda aa ke agge ikk aisay mulk di border aa jo European Union da hissa aa",
+    "ur": "دکھایا گیا نشان ایک ایسے ملک کے ساتھ سرحد سے فاصلے کی پہلے سے خبردار کرتا ہے جو یورپی یونین کا حصہ ہے",
+    "hi": "दिखाया गया चिह्न एक ऐसे देश के साथ सीमा से दूरी की पहले से चेतावनी देता है जो यूरोपीय संघ का हिस्सा है"
+  },
+  "b:21813": {
+    "en": "The sign shown does not oblige you to stop for customs control at the State border",
+    "pa": "Dikhaya gaya sign State border te customs control layi rukna zaroori nahi karda",
+    "ur": "دکھایا گیا نشان ریاستی سرحد پر کسٹم چیک کے لیے رکنا (arrestarsi) لازمی نہیں کرتا",
+    "hi": "दिखाया गया चिह्न राजकीय सीमा पर कस्टम कंट्रोल के लिए रुकना (arrestarsi) अनिवार्य नहीं करता"
+  },
+  "b:21814": {
+    "en": "The sign shown is located near a checkpoint",
+    "pa": "Dikhaya gaya sign ik checkpoint de kol aa",
+    "ur": "دکھایا گیا نشان ایک چیک پوسٹ کے قریب واقع ہے",
+    "hi": "दिखाया गया चिह्न एक चेकपोस्ट के पास स्थित है"
+  },
+  "b:21815": {
+    "en": "The sign shown is placed behind vehicles to show their nationality",
+    "pa": "Dikhaya gaya sign gaddiyan de pichhe laya gaya ae, taakay unna di nationality dassi ja sakay",
+    "ur": "دکھایا گیا نشان گاڑیوں کے پیچھے لگایا جاتا ہے تاکہ ان کی قومیت ظاہر کی جا سکے",
+    "hi": "दिखाया गया चिह्न गाड़ियों के पीछे लगाया जाता है ताकि उनकी राष्ट्रीयता दिखाई जा सके"
+  },
+  "b:21816": {
+    "en": "The sign shown is placed behind the vehicle, to indicate that it belongs to a citizen of the European Union.",
+    "pa": "Dikhaya gaya sign gaddi de pichhe laya gaya ae, eh dassan layi ke eh European Union de citizen di aa",
+    "ur": "دکھایا گیا نشان گاڑی کے پیچھے لگایا جاتا ہے، یہ بتانے کے لیے کہ وہ یورپی یونین کے شہری کی ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ी के पीछे लगाया जाता है, यह बताने के लिए कि वह यूरोपीय यूनियन के नागरिक की है।"
+  },
+  "b:21817": {
+    "en": "The sign shown gives advance warning of the obligation to stop at the border with a State of the European Union.",
+    "pa": "Is sign da matlab aa ke European Union de kise mulk di border te rukna zaroori aa, eh pehlan ton khabardar karda aa",
+    "ur": "دکھایا گیا نشان یورپی یونین کی کسی ریاست کی سرحد پر رکنے کے لازمی حکم کی پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न यूरोपीय यूनियन के किसी देश की सीमा पर रुकने की अनिवार्यता की पहले से चेतावनी देता है।"
+  },
+  "b:21818": {
+    "en": "The sign shown obliges to stop for customs control when entering the territory of a European country.",
+    "pa": "Dassya gaya sign European mulk di territory vich enter karde waqt customs control layi rukna zaroori karda aa",
+    "ur": "دکھایا گیا نشان کسی یورپی ملک کے علاقے میں داخل ہوتے وقت کسٹم چیک کے لیے رکنا لازمی قرار دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न किसी यूरोपीय देश के इलाके में प्रवेश करते समय कस्टम कंट्रोल के लिए रुकना अनिवार्य बनाता है।"
+  },
+  "b:21819": {
+    "en": "The sign shown is placed near a roadwork site.",
+    "pa": "Dassya hoya sign road de cantiere (construction site) de kol laya gaya aa",
+    "ur": "دکھایا گیا نشان سڑک پر کام والی جگہ کے قریب لگایا گیا ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क पर काम वाली जगह के पास लगाया गया है।"
+  },
+  "b:21820": {
+    "en": "The sign shown gives advance warning of the mandatory direction for lorries with trailers (autotreno) and articulated lorries (autoarticolato).",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke trailer wala truck (autotreno) te semi-trailer wala truck (autoarticolato) layi direction zaroori aa",
+    "ur": "دکھایا گیا نشان ٹریلر والے ٹرک (autotreno) اور سیمی ٹریلر والے ٹرک (autoarticolato) کے لیے لازمی سمت کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न ट्रेलर वाले ट्रक (autotreno) और सेमी-ट्रेलर वाले ट्रक (autoarticolato) के लिए अनिवार्य दिशा के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21821": {
+    "en": "The sign shown is installed for the duration of the roadworks.",
+    "pa": "Dikhaya gaya sign sadak de kamma (lavori stradali) de daire layi laya janda aa",
+    "ur": "دکھایا گیا نشان سڑک کے کام کے دورانیے کے لیے لگایا جاتا ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क के काम के समय के लिए लगाया जाता है।"
+  },
+  "b:21822": {
+    "en": "The sign shown gives advance warning of the direction for a refueling and parking (sosta) area for heavy vehicles.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke heavy vehicles layi refueling te parking (sosta) area kis direction vich aa",
+    "ur": "دکھایا گیا نشان بھاری گاڑیوں کے لیے ایندھن بھرنے اور پارکنگ (sosta) والے علاقے کی سمت کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न भारी वाहनों के लिए ईंधन भरने और पार्किंग (sosta) वाले क्षेत्र की दिशा के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21823": {
+    "en": "The sign shown forces all vehicles to go straight ahead.",
+    "pa": "Dassya hoya sign sare vehicles nu sidha agge jaan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان تمام گاڑیوں کو سیدھا جانے پر مجبور کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न सभी वाहनों को सीधा जाने के लिए मजबूर करता है।"
+  },
+  "b:21824": {
+    "en": "The sign shown gives advance warning of a recommended direction.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ikk recommended direction layi",
+    "ur": "دکھایا گیا نشان ایک مشورہ دی گئی سمت کے بارے میں پہلے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक सुझाई गई दिशा के बारे में पहले से चेतावनी देता है।"
+  },
+  "b:21825": {
+    "en": "The sign shown advises all vehicles to follow the direction indicated by the arrow.",
+    "pa": "Dikhaya gaya sign saare vehicles nu mashwara denda aa ke oh teer (freccia) di dasayi gayi direction nu follow karan",
+    "ur": "دکھایا گیا نشان تمام گاڑیوں کو تیر (arrow) کے بتائے ہوئے رخ پر جانے کا مشورہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सभी वाहनों को तीर (arrow) द्वारा दिखाए गए दिशा में जाने की सलाह देता है।"
+  },
+  "b:21826": {
+    "en": "The shown sign indicates a sharp bend ahead",
+    "pa": "Dassya hoya sign ikk tang morh (curva stretta) de nede hon da ishara karda aa",
+    "ur": "دکھایا گیا سائن بتاتا ہے کہ آگے ایک تنگ موڑ ہے",
+    "hi": "दिखाया गया साइन बताता है कि आगे एक तीखा मोड़ है"
+  },
+  "b:21827": {
+    "en": "The shown sign indicates the progressive number of a dangerous bend",
+    "pa": "Dikhaya gaya sign ik khatre wale mor (curva pericolosa) da progressive number dasda aa",
+    "ur": "دکھایا گیا سائن ایک خطرناک موڑ کا بڑھتا ہوا نمبر بتاتا ہے",
+    "hi": "दिखाया गया साइन एक खतरनाक मोड़ का बढ़ता हुआ नंबर बताता है"
+  },
+  "b:21828": {
+    "en": "The shown sign indicates the first of a series of hairpin bends (curves with a small radius)",
+    "pa": "Dassiya gaya sign tornanti (chhote radius wale morh) di ikk series da pehla morh dassda aa",
+    "ur": "دکھایا گیا سائن کئی گھماؤ دار موڑوں (چھوٹے ریڈیس والے موڑ) میں سے پہلا موڑ بتاتا ہے",
+    "hi": "दिखाया गया साइन कई घुमावदार मोड़ों (छोटे रेडियस वाले मोड़) में से पहला मोड़ बताता है"
+  },
+  "b:21829": {
+    "en": "The shown sign, in a series of hairpin bends, indicates their progressive number",
+    "pa": "Dikhaya gaya sign, morhan di ikk series vich, ohna da agla agla number dasda aa",
+    "ur": "دکھایا گیا سائن، کئی گھماؤ دار موڑوں کے سلسلے میں، ان کا بڑھتا ہوا نمبر بتاتا ہے",
+    "hi": "दिखाया गया साइन, कई घुमावदार मोड़ों की सीरीज में, उनका बढ़ता हुआ नंबर बताता है"
+  },
+  "b:21830": {
+    "en": "The shown sign indicates a zone with roundabout (rotatoria) traffic",
+    "pa": "Dikhaya gaya sign gol chakkar (rotatoria) wali traffic wala area dasda aa",
+    "ur": "دکھایا گیا سائن گول چکر (rotatoria) ٹریفک والا علاقہ بتاتا ہے",
+    "hi": "दिखाया गया साइन गोल चक्कर (rotatoria) ट्रैफ़िक वाला इलाका बताता है"
+  },
+  "b:21831": {
+    "en": "The shown sign indicates that we will find a hairpin bend in one kilometre",
+    "pa": "Dassya hoya sign dassda aa ke ik kilometer baad sanu ik tornante (morh) milega",
+    "ur": "دکھایا گیا سائن بتاتا ہے کہ ایک کلومیٹر میں ایک گھماؤ دار موڑ آئے گا",
+    "hi": "दिखाया गया साइन बताता है कि एक किलोमीटर में एक घुमावदार मोड़ आएगा"
+  },
+  "b:21832": {
+    "en": "The shown panel indicates how many kilometres you must drive to be able to turn back.",
+    "pa": "Dassya hoya panel dassda aa ke wapis jaan layi kinne kilometers chalna zaroori aa",
+    "ur": "دکھایا گیا پینل یہ بتاتا ہے کہ واپس مڑنے کے لیے کتنے کلومیٹر کا سفر کرنا ہوگا۔",
+    "hi": "दिखाया गया पैनल यह बताता है कि वापस मुड़ने के लिए कितने किलोमीटर चलना होगा।"
+  },
+  "b:21833": {
+    "en": "The shown panel indicates the number of intersections (incroci) passed.",
+    "pa": "Dassya hoya panel chowk (incroci) paar karan di ginti dassda aa",
+    "ur": "دکھایا گیا پینل گزرے ہوئے چوراہوں (incroci) کی تعداد بتاتا ہے۔",
+    "hi": "दिखाया गया पैनल गुजरे हुए चौराहे (incroci) की संख्या बताता है।"
+  },
+  "b:21834": {
+    "en": "The shown panel indicates at how many kilometres distance the next hairpin bend is.",
+    "pa": "Dassya hoya panel dassda aa ke agla morh (tornante) kinne kilometer door aa",
+    "ur": "دکھایا گیا پینل یہ بتاتا ہے کہ اگلا موڑ (tornante) کتنے کلومیٹر کے فاصلے پر ہے۔",
+    "hi": "दिखाया गया पैनल यह बताता है कि अगला हेयरपिन मोड़ (tornante) कितने किलोमीटर की दूरी पर है।"
+  },
+  "b:21835": {
+    "en": "The shown panel indicates the number of the flyover (cavalcavia).",
+    "pa": "Dikhaya gaya panel flyover (cavalcavia) da number dassda aa",
+    "ur": "دکھایا گیا پینل فلائی اوور (cavalcavia) کا نمبر بتاتا ہے۔",
+    "hi": "दिखाया गया पैनल फ्लाईओवर (cavalcavia) का नंबर बताता है।"
+  },
+  "b:21836": {
+    "en": "The sign shown indicates the recommended direction for lorries with a maximum laden mass (massa complessiva a pieno carico) greater than 3.5 tonnes.",
+    "pa": "Dassya gaya sign oh recommended direction dassda aa unna truck'an layi jinha da poore load naal wazan (massa complessiva a pieno carico) 3.5 ton ton zyada aa",
+    "ur": "دکھایا گیا نشان ان ٹرکوں (autocarri) کے لیے تجویز کردہ سمت بتاتا ہے جن کا پورے بوجھ کے ساتھ وزن (massa complessiva a pieno carico) 3.5 ٹن سے زیادہ ہے۔",
+    "hi": "दिखाया गया चिह्न उन ट्रकों (autocarri) के लिए सुझाई गई दिशा बताता है जिनका पूरे भार सहित वज़न (massa complessiva a pieno carico) 3.5 टन से अधिक है।"
+  },
+  "b:21837": {
+    "en": "The sign shown indicates the category of vehicles for which turning is recommended.",
+    "pa": "Dassya hoya sign os category de vehicles nu dassda aa jina layi modan (svolta) di salah ditti jandi aa",
+    "ur": "دکھایا گیا نشان گاڑیوں کی وہ قسم بتاتا ہے جن کے لیے مڑنے کا مشورہ دیا گیا ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ियों की वह श्रेणी बताता है जिनके लिए मुड़ने का सुझाव दिया गया है।"
+  },
+  "b:21838": {
+    "en": "The sign shown is installed at the point of the recommended diversion for lorries that exceed 3.5 tonnes.",
+    "pa": "Dassya gaya sign us point te laya gaya aa jithe 3.5 ton ton zyada wazan wale truckan layi recommended diversion (mod) ditta gaya aa",
+    "ur": "دکھایا گیا نشان اس جگہ پر لگایا گیا ہے جہاں 3.5 ٹن سے زیادہ وزن والے ٹرکوں (autocarri) کے لیے تجویز کردہ راستہ بدلنے کا راستہ ہے۔",
+    "hi": "दिखाया गया चिह्न उस जगह पर लगाया गया है जहाँ 3.5 टन से अधिक वजन वाले ट्रकों (autocarri) के लिए सुझाई गई डाइवर्जन (रास्ता बदलने) की जगह है।"
+  },
+  "b:21839": {
+    "en": "The sign shown can be preceded by a warning sign.",
+    "pa": "Dassya hoya sign ton pehlan ikk warning sign (preavviso) ho sakda aa",
+    "ur": "دکھایا گیا نشان ایک وارننگ نشان (segnale di preavviso) سے پہلے ہو سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक चेतावनी वाले चिह्न (segnale di preavviso) से पहले हो सकता है।"
+  },
+  "b:21840": {
+    "en": "The sign shown is located near an intersection (incrocio) that comes before a roadwork site.",
+    "pa": "Dassya hoya sign ikk chowk (incrocio) de kol aa jo roadwork site ton pehlan aaunda aa",
+    "ur": "دکھایا گیا نشان ایک چوراہے (incrocio) کے قریب ہے جو سڑک کے کام (cantiere stradale) سے پہلے آتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे (incrocio) के पास है जो सड़क के काम (cantiere stradale) से पहले आता है।"
+  }
+}

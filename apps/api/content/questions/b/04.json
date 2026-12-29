@@ -1,0 +1,3002 @@
+{
+  "b:19835": {
+    "en": "When the sign shown is present, passage is allowed to vehicles whose most loaded axle has a mass higher than the one indicated.",
+    "pa": "Je eh sign (segnale) dikh reha hove, te unna vehicles nu langhne di ijazat aa jina de sab ton zyada load wale axle da mass dikhaye gaye mass ton zyada aa",
+    "ur": "جب دکھایا گیا نشان موجود ہو، تو ان گاڑیوں کے گزرنے (transito) کی اجازت ہے جن کے سب سے زیادہ بوجھ والے ایکسل کا وزن بتائے گئے وزن سے زیادہ ہے۔",
+    "hi": "जब दिखाया गया चिह्न मौजूद हो, तो उन गाड़ियों के गुज़रने (transito) की अनुमति है जिनके सबसे ज़्यादा भार वाले एक्सेल का वज़न बताए गए वज़न से ज़्यादा है।"
+  },
+  "b:19836": {
+    "en": "The sign shown is valid from 8.00 to 20.00 in built-up areas.",
+    "pa": "Dikhaya gaya sign, shehri ilaqa vich, 8.00 ton 20.00 velle tak lagu aa",
+    "ur": "دکھایا گیا نشان (segnale)، آبادی کے علاقوں (centri abitati) میں، صبح 8.00 سے رات 20.00 تک لاگو ہوتا ہے۔",
+    "hi": "दिखाया गया निशान (segnale), आबादी वाले क्षेत्रों (centri abitati) में, सुबह 8.00 से रात 20.00 तक लागू होता है।"
+  },
+  "b:19837": {
+    "en": "When the sign shown is present, the passage of buses with a mass greater than 7 tonnes is allowed.",
+    "pa": "Je eh sign maujood aa, te 7 ton ton zyada wazan waliyan busan da langhna ijazat hai",
+    "ur": "دکھایا گیا نشان ہونے کی صورت میں، 7 ٹن سے زیادہ وزن والے بسوں کا گزرنا (transito) جائز ہے۔",
+    "hi": "दिखाया गया निशान होने पर, 7 टन से ज़्यादा वज़न वाली बसों का गुज़रना (transito) जायज़ है।"
+  },
+  "b:19838": {
+    "en": "The sign shown forbids the passage only to goods vehicles with a mass greater than 7 tonnes.",
+    "pa": "Is sign vich sirf ohna saman (merci) waliyan gaddiyan nu langhne ton mana kita gaya ae jinna da wazan 7 ton ton zyada aa",
+    "ur": "دکھایا گیا نشان صرف 7 ٹن سے زیادہ وزن والے سامان (merci) لے جانے والے گاڑیوں کا گزرنا (transito) منع کرتا ہے۔",
+    "hi": "दिखाया गया निशान सिर्फ 7 टन से ज़्यादा वज़न वाले माल (merci) ले जाने वाले वाहनों का गुज़रना (transito) मना करता है।"
+  },
+  "b:19839": {
+    "en": "The sign shown forbids the passage to vehicles with a length greater than 7 metres.",
+    "pa": "Dikhaya gaya sign 7 metre ton zyada lambayi waliyan gaddiyan de langhne te rok lagaunda aa",
+    "ur": "دکھایا گیا نشان 7 میٹر سے زیادہ لمبائی والی گاڑیوں کا گزرنا (transito) منع کرتا ہے۔",
+    "hi": "दिखाया गया निशान 7 मीटर से ज़्यादा लंबाई वाले वाहनों का गुज़रना (transito) मना करता है।"
+  },
+  "b:19840": {
+    "en": "The sign shown forbids passage to vehicles having an actual mass on the most loaded axle higher than the one indicated.",
+    "pa": "Is sign vich dikhaya gaya sign unna vehicles nu langhna mana karda aa jina de sab ton zyada load wale axle da asli mass (massa effettiva) dikhaye gaye mass ton zyada aa",
+    "ur": "دکھایا گیا نشان ان گاڑیوں کے گزرنے (transito) پر پابندی لگاتا ہے جن کے سب سے زیادہ بوجھ والے ایکسل پر اصل وزن بتائے گئے وزن سے زیادہ ہو۔",
+    "hi": "दिखाया गया चिह्न उन गाड़ियों के गुज़रने (transito) पर रोक लगाता है जिनका सबसे ज़्यादा लोड वाले एक्सेल पर असली वज़न बताए गए वज़न से ज़्यादा हो।"
+  },
+  "b:19841": {
+    "en": "When the sign shown is present, the passage of lorries having an actual mass per axle of 2.5 tonnes is allowed.",
+    "pa": "Je eh sign maujood aa, te 2.5 ton per axle asli wazan wale truck'an da langhna ijazat hai",
+    "ur": "دکھایا گیا نشان ہونے کی صورت میں، 2.5 ٹن فی ایکسل اصل وزن والے ٹرکوں (autocarri) کو گزرنے (transito) کی اجازت ہے۔",
+    "hi": "दिखाया गया चिह्न होने पर, 2.5 टन प्रति एक्सेल असली वज़न वाले ट्रक (autocarri) के गुज़रने (transito) की अनुमति है।"
+  },
+  "b:19842": {
+    "en": "The sign shown forbids passage to vehicles having an actual mass per axle higher than 2.5 tonnes.",
+    "pa": "Eh sign unna vehicles nu langhna mana karda aa jina da har axle da asli wazan 2.5 ton ton zyada aa",
+    "ur": "دکھایا گیا نشان ان گاڑیوں کے گزرنے (transito) پر پابندی لگاتا ہے جن کا فی ایکسل اصل وزن 2.5 ٹن سے زیادہ ہو۔",
+    "hi": "दिखाया गया चिह्न उन गाड़ियों के गुज़रने (transito) पर रोक लगाता है जिनका प्रति एक्सेल असली वज़न 2.5 टन से ज़्यादा हो।"
+  },
+  "b:19843": {
+    "en": "The sign shown refers to the actual mass on the axle at the moment of passage.",
+    "pa": "Is sign da matlab hai langhnay de vele axle te asli wazan (massa effettiva)",
+    "ur": "دکھایا گیا نشان گزرنے (transito) کے وقت ایکسل پر موجود اصل وزن سے متعلق ہے۔",
+    "hi": "दिखाया गया चिह्न गुज़रने (transito) के समय एक्सेल पर मौजूद असली वज़न से संबंधित है।"
+  },
+  "b:19844": {
+    "en": "The sign shown can be found before a bridge.",
+    "pa": "Dassya hoya sign pul ton pehlan vi ho sakda aa",
+    "ur": "دکھایا گیا نشان ایک پل سے پہلے ہو سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक पुल से पहले हो सकता है।"
+  },
+  "b:19845": {
+    "en": "The sign shown obliges vehicles having a mass per axle higher than 2.5 tonnes to proceed at walking pace.",
+    "pa": "Dikhaya gaya sign ohna vehicles nu, jinha da per axle (per asse) wazan 2.5 ton ton zyada aa, pehlan chal di speed (passo d'uomo) naal chalan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان 2.5 ٹن سے زیادہ فی ایکسل وزن والی گاڑیوں کے لیے پیدل چلنے کی رفتار سے آگے بڑھنا لازمی قرار دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न 2.5 टन से ज़्यादा प्रति एक्सेल वज़न वाली गाड़ियों के लिए पैदल चलने की रफ़्तार से आगे बढ़ना ज़रूरी बनाता है।"
+  },
+  "b:19846": {
+    "en": "The sign shown forbids the passage of lorries with a total mass (massa complessiva) higher than the one indicated.",
+    "pa": "Is sign vich dikhaya gaya sign unna truckan nu langhne ton mana karda aa jinna da kul wazan (massa complessiva) ditte hoye wazan ton zyada aa",
+    "ur": "دکھایا گیا نشان ان ٹرکوں (autocarri) کے گزرنے (transito) پر پابندی لگاتا ہے جن کا کل وزن (massa complessiva) بتائے گئے وزن سے زیادہ ہے۔",
+    "hi": "दिखाया गया चिह्न उन ट्रकों (autocarri) के गुज़रने (transito) पर रोक लगाता है जिनका कुल वज़न (massa complessiva) बताए गए वज़न से ज़्यादा है।"
+  },
+  "b:19847": {
+    "en": "The sign shown is only for motor vehicles (autoveicoli) with twin wheels.",
+    "pa": "Dikhaya gaya sign sirf ohna gaddiyan layi aa jinna de do-do pahiye (ruote gemellate) ne",
+    "ur": "دکھایا گیا نشان صرف ان موٹر گاڑیوں (autoveicoli) کے لیے ہے جن کے پہیے جوڑے (twin wheels) میں ہیں۔",
+    "hi": "दिखाया गया चिह्न केवल उन मोटर गाड़ियों (autoveicoli) के लिए है जिनमें जुड़वां पहिए (twin wheels) हैं।"
+  },
+  "b:19848": {
+    "en": "The sign shown in built-up areas (centri abitati) is valid from 8.00 to 20.00.",
+    "pa": "Shehri ilaqa (centri abitati) vich dikhaya gaya sign 8.00 ton 20.00 velle tak valid aa",
+    "ur": "آبادی کے علاقوں (centri abitati) میں دکھایا گیا نشان صبح 8.00 سے رات 20.00 تک لاگو ہوتا ہے۔",
+    "hi": "आबादी वाले क्षेत्र (centri abitati) में दिखाया गया चिह्न सुबह 8.00 से रात 20.00 तक मान्य है।"
+  },
+  "b:19849": {
+    "en": "The sign shown forbids the passage to all vehicles with a maximum laden mass (massa complessiva a pieno carico) higher than 2.5 tonnes.",
+    "pa": "Is sign da matlab ae ke eh ohna saariyan gaddiyan nu langhne ton mana karda ae jinna da poore load naal wazan (massa complessiva a pieno carico) 2.5 ton ton zyada aa",
+    "ur": "دکھایا گیا نشان ان تمام گاڑیوں کے گزرنے (transito) پر پابندی لگاتا ہے جن کا پورے بوجھ کے ساتھ وزن (massa complessiva a pieno carico) 2.5 ٹن سے زیادہ ہے۔",
+    "hi": "दिखाया गया चिह्न उन सभी गाड़ियों के गुज़रने (transito) पर रोक लगाता है जिनका पूरे भार सहित वज़न (massa complessiva a pieno carico) 2.5 टन से ज़्यादा है।"
+  },
+  "b:19850": {
+    "en": "The sign shown indicates the end of the rules previously imposed.",
+    "pa": "Dassya gaya sign pehlan laggu kittiyan hoyian prescriptions (prescrizioni) de khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان پہلے سے نافذ کردہ پابندیوں کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पहले से लागू किए गए नियमों के खत्म होने को बताता है।"
+  },
+  "b:19851": {
+    "en": "The sign shown indicates the end of prohibitions previously imposed.",
+    "pa": "Dassya gaya sign eh dassda aa ke pehlan lagayian pabandiyan (divieti) khatam ho gayian ne",
+    "ur": "دکھایا گیا نشان پہلے سے نافذ کردہ پابندیوں کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पहले से लागू किए गए प्रतिबंधों के खत्म होने को बताता है।"
+  },
+  "b:19852": {
+    "en": "The sign shown is a 'clear to go' sign.",
+    "pa": "Dikhaya gaya sign via libera (rasta khulla hon) da sign aa",
+    "ur": "دکھایا گیا نشان راستہ صاف ہونے کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न रास्ता साफ होने का चिह्न है।"
+  },
+  "b:19853": {
+    "en": "The sign shown is an 'end of rules' sign.",
+    "pa": "Dikhaya gaya sign fine prescrizione (rules khatam hon da) da sign aa",
+    "ur": "دکھایا گیا نشان پابندیوں کے خاتمے کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न नियमों के खत्म होने का चिह्न है।"
+  },
+  "b:19854": {
+    "en": "The sign shown indicates the point from which the rules previously indicated are no longer valid.",
+    "pa": "Dassya gaya sign us point nu dassda aa jithon pehlan dassiyan hoyian rules hun valid nahi ne",
+    "ur": "دکھایا گیا نشان اس جگہ کو ظاہر کرتا ہے جہاں سے پہلے بتائی گئی پابندیاں اب لاگو نہیں ہیں۔",
+    "hi": "दिखाया गया चिह्न उस जगह को बताता है जहाँ से पहले बताए गए नियम अब लागू नहीं होते।"
+  },
+  "b:19855": {
+    "en": "The sign shown indicates the end of a roadwork site.",
+    "pa": "Dassya hoya sign roadwork (cantiere di lavoro) de khatam hon da pata denda aa",
+    "ur": "دکھایا گیا نشان سڑک کے کام کے ختم ہونے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क के काम के खत्म होने को बताता है।"
+  },
+  "b:19856": {
+    "en": "The sign shown concerns only vehicles in public service",
+    "pa": "Dikhaya gaya sign sirf public service waliyan gaddiyan layi aa",
+    "ur": "دکھایا گیا نشان صرف پبلک سروس (public service) والی گاڑیوں کے لیے ہے",
+    "hi": "दिखाया गया चिह्न केवल पब्लिक सर्विस (public service) वाली गाड़ियों के लिए है"
+  },
+  "b:19857": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:19858": {
+    "en": "The sign shown indicates the end of a built-up area",
+    "pa": "Dassya hoya sign shehri ilaqa (centro abitato) de khatam hon da ishara aa",
+    "ur": "دکھایا گیا نشان آبادی کے علاقے (built-up area) کے خاتمے کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न आबादी वाले क्षेत्र (centro abitato) के खत्म होने को दर्शाता है।"
+  },
+  "b:19859": {
+    "en": "The sign shown indicates the end of the danger previously signaled",
+    "pa": "Dassya hoya sign pehlan dassye hoye khatre (pericolo) da khatma dassda aa",
+    "ur": "دکھایا گیا نشان اس خطرے کے خاتمے کو ظاہر کرتا ہے جس کا پہلے نشان دیا گیا تھا",
+    "hi": "दिखाया गया चिह्न उस खतरे के खत्म होने को बताता है जिसका पहले संकेत दिया गया था।"
+  },
+  "b:19860": {
+    "en": "The sign shown indicates the end of a restriction.",
+    "pa": "Dikhaya gaya sign ikk prescription (prescrizione) de khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان پابندی کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पाबंदी के खत्म होने को बताता है।"
+  },
+  "b:19861": {
+    "en": "The sign shown indicates the end of the maximum speed limit.",
+    "pa": "Dassya hoya sign maximum speed limit di khatam hon da pata denda aa",
+    "ur": "دکھایا گیا نشان زیادہ سے زیادہ رفتار کی حد کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न अधिकतम स्पीड लिमिट के खत्म होने को बताता है।"
+  },
+  "b:19862": {
+    "en": "The sign shown allows driving at a speed higher than 50 km/h.",
+    "pa": "Dikhaya gaya sign 50 km/h ton zyada speed te chalan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان 50 km/h سے زیادہ رفتار پر گاڑی چلانے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न 50 km/h से ज़्यादा स्पीड पर गाड़ी चलाने की अनुमति देता है।"
+  },
+  "b:19863": {
+    "en": "The sign shown allows driving within the speed limits in force for that type of road.",
+    "pa": "Dassya hoya sign os qism di sadak layi maujooda speed limits de andar gaddi chalan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان اس قسم کی سڑک کے لیے موجود رفتار کی حد کے اندر گاڑی چلانے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न उस तरह की सड़क के लिए लागू स्पीड लिमिट के अंदर गाड़ी चलाने की अनुमति देता है।"
+  },
+  "b:19864": {
+    "en": "The sign shown also allows driving at a speed lower than 50 km/h.",
+    "pa": "Dikhaya gaya sign eh vi ijazat dinda aa ke 50 km/h ton ghatt speed te vi chala sakde ne",
+    "ur": "دکھایا گیا نشان 50 km/h سے کم رفتار پر بھی گاڑی چلانے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न 50 km/h से कम स्पीड पर भी गाड़ी चलाने की अनुमति देता है।"
+  },
+  "b:19865": {
+    "en": "The sign shown indicates the end of the relative prohibition.",
+    "pa": "Dikhaya gaya sign mutalqa pabandi (divieto) de khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان متعلقہ پابندی کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न संबंधित पाबंदी के खत्म होने को बताता है।"
+  },
+  "b:19866": {
+    "en": "The sign shown indicates the speed limit for all vehicles",
+    "pa": "Dassya hoya sign saariyan gaddiyan layi speed limit dassda aa",
+    "ur": "دکھایا گیا نشان تمام گاڑیوں کے لیے سپیڈ کی حد بتاتا ہے",
+    "hi": "दिखाया गया चिह्न सभी वाहनों के लिए स्पीड की सीमा बताता है"
+  },
+  "b:19867": {
+    "en": "The sign shown forbids exceeding a speed of 50 km/h",
+    "pa": "Dassya hoya sign 50 km/h ton zyada speed chalauna mana karda aa",
+    "ur": "دکھایا گیا نشان 50 km/h سے زیادہ سپیڈ میں جانے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न 50 km/h से ज्यादा स्पीड में जाने से रोकता है"
+  },
+  "b:19868": {
+    "en": "The sign shown indicates the end of the minimum speed limit",
+    "pa": "Dassya hoya sign minimum speed limit de khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان کم از کم سپیڈ کی حد کا خاتمہ بتاتا ہے",
+    "hi": "दिखाया गया चिह्न कम से कम स्पीड की सीमा का खत्म होना बताता है"
+  },
+  "b:19869": {
+    "en": "The sign shown indicates the end of the obligation to maintain a safe following distance (distanza di sicurezza) of at least 50 metres",
+    "pa": "Eh sign dasda aa ke ghat ton ghat 50 metres da safe faasla (distanza di sicurezza) rakhna hun zaroori nahi reha",
+    "ur": "دکھایا گیا نشان کم از کم 50 میٹر کا محفوظ فاصلہ (distanza di sicurezza) رکھنے کی پابندی کا خاتمہ بتاتا ہے",
+    "hi": "दिखाया गया चिह्न कम से कम 50 मीटर की सुरक्षित दूरी (distanza di sicurezza) बनाए रखने की मजबूरी का खत्म होना बताता है"
+  },
+  "b:19870": {
+    "en": "The sign shown requires vehicles that do not exceed a speed of 50 km/h to drive in the right (destra) lane",
+    "pa": "Dikhaya gaya sign unna vehicles layi zaroori aa jo 50 km/h ton zyada speed nahi rakhde, ke oh sajje (destra) lane vich chalan",
+    "ur": "دکھایا گیا نشان ان گاڑیوں کے لیے حکم دیتا ہے جو 50 km/h سے زیادہ سپیڈ میں نہیں ہیں کہ وہ دائیں (destra) لین میں چلیں",
+    "hi": "दिखाया गया चिह्न उन वाहनों के लिए आदेश देता है जो 50 km/h से ज्यादा स्पीड में नहीं हैं कि वे दाईं (destra) लेन में चलें"
+  },
+  "b:19871": {
+    "en": "The sign shown indicates the recommended speed",
+    "pa": "Dikhaya gaya sign recommended speed dassda aa",
+    "ur": "دکھایا گیا نشان تجویز کردہ رفتار بتاتا ہے",
+    "hi": "दिखाया गया चिह्न सुझाई गई स्पीड बताता है"
+  },
+  "b:19872": {
+    "en": "The sign shown indicates the end of the overtaking (sorpasso) ban previously imposed.",
+    "pa": "Dassya gaya sign pehlan lagayi gayi overtake (sorpasso) di manahi de khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان (segnale) اس اوورٹیک کرنے (sorpasso) کی پابندی کے خاتمے کو ظاہر کرتا ہے جو پہلے لگائی گئی تھی۔",
+    "hi": "दिखाया गया चिह्न (segnale) उस ओवरटेक (sorpasso) की पाबंदी के खत्म होने को बताता है जो पहले लगाई गई थी।"
+  },
+  "b:19873": {
+    "en": "When the sign shown is present, overtaking is forbidden if the continuous line must be crossed.",
+    "pa": "Je eh sign (segnale) maujood hove, te overtake karna mana hai je continuous line cross karni pave",
+    "ur": "دکھائے گئے نشان (segnale) کی موجودگی میں اوورٹیک کرنا (sorpasso) منع ہے اگر مسلسل لائن کو پار کرنا پڑے۔",
+    "hi": "दिखाए गए चिह्न (segnale) की मौजूदगी में ओवरटेक (sorpasso) करना मना है अगर लगातार लाइन को पार करना पड़े।"
+  },
+  "b:19874": {
+    "en": "The sign shown indicates the point where the overtaking (sorpasso) ban ends.",
+    "pa": "Eh sign dasda aa ke is jagah te overtake karan da ban (divieto di sorpasso) khatam hunda aa",
+    "ur": "دکھایا گیا نشان (segnale) اس جگہ کو ظاہر کرتا ہے جہاں اوورٹیک کرنے (sorpasso) کی پابندی ختم ہوتی ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) उस जगह को बताता है जहाँ ओवरटेक (sorpasso) की पाबंदी खत्म होती है।"
+  },
+  "b:19875": {
+    "en": "The sign shown does not impose a particular speed limit.",
+    "pa": "Dikhaya gaya sign koi khaas speed limit nahi lagaunda",
+    "ur": "دکھایا گیا نشان (segnale) رفتار کی کوئی خاص حد مقرر نہیں کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) स्पीड की कोई खास लिमिट तय नहीं करता है।"
+  },
+  "b:19876": {
+    "en": "The sign shown can be placed both in urban centres and outside.",
+    "pa": "Dassya hoya sign shehar de andar vi te shehar ton bahar vi laya ja sakda aa",
+    "ur": "دکھایا گیا نشان (segnale) شہروں کے اندر اور شہروں سے باہر، دونوں جگہ لگایا جا سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) शहरों के अंदर और शहरों के बाहर, दोनों जगह लगाया जा सकता है।"
+  },
+  "b:19877": {
+    "en": "The sign shown is an 'end of rules' sign.",
+    "pa": "Dikhaya gaya sign fine prescrizione (rules khatam hon da) da sign aa",
+    "ur": "دکھایا گیا نشان پابندیوں کے خاتمے کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न नियमों के खत्म होने का चिह्न है।"
+  },
+  "b:19878": {
+    "en": "The sign shown is valid for all 24 hours.",
+    "pa": "Dikhaya gaya sign 24 ghantay layi valid aa",
+    "ur": "دکھایا گیا نشان (segnale) پورے 24 گھنٹوں کے لیے کارآمد ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) पूरे 24 घंटों के लिए मान्य है।"
+  },
+  "b:19879": {
+    "en": "The sign shown indicates the end of the overtaking (sorpasso) ban for cars (autovetture) only.",
+    "pa": "Dassya gaya sign sirf car (autovetture) de vichkar overtake (sorpasso) di manahi khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان صرف کاروں (autovetture) کے لیے اوورٹیک کرنے (sorpasso) کی پابندی کے خاتمے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल कारों (autovetture) के लिए ओवरटेक करने (sorpasso) की पाबंदी के खत्म होने का संकेत देता है।"
+  },
+  "b:19880": {
+    "en": "The sign shown indicates the end of the passage (transito) ban for all motor vehicles (autoveicoli).",
+    "pa": "Dassya gaya sign saariyan gaddiyan layi langhna (transito) band hon da khatam hona dassda aa",
+    "ur": "دکھایا گیا نشان تمام موٹر گاڑیوں (autoveicoli) کے لیے گزرنے (transito) کی پابندی کے خاتمے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सभी मोटर गाड़ियों (autoveicoli) के लिए गुज़रने (transito) की पाबंदी के खत्म होने का संकेत देता है।"
+  },
+  "b:19881": {
+    "en": "The sign shown prescribes a driving ban for parallel lanes.",
+    "pa": "Dassya gaya sign naal-naal qataran vich chalan te pabandi (divieto) hai",
+    "ur": "دکھایا گیا نشان متوازی لائنوں (file parallele) کے لیے چلنے پر پابندی کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न समानांतर लेन (file parallele) के लिए गाड़ी चलाने पर पाबंदी का आदेश देता है।"
+  },
+  "b:19882": {
+    "en": "The sign shown indicates the end of the maximum speed limit.",
+    "pa": "Dassya hoya sign maximum speed limit di khatam hon da pata denda aa",
+    "ur": "دکھایا گیا نشان زیادہ سے زیادہ رفتار کی حد کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न अधिकतम स्पीड लिमिट के खत्म होने को बताता है।"
+  },
+  "b:19883": {
+    "en": "The sign shown indicates the end of the no parking (divieto di sosta) ban on both sides of the road.",
+    "pa": "Dassya hoya sign sadak de dono paasiyan ton parking mana (divieto di sosta) khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان سڑک کے دونوں طرف پارکنگ منع (divieto di sosta) کے خاتمے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क के दोनों तरफ पार्किंग मना (divieto di sosta) के खत्म होने का संकेत देता है।"
+  },
+  "b:19884": {
+    "en": "The sign shown indicates that the obligation to maintain the safe following distance (distanza di sicurezza) has ended.",
+    "pa": "Dikhaya gaya sign dassda aa ke safe faasla (distanza di sicurezza) rakhna hun zaroori nahi reha",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ محفوظ فاصلہ (distanza di sicurezza) برقرار رکھنے کی پابندی ختم ہو گئی ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि सुरक्षित दूरी (distanza di sicurezza) बनाए रखने की मजबूरी खत्म हो गई है।"
+  },
+  "b:19885": {
+    "en": "The sign shown indicates the end of the no parking (divieto di sosta) ban in a second row.",
+    "pa": "Dikhaya gaya sign dooji fila vich parking mana (divieto di sosta) khatam hon da ishara aa",
+    "ur": "دکھایا گیا نشان دوسری لائن (seconda fila) میں پارکنگ منع (divieto di sosta) کے خاتمے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न दूसरी लाइन (seconda fila) में पार्किंग मना (divieto di sosta) के खत्म होने का संकेत देता है।"
+  },
+  "b:19886": {
+    "en": "In the presence of the sign shown, a lorry with trailer (autotreno) with a maximum laden mass of 44 tonnes can overtake a car.",
+    "pa": "Je eh sign (segnale) dikh reha hove, te 44 ton mass wala trailer wala truck (autotreno) ikk car nu overtake kar sakda aa",
+    "ur": "دکھائے گئے نشان کی موجودگی میں، 44 ٹن کے پورے بوجھ کے ساتھ وزن (massa a pieno carico) والا ٹریلر والا ٹرک (autotreno) ایک کار کو اوورٹیک (sorpassare) کر سکتا ہے۔",
+    "hi": "दिखाए गए चिह्न की मौजूदगी में, 44 टन के पूरे भार सहित वज़न (massa a pieno carico) वाला ट्रेलर वाला ट्रक (autotreno) एक कार को ओवरटेक (sorpassare) कर सकता है।"
+  },
+  "b:19887": {
+    "en": "The sign shown indicates the end of the overtaking (sorpasso) ban previously imposed.",
+    "pa": "Dassya gaya sign pehlan lagayi gayi overtake (sorpasso) di manahi de khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان (segnale) اس اوورٹیک کرنے (sorpasso) کی پابندی کے خاتمے کو ظاہر کرتا ہے جو پہلے لگائی گئی تھی۔",
+    "hi": "दिखाया गया चिह्न (segnale) उस ओवरटेक (sorpasso) की पाबंदी के खत्म होने को बताता है जो पहले लगाई गई थी।"
+  },
+  "b:19888": {
+    "en": "In the presence of the sign shown, a lorry can overtake a bus.",
+    "pa": "Je eh sign (segnale) maujood hove, te ikk truck autobus nu overtake kar sakda aa",
+    "ur": "دکھائے گئے نشان کی موجودگی میں، ایک ٹرک ایک بس کو اوورٹیک (sorpassare) کر سکتا ہے۔",
+    "hi": "दिखाए गए चिह्न की मौजूदगी में, एक ट्रक एक बस को ओवरटेक (sorpassare) कर सकता है।"
+  },
+  "b:19889": {
+    "en": "The sign shown indicates the end of the overtaking ban for goods vehicles with a maximum laden mass greater than 3.5 tonnes.",
+    "pa": "Dikhaya gaya sign eh dasda aa ke 3.5 ton ton zyada poore load naal wazan wale saman vehicles layi overtake karan di manahi khatam ho gayi aa",
+    "ur": "دکھایا گیا نشان 3.5 ٹن سے زیادہ کے پورے بوجھ کے ساتھ وزن (massa a pieno carico) والے سامان (merci) کے گاڑیوں کے لیے اوورٹیک (sorpassare) کرنے کی پابندی کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न 3.5 टन से ज़्यादा के पूरे भार सहित वज़न (massa a pieno carico) वाले माल (merci) के वाहनों के लिए ओवरटेक (sorpassare) करने की पाबंदी के खत्म होने को दर्शाता है।"
+  },
+  "b:19890": {
+    "en": "The sign shown is an 'end of rules' sign.",
+    "pa": "Dikhaya gaya sign fine prescrizione (rules khatam hon da) da sign aa",
+    "ur": "دکھایا گیا نشان پابندیوں کے خاتمے کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न नियमों के खत्म होने का चिह्न है।"
+  },
+  "b:19891": {
+    "en": "In the presence of the sign shown, the passage of lorries with trailers (autotreni), articulated buses (autosnodati), and articulated lorries (autoarticolati) is forbidden.",
+    "pa": "Je eh sign (segnale) dikhya hoye, te trailer wala truck (autotreno), jor wali lambi bus (autosnodato), te semi-trailer wala truck (autoarticolato) da langhna mana aa",
+    "ur": "دکھائے گئے نشان کی موجودگی میں، ٹریلر والے ٹرک (autotreni)، جوڑ والی لمبی بس (autosnodati) اور سیمی ٹریلر والے ٹرک (autoarticolati) کا گزرنا (transito) منع ہے۔",
+    "hi": "दिखाए गए चिह्न की मौजूदगी में, ट्रेलर वाले ट्रक (autotreni), जोड़ वाली लंबी बस (autosnodato) और सेमी-ट्रेलर वाले ट्रक (autoarticolato) का गुज़रना (transito) मना है।"
+  },
+  "b:19892": {
+    "en": "In the presence of the sign shown, cars must overtake lorries in the right lane.",
+    "pa": "Je eh sign (segnale) dikh reha hove, te car-an nu truck-an nu sajje lane vich overtake karna chahida aa",
+    "ur": "دکھائے گئے نشان کی موجودگی میں، کاروں کو دائیں (destra) لین میں ٹرکوں کو اوورٹیک (sorpassare) کرنا چاہیے۔",
+    "hi": "दिखाए गए चिह्न की मौजूदगी में, कारों को दाईं (destra) लेन में ट्रक को ओवरटेक (sorpassare) करना चाहिए।"
+  },
+  "b:19893": {
+    "en": "The sign shown indicates the end of the overtaking ban for buses with a maximum laden mass greater than 3.5 tonnes.",
+    "pa": "Is sign da matlab ae ke 3.5 ton ton zyada poore load naal wazan waliyan busan layi overtake karan di manahi khatam ho gayi aa",
+    "ur": "دکھایا گیا نشان 3.5 ٹن سے زیادہ کے پورے بوجھ کے ساتھ وزن (massa a pieno carico) والی بسوں کے لیے اوورٹیک (sorpassare) کرنے کی پابندی کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न 3.5 टन से ज़्यादा के पूरे भार सहित वज़न (massa a pieno carico) वाली बसों के लिए ओवरटेक (sorpassare) करने की पाबंदी के खत्म होने को दर्शाता है।"
+  },
+  "b:19894": {
+    "en": "The sign shown is a danger sign (segnale di pericolo).",
+    "pa": "Dikhaya gaya sign khatre da sign (segnale di pericolo) aa",
+    "ur": "دکھایا گیا نشان خطرے کا نشان (segnale di pericolo) ہے۔",
+    "hi": "दिखाया गया निशान खतरे का निशान (segnale di pericolo) है।"
+  },
+  "b:19895": {
+    "en": "The sign shown does not apply to lorries with a total mass (massa complessiva) of 7 tonnes.",
+    "pa": "Dikhaya gaya sign 7 tonne kul wazan (massa complessiva) wale truck'an layi nahi hai",
+    "ur": "دکھایا گیا نشان (segnale) ان ٹرکوں (autocarri) کے لیے نہیں ہے جن کا کل وزن (massa complessiva) 7 ٹن ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) उन ट्रकों (autocarri) के लिए नहीं है जिनका कुल वज़न (massa complessiva) 7 टन है।"
+  },
+  "b:19896": {
+    "en": "The sign shown is placed in places where parking is prohibited",
+    "pa": "Dassya gaya sign unna thavan te laya gaya aa jithe parking (sosta) mana hai",
+    "ur": "دکھایا گیا نشان ان جگہوں پر لگایا جاتا ہے جہاں پارکنگ (sosta) منع ہے",
+    "hi": "दिखाया गया चिह्न उन जगहों पर लगाया जाता है जहाँ पार्किंग (sosta) मना है"
+  },
+  "b:19897": {
+    "en": "The sign shown prohibits parking on urban roads from 8.00 to 20.00, unless otherwise indicated",
+    "pa": "Dassya hoya sign shehar diyan sadkan te 8.00 ton 20.00 vaje tak parking mana karda aa, je koi hor sign na laggya hove",
+    "ur": "دکھایا گیا نشان شہر کی سڑکوں پر صبح 8.00 سے رات 20.00 تک پارکنگ (sosta) منع کرتا ہے، جب تک کہ کوئی اور ہدایت نہ دی گئی ہو",
+    "hi": "दिखाया गया चिह्न शहरी सड़कों पर सुबह 8.00 से रात 20.00 बजे तक पार्किंग (sosta) मना करता है, जब तक कि कोई और निर्देश न दिया गया हो"
+  },
+  "b:19898": {
+    "en": "The sign shown can be supplemented by panels to indicate its start, continuation or end",
+    "pa": "Dikhaya gaya sign panels naal supplement kita ja sakda aa taakay isda shuru, agge chalna ya khatam hona dassaya ja sakke",
+    "ur": "دکھایا گیا نشان مزید پلیٹوں کے ذریعے شروع ہونے، جاری رہنے یا ختم ہونے کی نشاندہی کے لیے استعمال کیا جا سکتا ہے",
+    "hi": "दिखाया गया चिह्न शुरू होने, जारी रहने या खत्म होने को बताने के लिए और प्लेटों के साथ लगाया जा सकता है"
+  },
+  "b:19899": {
+    "en": "The sign shown stops being valid after the first intersection, if not repeated",
+    "pa": "Is sign di validity pehle chowk ton baad khatam ho jandi aa, je eh dobara na laya gaya hove",
+    "ur": "دکھایا گیا نشان پہلے چوراہے (incrocio) کے بعد ختم ہو جاتا ہے، اگر اسے دوبارہ نہ لگایا جائے",
+    "hi": "दिखाया गया चिह्न पहले चौराहे (incrocio) के बाद खत्म हो जाता है, अगर उसे दोबारा न लगाया जाए"
+  },
+  "b:19900": {
+    "en": "The sign shown allows a short stop (fermata)",
+    "pa": "Dikhaya gaya sign thori der rukna (fermata) ijazat denda aa",
+    "ur": "دکھایا گیا نشان تھوڑی دیر رکنے (fermata) کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न थोड़ी देर रुकने (fermata) की अनुमति देता है"
+  },
+  "b:19901": {
+    "en": "The sign shown allows parking in the previous section",
+    "pa": "Dassya hoya sign pehlan wale hisse vich parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان پچھلے حصے میں پارکنگ (sosta) کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न पिछले हिस्से में पार्किंग (sosta) की अनुमति देता है"
+  },
+  "b:19902": {
+    "en": "The sign shown, if combined with other information, can forbid parking in built-up areas from 0.00 to 24.00.",
+    "pa": "Eh sign, je hor information naal milaya jave, shehri ilaqiyan vich 0.00 ton 24.00 tak parking mana kar sakda aa",
+    "ur": "دکھایا گیا نشان، اگر اس کے ساتھ مزید معلومات لکھی ہوں، تو آبادی کے علاقوں (centri abitati) میں رات 0.00 سے 24.00 تک پارکنگ (sosta) منع کر سکتا ہے۔",
+    "hi": "दिखाया गया चिह्न, अगर इसके साथ और जानकारी लिखी हो, तो आबादी वाले क्षेत्र (centri abitati) में 0.00 से 24.00 तक पार्किंग (sosta) मना कर सकता है।"
+  },
+  "b:19903": {
+    "en": "The sign shown, if placed on the left side of a one-way street, also forbids parking on the right side.",
+    "pa": "Dikhaya gaya sign, je ikk-tarfa sadak di khabbi side te laya jave, te sajji side te vi parking mana karda aa",
+    "ur": "دکھایا گیا نشان، اگر ایک طرفہ (senso unico) سڑک کی بائیں طرف (lato sinistro) لگایا جائے، تو یہ دائیں طرف (lato destro) بھی پارکنگ (sosta) منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न, अगर एकतरफ़ा (senso unico) सड़क की बाईं तरफ़ (lato sinistro) लगाया जाए, तो यह दाईं तरफ़ (lato destro) भी पार्किंग (sosta) मना करता है।"
+  },
+  "b:19904": {
+    "en": "The sign shown forbids parking on the previous section of the road.",
+    "pa": "Dassya hoya sign agge wale hisse te parking mana karda aa",
+    "ur": "دکھایا گیا نشان پچھلے حصے میں پارکنگ (sosta) منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पिछले हिस्से में पार्किंग (sosta) मना करता है।"
+  },
+  "b:19905": {
+    "en": "The sign shown warns of a no stopping (divieto di fermata) ahead.",
+    "pa": "Dikhaya gaya sign agge ton rukna mana (divieto di fermata) di khabardar karda aa",
+    "ur": "دکھایا گیا نشان آگے رکنا منع (divieto di fermata) ہونے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न आगे रुकना मना (divieto di fermata) होने की चेतावनी देता है।"
+  },
+  "b:19906": {
+    "en": "The sign shown does not apply to motorcycles (motocicli) and mopeds (ciclomotori).",
+    "pa": "Dikhaya gaya sign motorcycle (motocicli) te moped (ciclomotori) layi nahi hai",
+    "ur": "دکھایا گیا نشان موٹر سائیکل (motocicli) اور موپیڈ (ciclomotori) کے لیے نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न मोटरसाइकिल (motocicli) और मोपेड (ciclomotori) के लिए नहीं है।"
+  },
+  "b:19907": {
+    "en": "When the sign shown is present, the forced removal of the vehicle is always required.",
+    "pa": "Je eh sign maujood aa, te gaddi nu zabardasti hatauna hamesha zaroori aa",
+    "ur": "جب دکھایا گیا نشان موجود ہو، تو گاڑی کو زبردستی ہٹانا ہمیشہ ضروری ہوتا ہے۔",
+    "hi": "जब दिखाया गया चिह्न मौजूद हो, तो गाड़ी को ज़बरदस्ती हटाना हमेशा ज़रूरी होता है।"
+  },
+  "b:19908": {
+    "en": "The sign shown indicates that parking is regulated by using paid parking meters.",
+    "pa": "Eh sign dassda aa ke parking paid parchimetri de istemal naal regulate kiti gayi aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ پارکنگ (sosta) کے لیے پیسے والے پارکنگ میٹر استعمال کرنا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि पार्किंग (sosta) के लिए पैसे वाले पार्किंग मीटर का इस्तेमाल करना ज़रूरी है।"
+  },
+  "b:19909": {
+    "en": "The sign shown allows parking for residents.",
+    "pa": "Dikhaya gaya sign residentan nu parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان رہائشیوں کو پارکنگ (sosta) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न रहने वालों को पार्किंग (sosta) की अनुमति देता है।"
+  },
+  "b:19910": {
+    "en": "The sign shown allows parking by showing the ticket issued by a parking meter.",
+    "pa": "Dikhaya gaya sign parking meter ton mili hoyi ticket dikha ke parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان پارکنگ میٹر سے ملنے والی ٹکٹ دکھا کر پارکنگ (sosta) کرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न पार्किंग मीटर से मिली टिकट दिखाकर पार्किंग (sosta) करने की अनुमति देता है।"
+  },
+  "b:19911": {
+    "en": "The sign shown forbids parking (sosta), but not a short stop (fermata).",
+    "pa": "Dikhaya gaya sign parking (sosta) mana karda aa, par thori der rukna (fermata) mana nahi karda",
+    "ur": "دکھایا گیا نشان پارکنگ (sosta) منع کرتا ہے، لیکن تھوڑی دیر رکنا (fermata) نہیں۔",
+    "hi": "दिखाया गया चिह्न पार्किंग (sosta) मना करता है, लेकिन थोड़ी देर रुकना (fermata) नहीं।"
+  },
+  "b:19912": {
+    "en": "The sign shown marks areas where it is forbidden to leave a vehicle in sosta (parking).",
+    "pa": "Dassya hoya sign ohna areas nu dassda aa jithe gaddi parking (sosta) vich chadna mana aa",
+    "ur": "دکھایا گیا نشان ان علاقوں کی نشاندہی کرتا ہے جہاں گاڑی پارکنگ (sosta) میں چھوڑنا منع ہے۔",
+    "hi": "दिखाया गया चिह्न उन इलाकों को दर्शाता है जहाँ गाड़ी पार्किंग (sosta) में छोड़ना मना है।"
+  },
+  "b:19913": {
+    "en": "The sign shown, on extraurbane (outside built-up areas) roads, indicates a permanent divieto di sosta (no parking) if there are no extra signs.",
+    "pa": "Eh sign, shehar ton bahar waliyan sadkan te, permanent divieto di sosta (parking no) dasda aa je hor koi extra signs na hon",
+    "ur": "دکھایا گیا نشان، شہر سے باہر (extraurbane) سڑکوں پر، اگر کوئی اضافی نشان نہ ہو تو مستقل پارکنگ (divieto di sosta) کی ممانعت ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न, शहर से बाहर (extraurbane) सड़कों पर, अगर कोई अतिरिक्त संकेत न हो, तो स्थायी पार्किंग मना (divieto di sosta) होने का संकेत देता है।"
+  },
+  "b:19914": {
+    "en": "The sign (A), if combined with panel (B), indicates a zone where divieto di sosta (no parking) applies.",
+    "pa": "Sign (A), je panel (B) naal milaya jave, te oh zone dassda aa jithe parking mana (divieto di sosta) aa",
+    "ur": "نشان (A)، اگر پینل (B) کے ساتھ ہو، تو ایک ایسا علاقہ ظاہر کرتا ہے جہاں پارکنگ منع (divieto di sosta) ہے۔",
+    "hi": "चिह्न (A), अगर पैनल (B) के साथ हो, तो एक ऐसा इलाका दर्शाता है जहाँ पार्किंग मना (divieto di sosta) है।"
+  },
+  "b:19915": {
+    "en": "The sign (A), if combined with panel (B), indicates a zone where divieto di sosta (no parking) applies, with removal of the vehicle.",
+    "pa": "Sign (A), je panel (B) naal milaya jave, te eh ikk aisi jagah dasda aa jithe parking mana (divieto di sosta) aa, te gaddi hata ditti javegi",
+    "ur": "نشان (A)، اگر پینل (B) کے ساتھ ہو، تو ایک ایسا علاقہ ظاہر کرتا ہے جہاں پارکنگ منع (divieto di sosta) ہے، اور گاڑی ہٹائی جا سکتی ہے۔",
+    "hi": "चिह्न (A), अगर पैनल (B) के साथ हो, तो एक ऐसा इलाका दर्शाता है जहाँ पार्किंग मना (divieto di sosta) है, और गाड़ी हटाई जा सकती है।"
+  },
+  "b:19916": {
+    "en": "The sign shown forbids sosta (parking) on the side of the road where it is placed.",
+    "pa": "Dassya gaya sign us sadak di side te parking (sosta) manaa karda aa jithe eh laggaya hoya aa",
+    "ur": "دکھایا گیا نشان سڑک کی اس سائیڈ پر پارکنگ (sosta) کرنے سے منع کرتا ہے جہاں یہ لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क की उस तरफ पार्किंग (sosta) करने से मना करता है जहाँ यह लगा हुआ है।"
+  },
+  "b:19917": {
+    "en": "The sign (A) with panel (B) forbids sosta (parking) only on working days.",
+    "pa": "Sign (A) te panel (B) sirf working days te parking (sosta) mana karda aa",
+    "ur": "نشان (A) پینل (B) کے ساتھ صرف کام کے دنوں میں پارکنگ (sosta) کرنے سے منع کرتا ہے۔",
+    "hi": "चिह्न (A) पैनल (B) के साथ केवल काम के दिनों में पार्किंग (sosta) करने से मना करता है।"
+  },
+  "b:19918": {
+    "en": "The sign (A), combined with the panel (B), indicates a FORCED REMOVAL ZONE.",
+    "pa": "Sign (A), panel (B) naal mil ke, ZONA RIMOZIONE COATTA (zabardasti gaddi hataun wala ilaqa) dassda aa",
+    "ur": "نشان (A)، پینل (B) کے ساتھ مل کر، ایک زبردستی گاڑی ہٹانے کا علاقہ (FORCED REMOVAL ZONE) بتاتا ہے۔",
+    "hi": "साइन (A), पैनल (B) के साथ मिलकर, एक ज़बरदस्ती गाड़ी हटाने का ज़ोन (FORCED REMOVAL ZONE) बताता है।"
+  },
+  "b:19920": {
+    "en": "The sign shown, on roads outside built-up areas, allows parking after 20.00.",
+    "pa": "Is sign naal, shehar ton bahar waliyan sadkan te, 20.00 de baad parking kar sakde ne",
+    "ur": "دکھایا گیا نشان، شہر سے باہر کی سڑکوں پر، رات 20.00 کے بعد پارکنگ کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न, शहर से बाहर की सड़कों पर, रात 20.00 के बाद पार्किंग की अनुमति देता है।"
+  },
+  "b:19921": {
+    "en": "The sign shown allows parking only for two-wheeled vehicles.",
+    "pa": "Is sign naal sirf do pahiyan waliyan gaddiyan nu hi parking di ijazat aa",
+    "ur": "دکھایا گیا نشان صرف دو پہیوں والی گاڑیوں کو پارکنگ کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल दो पहियों वाले वाहनों को पार्किंग की अनुमति देता है।"
+  },
+  "b:19922": {
+    "en": "The sign shown allows parking for quadricycles with a motor.",
+    "pa": "Dassya gaya sign motor wale quadricicli layi parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان موٹر والے کوادریسائیکلز (quadricycles) کو پارکنگ کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोटर वाले क्वाड्रिसाइकिल (quadricycles) को पार्किंग की अनुमति देता है।"
+  },
+  "b:19923": {
+    "en": "The sign shown, in urban centres, requires no parking from 20.00 to 8.00, unless otherwise indicated.",
+    "pa": "Is sign da matlab aa, shehar de andar, raat de 20.00 ton saver de 8.00 vaje tak parking mana aa, je koi hor sign na laggya hove",
+    "ur": "دکھایا گیا نشان، شہر کے اندر، رات 20.00 سے صبح 8.00 تک پارکنگ منع کرتا ہے، جب تک کہ کوئی اور ہدایت نہ دی گئی ہو۔",
+    "hi": "दिखाया गया चिह्न, शहर के अंदर, रात 20.00 से सुबह 8.00 तक पार्किंग मना करता है, जब तक कि कोई और निर्देश न दिया गया हो।"
+  },
+  "b:19924": {
+    "en": "The sign shown indicates that parking is regulated by a time disc.",
+    "pa": "Dassya gaya sign dassda aa ke parking disco orario (time disc) de naal regulate kiti gayi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ پارکنگ ٹائم ڈسک (time disc) کے ذریعے کنٹرول کی جاتی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि पार्किंग टाइम डिस्क (time disc) के ज़रिए रेगुलेट की जाती है।"
+  },
+  "b:19925": {
+    "en": "The sign (A), if combined with the panel (B), is a permanent no parking (divieto di sosta) sign.",
+    "pa": "Sign (A), je panel (B) naal milaya jave, te eh permanent parking mana (divieto di sosta) aa",
+    "ur": "نشان (A)، اگر پینل (B) کے ساتھ ملا ہوا ہو، تو یہ مستقل پارکنگ منع (divieto di sosta) کا نشان ہے۔",
+    "hi": "निशान (A), अगर पैनल (B) के साथ लगा हो, तो यह परमानेंट पार्किंग मना (divieto di sosta) का निशान है।"
+  },
+  "b:19926": {
+    "en": "The sign shown, if properly combined, can prohibit parking in double rows.",
+    "pa": "Eh sign, je sahi tareeke naal hor sign naal milaya jave, double fila vich parking mana kar sakda aa",
+    "ur": "دکھایا گیا نشان، اگر صحیح طریقے سے ملا ہوا ہو، تو ڈبل لائن میں پارکنگ (sosta) پر پابندی لگا سکتا ہے۔",
+    "hi": "दिखाया गया निशान, अगर सही तरीके से लगा हो, तो डबल लाइन में पार्किंग (sosta) पर रोक लगा सकता है।"
+  },
+  "b:19927": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:19928": {
+    "en": "The sign shown is not placed in places where, as a general rule, there is no parking (divieto di sosta).",
+    "pa": "Dikhaya gaya sign unna thavan te nahi laya gaya jithe aam rule mutabiq parking mana (divieto di sosta) hunda aa",
+    "ur": "دکھایا گیا نشان ان جگہوں پر نہیں لگایا جاتا جہاں عام اصول کے مطابق پارکنگ منع (divieto di sosta) ہے۔",
+    "hi": "दिखाया गया चिह्न उन जगहों पर नहीं लगाया जाता जहाँ सामान्य नियम के अनुसार पार्किंग मना (divieto di sosta) है।"
+  },
+  "b:19929": {
+    "en": "The sign shown forbids leaving the vehicle for a long time.",
+    "pa": "Dassya hoya sign gaddi nu zyada der layi chad ke rakhna mana karda aa",
+    "ur": "دکھایا گیا نشان گاڑی کو طویل وقت کے لیے چھوڑنا منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ी को लंबे समय के लिए छोड़ना मना करता है।"
+  },
+  "b:19930": {
+    "en": "The sign shown, placed in built-up areas (centri abitati), normally forbids parking from 8.00 to 20.00.",
+    "pa": "Eh sign, jo shehri ilaqa (centri abitati) vich laya gaya ae, aam taur te 8.00 ton 20.00 tak parking (sosta) mana karda ae",
+    "ur": "دکھایا گیا نشان، جو آبادی کے علاقوں (centri abitati) میں لگا ہو، عام طور پر صبح 8.00 سے رات 20.00 تک پارکنگ منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न, जो आबादी वाले क्षेत्रों (centri abitati) में लगा हो, आमतौर पर 8.00 से 20.00 बजे तक पार्किंग मना करता है।"
+  },
+  "b:19931": {
+    "en": "The sign (A), combined with panel (B), allows parking for buses.",
+    "pa": "Sign (A), panel (B) naal mil ke, busan layi parking di ijazat denda aa",
+    "ur": "نشان (A)، پینل (B) کے ساتھ مل کر، بسوں کو پارکنگ (sosta) کی اجازت دیتا ہے۔",
+    "hi": "चिह्न (A), पैनल (B) के साथ मिलकर, बसों को पार्किंग (sosta) की अनुमति देता है।"
+  },
+  "b:19932": {
+    "en": "The sign (A), combined with panel (B), forbids parking only on public holidays.",
+    "pa": "Sign (A), panel (B) naal mil ke, sirf chuttiyan de dinan vich parking mana karda aa",
+    "ur": "نشان (A)، پینل (B) کے ساتھ مل کر، صرف سرکاری چھٹیوں کے دنوں میں پارکنگ (sosta) منع کرتا ہے۔",
+    "hi": "चिह्न (A), पैनल (B) के साथ मिलकर, केवल सार्वजनिक छुट्टियों के दिनों में पार्किंग (sosta) मना करता है।"
+  },
+  "b:19933": {
+    "en": "The sign shown forbids parking (sosta) but not a short stop (fermata).",
+    "pa": "Dikhaya gaya sign parking (sosta) mana karda aa par thori der rukna (fermata) nahi",
+    "ur": "دکھایا گیا نشان پارکنگ (sosta) منع کرتا ہے لیکن تھوڑی دیر رکنا (fermata) منع نہیں کرتا۔",
+    "hi": "दिखाया गया चिह्न पार्किंग (sosta) मना करता है लेकिन थोड़ी देर रुकना (fermata) मना नहीं करता है।"
+  },
+  "b:19934": {
+    "en": "The sign shown forbids the temporary stopping of driving to let passengers get in and out.",
+    "pa": "Dassya gaya sign passengers de charhan te utran layi gaddi nu temporary rokna mana karda aa",
+    "ur": "دکھایا گیا نشان مسافروں کے چڑھنے اور اترنے کے لیے گاڑی کو عارضی طور پر روکنے سے منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न यात्रियों के चढ़ने और उतरने के लिए गाड़ी को अस्थायी रूप से रोकने से मना करता है।"
+  },
+  "b:19935": {
+    "en": "On extraurbane (outside built-up areas) roads, the sign shown is valid only during the day.",
+    "pa": "Shehar ton bahar diyan sadkan te, eh sign sirf din de vele hi valid aa",
+    "ur": "شہر سے باہر (extraurbane) سڑکوں پر، دکھایا گیا نشان صرف دن کے وقت کے لیے ہے۔",
+    "hi": "शहर से बाहर (extraurbane) सड़कों पर, दिखाया गया चिह्न केवल दिन के समय के लिए मान्य है।"
+  },
+  "b:19936": {
+    "en": "The sign shown forbids parking on both sides of the carriageway.",
+    "pa": "Dassya gaya sign carreggiata de dono paasiyan te vehicles di parking mana karda aa",
+    "ur": "دکھایا گیا نشان کیرج وے (carreggiata) کے دونوں طرف پارکنگ (sosta) کرنے سے منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न कैरिजवे (carreggiata) के दोनों तरफ पार्किंग (sosta) करने से मना करता है।"
+  },
+  "b:19937": {
+    "en": "The sign shown allows parking for buses.",
+    "pa": "Dikhaya gaya sign busan di parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان بسوں کے لیے پارکنگ (sosta) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न बसों के लिए पार्किंग (sosta) की अनुमति देता है।"
+  },
+  "b:19938": {
+    "en": "The sign shown allows parking for mopeds (ciclomotori).",
+    "pa": "Dassya gaya sign moped (ciclomotori) di parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان موپیڈ (ciclomotori) کے لیے پارکنگ (sosta) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोपेड (ciclomotori) के लिए पार्किंग (sosta) की अनुमति देता है।"
+  },
+  "b:19939": {
+    "en": "The sign shown forbids a temporary stop of the vehicle's movement.",
+    "pa": "Dassya hoya sign gaddi di movement nu temporary rokna mana karda aa",
+    "ur": "دکھایا گیا نشان گاڑی کی حرکت کو عارضی طور پر روکنے سے منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ी की मूवमेंट को अस्थायी रूप से रोकने से मना करता है।"
+  },
+  "b:19940": {
+    "en": "The sign shown forbids the voluntary fermata (short stop) of all vehicles.",
+    "pa": "Dikhaya gaya sign saare vehicles di thori der rukna (fermata) mana karda aa",
+    "ur": "دکھایا گیا نشان تمام گاڑیوں کے لیے خود سے تھوڑی دیر رکنا (fermata) منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न सभी गाड़ियों के लिए अपनी मर्जी से थोड़ी देर रुकना (fermata) मना करता है।"
+  },
+  "b:19941": {
+    "en": "On the roads where it is placed, the sign shown is valid 24 hours a day.",
+    "pa": "Jina sadakan te eh sign laya gaya ae, ohna sadakan te eh sign 24 ghante valid aa",
+    "ur": "جن سڑکوں پر یہ نشان لگا ہے، دکھایا گیا نشان 24 گھنٹے کارآمد ہے۔",
+    "hi": "जिन सड़कों पर यह लगा है, दिखाया गया चिह्न 24 घंटे मान्य है।"
+  },
+  "b:19942": {
+    "en": "The sign shown forbids sosta (parking), but allows fermata (short stop).",
+    "pa": "Dassya gaya sign parking (sosta) mana karda aa, par thori der rukna (fermata) ijazat dinda aa",
+    "ur": "دکھایا گیا نشان پارکنگ (sosta) منع کرتا ہے، لیکن تھوڑی دیر رکنا (fermata) اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न पार्किंग (sosta) मना करता है, लेकिन थोड़ी देर रुकना (fermata) की अनुमति देता है।"
+  },
+  "b:19943": {
+    "en": "On urban roads, the sign shown indicates that the divieto di fermata (no stopping) is in force from 8.00 to 20.00.",
+    "pa": "Shehar diyan sadkan te, eh sign dassda aa ke rukna mana (divieto di fermata) savere 8.00 ton raat de 20.00 tak hai",
+    "ur": "شہری سڑکوں پر، دکھایا گیا نشان یہ بتاتا ہے کہ رکنا منع (divieto di fermata) صبح 8.00 سے رات 20.00 تک ہے۔",
+    "hi": "शहरी सड़कों पर, दिखाया गया चिह्न यह बताता है कि रुकना मना (divieto di fermata) सुबह 8.00 से रात 20.00 तक लागू है।"
+  },
+  "b:19944": {
+    "en": "The sign shown allows fermata (short stop) to let passengers get in or out.",
+    "pa": "Dassya gaya sign passengers nu chadhne ya utarne layi thori der rukna (fermata) di ijazat denda aa",
+    "ur": "دکھایا گیا نشان مسافروں کو چڑھانے یا اتارنے کے لیے تھوڑی دیر رکنا (fermata) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न यात्रियों को चढ़ाने या उतारने के लिए थोड़ी देर रुकना (fermata) की अनुमति देता है।"
+  },
+  "b:19945": {
+    "en": "The sign shown allows a short stop (fermata) if the vehicle does not obstruct the traffic (circolazione).",
+    "pa": "Dassya hoya sign thori der rukna (fermata) ijazat denda aa je gaddi traffic (circolazione) vich rukawat na paave",
+    "ur": "دکھایا گیا نشان (segnale) تھوڑی دیر رکنے (fermata) کی اجازت دیتا ہے اگر گاڑی ٹریفک (circolazione) میں رکاوٹ نہ ڈالے۔",
+    "hi": "दिखाया गया चिह्न (segnale) थोड़ी देर रुकने (fermata) की अनुमति देता है यदि वाहन ट्रैफ़िक (circolazione) में बाधा न डाले।"
+  },
+  "b:19946": {
+    "en": "The sign shown forbids parking both during the day and at night, even in built-up areas (centri abitati)",
+    "pa": "Dassya gaya sign din te raat dono vele parking te mana hai, shehri ilaqa (centri abitati) vich vi",
+    "ur": "دکھایا گیا نشان دن اور رات دونوں وقت پارکنگ (sosta) کرنے سے منع کرتا ہے، آبادی کے علاقوں (centri abitati) میں بھی۔",
+    "hi": "दिखाया गया चिह्न दिन और रात दोनों समय पार्किंग (sosta) करने से मना करता है, आबादी वाले क्षेत्रों (centri abitati) में भी।"
+  },
+  "b:19947": {
+    "en": "The sign shown forbids a short stop (fermata) for all vehicles",
+    "pa": "Is sign vich dikhaya gaya sign saariyan gaddiyan layi thori der rukna (fermata) mana karda aa",
+    "ur": "دکھایا گیا نشان تمام گاڑیوں کے لیے تھوڑی دیر رکنا (fermata) منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न सभी वाहनों के लिए थोड़ी देर रुकना (fermata) मना करता है।"
+  },
+  "b:19948": {
+    "en": "The sign shown, if there are no extra written instructions, is valid for the full 24 hours",
+    "pa": "Eh sign, je koi hor likhiya hoya na hove, poore 24 ghantay layi valid aa",
+    "ur": "دکھایا گیا نشان، اگر اس پر کوئی اضافی تحریر نہ ہو، تو پورے 24 گھنٹوں کے لیے لاگو ہوتا ہے۔",
+    "hi": "दिखाया गया चिह्न, अगर उस पर कोई अतिरिक्त लिखावट न हो, तो पूरे 24 घंटों के लिए लागू होता है।"
+  },
+  "b:19949": {
+    "en": "The sign shown forbids any voluntary short stop (fermata) of the vehicle",
+    "pa": "Dikhaya gaya sign gaddi di thori der rukna (fermata) manaa karda aa",
+    "ur": "دکھایا گیا نشان گاڑی کا اپنی مرضی سے تھوڑی دیر رکنا (fermata) منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ी का अपनी मर्जी से थोड़ी देर रुकना (fermata) मना करता है।"
+  },
+  "b:19950": {
+    "en": "When the sign shown is present, the forced removal of the vehicle is always ordered",
+    "pa": "Je eh sign (segnale) maujood hove, te gaddi nu zabardasti hatwauna hamesha zaroori aa",
+    "ur": "جب دکھایا گیا نشان موجود ہو، تو ہمیشہ گاڑی کو زبردستی ہٹانے کا حکم دیا جاتا ہے۔",
+    "hi": "जब दिखाया गया चिह्न मौजूद हो, तो हमेशा गाड़ी को ज़बरदस्ती हटाने का आदेश दिया जाता है।"
+  },
+  "b:19951": {
+    "en": "The sign (A), if combined with panel (B), forbids a short stop (fermata) in the previous section",
+    "pa": "Sign (A), je panel (B) naal milaya jave, te pehlan wale hisse vich thori der rukna (fermata) mana karda aa",
+    "ur": "نشان (A)، اگر پینل (B) کے ساتھ ہو، تو پچھلے حصے میں تھوڑی دیر رکنا (fermata) منع کرتا ہے۔",
+    "hi": "चिह्न (A), अगर पैनल (B) के साथ हो, तो पिछले हिस्से में थोड़ी देर रुकना (fermata) मना करता है।"
+  },
+  "b:19952": {
+    "en": "The sign (A), if combined with panel (B), indicates the end of the no stopping and no parking (divieto di fermata e di sosta) rules.",
+    "pa": "Sign (A), je panel (B) naal milaya jave, te rukna mana (divieto di fermata) te parking (sosta) di pabandi khatam hon da pata dinda aa",
+    "ur": "نشان (A)، اگر پینل (B) کے ساتھ ہو، تو اس کا مطلب ہے کہ رکنا منع (divieto di fermata) اور پارکنگ منع (divieto di sosta) کا حکم ختم ہو گیا ہے۔",
+    "hi": "निशान (A), अगर पैनल (B) के साथ हो, तो इसका मतलब है कि रुकना मना (divieto di fermata) और पार्किंग मना (divieto di sosta) का नियम खत्म हो गया है।"
+  },
+  "b:19953": {
+    "en": "The sign shown forbids a short stop (fermata), but allows parking (sosta).",
+    "pa": "Is sign vich thori der rukna (fermata) mana aa, par parking (sosta) di ijazat aa",
+    "ur": "دکھایا گیا نشان تھوڑی دیر رکنا (fermata) منع کرتا ہے، لیکن پارکنگ (sosta) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न थोड़ी देर रुकना (fermata) मना करता है, लेकिन पार्किंग (sosta) की अनुमति देता है।"
+  },
+  "b:19954": {
+    "en": "The sign shown does not apply to buses.",
+    "pa": "Dikhaya gaya sign busan layi nahi hai",
+    "ur": "دکھایا گیا نشان بسوں کے لیے نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न बसों के लिए नहीं है।"
+  },
+  "b:19955": {
+    "en": "The sign shown does not apply to taxis.",
+    "pa": "Dikhaya gaya sign taxi-an layi nahi aa",
+    "ur": "دکھایا گیا نشان ٹیکسیوں کے لیے نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न टैक्सियों के लिए नहीं है।"
+  },
+  "b:19956": {
+    "en": "The sign shown is a warning of no parking (divieto di sosta).",
+    "pa": "Dikhaya gaya sign parking mana (divieto di sosta) di pehlan di chetavni aa",
+    "ur": "دکھایا گیا نشان پارکنگ منع (divieto di sosta) ہونے کا پیشگی نشان ہے۔",
+    "hi": "दिखाया गया चिह्न पार्किंग मना (divieto di sosta) होने की चेतावनी है।"
+  },
+  "b:19957": {
+    "en": "The sign shown is valid only on working days, unless stated otherwise.",
+    "pa": "Dikhaya gaya sign sirf working days te valid aa, je koi hor gal na likhi hoye",
+    "ur": "دکھایا گیا نشان صرف کام کے دنوں (working days) میں لاگو ہوتا ہے، جب تک کہ کچھ اور نہ لکھا ہو۔",
+    "hi": "दिखाया गया चिह्न केवल काम के दिनों (working days) में लागू होता है, जब तक कि कुछ और न लिखा हो।"
+  },
+  "b:19958": {
+    "en": "The sign shown allows a short stop (fermata) of the vehicle for passengers to get in or out.",
+    "pa": "Dassya gaya sign gaddi nu thori der rukna (fermata) ijazat denda aa passengers nu chadhne te utarne layi",
+    "ur": "دکھایا گیا نشان گاڑی کو تھوڑی دیر رکنے (fermata) کی اجازت دیتا ہے تاکہ مسافر سوار یا اتر سکیں۔",
+    "hi": "दिखाया गया चिह्न गाड़ी को थोड़ी देर रुकने (fermata) की अनुमति देता है ताकि यात्री चढ़ या उतर सकें।"
+  },
+  "b:19959": {
+    "en": "The sign shown warns of the end of the no parking (divieto di sosta) zone.",
+    "pa": "Dikhaya gaya sign agge ton parking mana (divieto di sosta) khatam hon di khabar dinda aa",
+    "ur": "دکھایا گیا نشان پارکنگ منع (divieto di sosta) کے ختم ہونے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पार्किंग मना (divieto di sosta) के खत्म होने की चेतावनी देता है।"
+  },
+  "b:19960": {
+    "en": "The sign shown indicates an authorized parking area.",
+    "pa": "Dassya hoya sign ikk authorized parking (parcheggio autorizzato) nu dassda aa",
+    "ur": "دکھایا گیا نشان (segnale) ایک اجازت یافتہ پارکنگ کی جگہ کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) एक अधिकृत पार्किंग क्षेत्र को दर्शाता है।"
+  },
+  "b:19961": {
+    "en": "The sign shown indicates an area equipped and organised for parking for an indefinite time, unless otherwise indicated.",
+    "pa": "Dassya gaya sign ikk ajeha area dassda aa jo parking layi tyaar te organized aa, jadon tak koi hor sign na hoye",
+    "ur": "دکھایا گیا نشان (segnale) ایک ایسی جگہ کو ظاہر کرتا ہے جو بغیر کسی وقت کی پابندی کے گاڑی کھڑی کرنے کے لیے تیار اور منظم ہے، جب تک کہ کوئی اور ہدایت نہ دی گئی ہو۔",
+    "hi": "दिखाया गया चिह्न (segnale) एक ऐसे क्षेत्र को दर्शाता है जो बिना किसी समय की पाबंदी के गाड़ी खड़ी करने के लिए तैयार और व्यवस्थित है, जब तक कि कोई और निर्देश न दिया गया हो।"
+  },
+  "b:19962": {
+    "en": "The sign shown indicates a parking area and can be combined with a panel that shows the distance.",
+    "pa": "Dassya gaya sign parking area dassda aa te is naal ikk panel vi laya ja sakda aa jo distance dassda hove",
+    "ur": "دکھایا گیا نشان (segnale) ایک پارکنگ ایریا کو ظاہر کرتا ہے اور اس کے ساتھ ایک ایسا پینل لگایا جا سکتا ہے جو فاصلہ بتاتا ہو۔",
+    "hi": "दिखाया गया चिह्न (segnale) एक पार्किंग क्षेत्र को दर्शाता है और इसके साथ एक पैनल लगाया जा सकता है जो दूरी बताता हो।"
+  },
+  "b:19963": {
+    "en": "The sign shown indicates a parking area and can be combined with a panel that shows the categories it is reserved for.",
+    "pa": "Dikhaya gaya sign parking area dasda aa te is naal ikk panel vi laya ja sakda aa jo ohna categories nu dasda ae jinna layi eh reserved aa",
+    "ur": "دکھایا گیا نشان (segnale) ایک پارکنگ ایریا کو ظاہر کرتا ہے اور اس کے ساتھ ایک ایسا پینل لگایا جا سکتا ہے جو ان لوگوں یا چیزوں کے گروہ (categories) کو بتاتا ہو جن کے لیے یہ جگہ مخصوص ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) एक पार्किंग क्षेत्र को दर्शाता है और इसके साथ एक पैनल लगाया जा सकता है जो उन श्रेणियों (categories) को बताता हो जिनके लिए यह आरक्षित है।"
+  },
+  "b:19964": {
+    "en": "The sign shown indicates a parking area and can be combined with a panel that shows the categories of vehicles excluded.",
+    "pa": "Dikhaya gaya sign parking area dassda aa te is naal ikk panel vi laya ja sakda aa jo ohna vehicles di categories dassda ae jinna nu mana kita gaya hove",
+    "ur": "دکھایا گیا نشان (segnale) ایک پارکنگ ایریا کو ظاہر کرتا ہے اور اس کے ساتھ ایک ایسا پینل لگایا جا سکتا ہے جو ان گاڑیوں کے گروہ (categories) کو بتاتا ہو جنہیں وہاں کھڑا کرنے کی اجازت نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) एक पार्किंग क्षेत्र को दर्शाता है और इसके साथ एक पैनल लगाया जा सकता है जो उन वाहनों की श्रेणियों (categories) को बताता हो जिन्हें रोका नहीं जा सकता।"
+  },
+  "b:19965": {
+    "en": "The sign shown indicates a parking area and can be combined with a panel that shows the time limit.",
+    "pa": "Dikhaya gaya sign parking area dasda aa te is naal ikk panel vi laya ja sakda aa jo time di limit dasda hove",
+    "ur": "دکھایا گیا نشان (segnale) ایک پارکنگ ایریا کو ظاہر کرتا ہے اور اس کے ساتھ ایک ایسا پینل لگایا جا سکتا ہے جو وقت کی پابندی بتاتا ہو۔",
+    "hi": "दिखाया गया चिह्न (segnale) एक पार्किंग क्षेत्र को दर्शाता है और इसके साथ एक पैनल लगाया जा सकता है जो समय की सीमा बताता हो।"
+  },
+  "b:19966": {
+    "en": "The sign shown indicates a parking area and can be combined with a panel showing the time and the prices.",
+    "pa": "Dikhaya gaya sign parking area dassda aa te isnu ikk panel naal jora ja sakda aa jo time te rates dassda hove",
+    "ur": "دکھایا گیا نشان پارکنگ ایریا کو ظاہر کرتا ہے اور اس کے ساتھ ایک ایسا پینل لگایا جا سکتا ہے جس پر وقت اور ریٹ لکھے ہوں",
+    "hi": "दिखाया गया चिह्न पार्किंग एरिया को दर्शाता है और इसके साथ एक ऐसा पैनल लगाया जा सकता है जिस पर समय और रेट लिखे हों"
+  },
+  "b:19967": {
+    "en": "The sign shown indicates a parking area and can be combined with a panel showing how vehicles must be arranged.",
+    "pa": "Dassya gaya sign parking area dassda aa te isnu ikk panel naal jora ja sakda aa jo vehicles di arrangement dassda hove",
+    "ur": "دکھایا گیا نشان پارکنگ ایریا کو ظاہر کرتا ہے اور اس کے ساتھ ایک ایسا پینل لگایا جا سکتا ہے جو گاڑیوں کی ترتیب بتاتا ہو",
+    "hi": "दिखाया गया चिह्न पार्किंग एरिया को दर्शाता है और इसके साथ एक ऐसा पैनल लगाया जा सकता है जो गाड़ियों की सेटिंग (disposizione) बताता हो"
+  },
+  "b:19968": {
+    "en": "The sign shown indicates a parking area with a parking meter.",
+    "pa": "Dassya gaya sign parking (sosta) area dassda aa jithe parchimetro (parking meter) laggya hoye.",
+    "ur": "دکھایا گیا نشان پارکنگ میٹر کے ساتھ پارکنگ ایریا کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न पार्किंग मीटर के साथ पार्किंग एरिया को दर्शाता है"
+  },
+  "b:19969": {
+    "en": "The sign shown indicates that parking is allowed from 8.00 to 20.00.",
+    "pa": "Dassya gaya sign dassda aa ke parking 8.00 ton 20.00 tak allowed aa",
+    "ur": "دکھایا گیا نشان ظاہر کرتا ہے کہ 8.00 سے 20.00 تک پارکنگ کی اجازت ہے",
+    "hi": "दिखाया गया चिह्न दर्शाता है कि 8.00 से 20.00 तक पार्किंग की अनुमति है"
+  },
+  "b:19970": {
+    "en": "The sign shown indicates an area where parking is possible for a maximum of one hour.",
+    "pa": "Dassya gaya sign ikk ajehe area nu dikhaunda aa jithe parking zyada ton zyada ikk ghante layi ho sakdi aa",
+    "ur": "دکھایا گیا نشان ایک ایسا ایریا ظاہر کرتا ہے جہاں زیادہ سے زیادہ ایک گھنٹے کے لیے پارکنگ ممکن ہے",
+    "hi": "दिखाया गया चिह्न एक ऐसा एरिया दर्शाता है जहाँ ज़्यादा से ज़्यादा एक घंटे के लिए पार्किंग मुमकिन है"
+  },
+  "b:19971": {
+    "en": "The sign shown indicates free parking, but with no stopping.",
+    "pa": "Eh sign dikhaunda aa ke parking free aa, par rukna mana aa",
+    "ur": "دکھایا گیا نشان فری پارکنگ کو ظاہر کرتا ہے، لیکن رکنا منع (divieto di fermata) ہے",
+    "hi": "दिखाया गया चिह्न फ्री पार्किंग को दर्शाता है, लेकिन रुकना मना (divieto di fermata) है"
+  },
+  "b:19972": {
+    "en": "The sign shown indicates a parking area reserved for State Police vehicles",
+    "pa": "Dikhaya gaya sign eh dassda aa ke eh parking area sirf State Police diyan gaddiyan layi reserved aa",
+    "ur": "دکھایا گیا نشان پولیس کی گاڑیوں کے لیے مخصوص پارکنگ ایریا کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न पुलिस की गाड़ियों के लिए आरक्षित पार्किंग एरिया को दर्शाता है"
+  },
+  "b:19973": {
+    "en": "The sign shown indicates a parking area and can be combined with a panel that shows the available space",
+    "pa": "Dassya gaya sign parking area dassda aa te isnu ikk panel naal jora ja sakda aa jo khali jagah dassda hove",
+    "ur": "دکھایا گیا نشان پارکنگ ایریا کو ظاہر کرتا ہے اور اس کے ساتھ ایک ایسا پینل لگایا جا سکتا ہے جو دستیاب جگہ بتاتا ہو",
+    "hi": "दिखाया गया चिह्न पार्किंग एरिया को दर्शाता है और इसके साथ एक ऐसा पैनल लगाया जा सकता है जो खाली जगह बताता हो"
+  },
+  "b:19974": {
+    "en": "The sign shown indicates a parking area and can be combined with a rule to leave the key in the ignition",
+    "pa": "Dassya gaya sign parking area dassda aa te isnu chabi ignition (quadro) vich chadhan de rule naal jodea ja sakda aa",
+    "ur": "دکھایا گیا نشان پارکنگ ایریا کو ظاہر کرتا ہے اور اس کے ساتھ چابی اگنیشن (quadro) میں چھوڑنے کی ہدایت لگائی جا سکتی ہے",
+    "hi": "दिखाया गया चिह्न पार्किंग एरिया को दर्शाता है और इसके साथ चाबी इग्निशन (quadro) में छोड़ने का नियम लगाया जा सकता है"
+  },
+  "b:19975": {
+    "en": "The sign shown warns of a parking (sosta) in the direction of the arrow.",
+    "pa": "Dikhaya gaya sign agge ton khabardar karda aa ke teer (freccia) di direction vich parking (sosta) aa",
+    "ur": "دکھایا گیا نشان خبردار کرتا ہے کہ تیر کے رخ پر پارکنگ (sosta) ہے۔",
+    "hi": "दिखाया गया चिह्न चेतावनी देता है कि तीर की दिशा में पार्किंग (sosta) है।"
+  },
+  "b:19976": {
+    "en": "The sign shown warns of a parking (sosta) zone when moving in the direction of the arrow.",
+    "pa": "Dikhaya gaya sign agge ton khabardar karda aa ke teer di direction vich jande hoye parking (sosta) zone aa",
+    "ur": "دکھایا گیا نشان تیر کے رخ پر چلتے ہوئے پارکنگ (sosta) ایریا سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न तीर की दिशा में चलते हुए पार्किंग (sosta) ज़ोन की चेतावनी देता है।"
+  },
+  "b:19977": {
+    "en": "The sign shown warns of a parking (sosta) in 300 metres in the direction of the arrow.",
+    "pa": "Dikhaya gaya sign agge ton khabardar karda aa ke teer di direction vich 300 metres baad parking (sosta) aa",
+    "ur": "دکھایا گیا نشان تیر کے رخ پر 300 میٹر کے بعد پارکنگ (sosta) سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न तीर की दिशा में 300 मीटर पर पार्किंग (sosta) की चेतावनी देता है।"
+  },
+  "b:19978": {
+    "en": "The sign shown warns of a first aid post in the direction of the arrow.",
+    "pa": "Ditta hoya sign agge ton khabardar karda aa ke teer (freccia) di direction vich pronto soccorso (first aid post) aa",
+    "ur": "دکھایا گیا نشان تیر کے رخ پر فرسٹ ایڈ (pronto soccorso) پوسٹ سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न तीर की दिशा में फर्स्ट एड (pronto soccorso) पोस्ट की चेतावनी देता है।"
+  },
+  "b:19979": {
+    "en": "The sign shown warns of no parking (sosta) in the direction of the arrow.",
+    "pa": "Dikhaya gaya sign agge ton khabardar karda aa ke teer di direction vich parking (sosta) mana hai",
+    "ur": "دکھایا گیا نشان تیر کی سمت میں پارکنگ منع ہونے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न तीर की दिशा में पार्किंग (sosta) की मनाही की चेतावनी देता है।"
+  },
+  "b:19980": {
+    "en": "The sign shown warns that stopping and parking (sosta) are forbidden in the direction of the arrow.",
+    "pa": "Dassya hoya sign agge ton khabardar karda aa ke arrow di direction vich sosta (parking) te parking dono mana ne",
+    "ur": "دکھایا گیا نشان خبردار کرتا ہے کہ تیر کے رخ پر رکنا اور پارکنگ (sosta) منع ہے۔",
+    "hi": "दिखाया गया चिह्न चेतावनी देता है कि तीर की दिशा में रुकना और पार्किंग (sosta) मना है।"
+  },
+  "b:19981": {
+    "en": "The sign shown warns of something ahead to proceed further because the parking is reserved",
+    "pa": "Dikhaya gaya sign agge ton khabardar karda aa ke agge vadho kyunke parking reserved aa",
+    "ur": "دکھایا گیا نشان (segnale) آگے آنے والی چیز سے خبردار کرتا ہے کہ آگے بڑھیں کیونکہ پارکنگ مخصوص ہے",
+    "hi": "दिखाया गया चिह्न (segnale) आगे आने वाली चीज़ की चेतावनी देता है कि आगे बढ़ें क्योंकि पार्किंग आरक्षित है"
+  },
+  "b:19982": {
+    "en": "The sign shown forbids parking in the place where it is placed.",
+    "pa": "Dassya hoya sign us jagah te parking mana karda aa jithe eh laya gaya aa",
+    "ur": "دکھایا گیا نشان اس جگہ پر پارکنگ (sosta) کرنے سے منع کرتا ہے جہاں اسے لگایا گیا ہے۔",
+    "hi": "दिखाया गया चिह्न उस जगह पर पार्किंग (sosta) करने से मना करता है जहाँ इसे लगाया गया है।"
+  },
+  "b:19983": {
+    "en": "The sign shown indicates the area for vehicle access to side properties.",
+    "pa": "Dassya gaya sign eh dassda aa ke eh area side waliyan properties vich gaddiyan de access layi aa",
+    "ur": "دکھایا گیا نشان سائیڈ والی پراپرٹی میں گاڑیوں کے داخلے کا علاقہ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न साइड की प्रॉपर्टी में गाड़ियों के आने-जाने का इलाका बताता है।"
+  },
+  "b:19984": {
+    "en": "The sign shown indicates the exit of a vehicle entrance (passo carrabile).",
+    "pa": "Dikhaya gaya sign gaddiyan da gate (passo carrabile) nikalne da rasta dasda aa",
+    "ur": "دکھایا گیا نشان گاڑیوں کے گیٹ (passo carrabile) کا باہر نکلنے کا راستہ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ियों का गेट (passo carrabile) का बाहर निकलने का रास्ता बताता है।"
+  },
+  "b:19985": {
+    "en": "The sign shown allows a short stop (fermata), as long as the vehicle does not cause an obstruction.",
+    "pa": "Dassya gaya sign thori der rukna (fermata) ijazat denda aa, bas shart eh aa ke gaddi raste vich rukawat na bane",
+    "ur": "دکھایا گیا نشان تھوڑی دیر رکنے (fermata) کی اجازت دیتا ہے، بشرطیکہ گاڑی راستہ نہ روکے۔",
+    "hi": "दिखाया गया चिह्न थोड़ी देर रुकने (fermata) की अनुमति देता है, बशर्ते कि गाड़ी रुकावट न पैदा करे।"
+  },
+  "b:19986": {
+    "en": "The sign shown, to be valid, must contain the indication of the authority that granted the authorization, the number and the year of issue.",
+    "pa": "Is sign nu valid hon layi, us authority da zikar hona chahida aa jis ne ijazat ditti ae, naal hi number te saal (anno) vi hona chahida aa",
+    "ur": "دکھایا گیا نشان، درست ہونے کے لیے، اس ادارے کا نام، نمبر اور جاری کرنے کا سال ہونا چاہیے جس نے اجازت دی ہے۔",
+    "hi": "दिखाया गया चिह्न, सही होने के लिए, उस संस्था का नाम, नंबर और जारी करने का साल होना चाहिए जिसने अनुमति दी है।"
+  },
+  "b:19987": {
+    "en": "The sign shown is placed only on urban roads.",
+    "pa": "Dassya hoya sign sirf shehar waliyan sadkan te laggaya hoya aa",
+    "ur": "دکھایا گیا نشان صرف شہر کی سڑکوں پر لگایا جاتا ہے۔",
+    "hi": "दिखाया गया चिह्न सिर्फ शहर की सड़कों पर लगाया जाता है।"
+  },
+  "b:19988": {
+    "en": "The sign shown is valid only during the day",
+    "pa": "Dassya hoya sign sirf din de vele hi valid aa",
+    "ur": "دکھایا گیا نشان صرف دن کے وقت کے لیے ہے",
+    "hi": "दिखाया गया चिह्न केवल दिन के समय के लिए मान्य है"
+  },
+  "b:19989": {
+    "en": "The sign shown is valid only during night hours",
+    "pa": "Dassya hoya sign sirf raat de velle hi valid aa",
+    "ur": "دکھایا گیا نشان صرف رات کے وقت ہی کارآمد ہے",
+    "hi": "दिखाया गया चिह्न सिर्फ रात के समय ही मान्य है"
+  },
+  "b:19990": {
+    "en": "The sign shown allows parking for certain categories of vehicles",
+    "pa": "Dassya hoya sign khaas qism diyan gaddiyan layi parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان گاڑیوں کے مخصوص گروہوں کو پارکنگ کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न गाड़ियों की कुछ खास श्रेणियों को पार्किंग की अनुमति देता है"
+  },
+  "b:19991": {
+    "en": "The sign shown allows parking to emergency vehicles that are not on duty",
+    "pa": "Is sign naal emergency medical service waliyan gaddiyan nu parking di ijazat hai je oh duty te nahi ne",
+    "ur": "دکھایا گیا نشان ان ایمرجنسی گاڑیوں کو پارکنگ کی اجازت دیتا ہے جو ڈیوٹی پر نہیں ہیں",
+    "hi": "दिखाया गया चिह्न उन इमरजेंसी गाड़ियों को पार्किंग की अनुमति देता है जो ड्यूटी पर नहीं हैं"
+  },
+  "b:19992": {
+    "en": "The sign shown allows parking for vehicles serving disabled people who have the special permit.",
+    "pa": "Is sign naal unhan gaddiyan nu parking di ijazat hai jo khaas permit (contrassegno) rakhan wale mazoor lokan di seva layi ne",
+    "ur": "دکھایا گیا نشان ان گاڑیوں کو پارکنگ کی اجازت دیتا ہے جو خصوصی پرمٹ والے معذور افراد کی خدمت کے لیے ہیں۔",
+    "hi": "दिखाया गया चिह्न उन गाड़ियों को पार्किंग की अनुमति देता है जो खास परमिट वाले विकलांग लोगों की सेवा के लिए हैं।"
+  },
+  "b:19993": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:19994": {
+    "en": "The sign shown represents a specific exception to the no parking (divieto di sosta) rule.",
+    "pa": "Eh sign parking mana (divieto di sosta) de niyam vich ik khaas exception dasda aa",
+    "ur": "دکھایا گیا نشان پارکنگ منع (divieto di sosta) کے قانون میں ایک خاص استثنیٰ ہے۔",
+    "hi": "दिखाया गया चिह्न पार्किंग मना (divieto di sosta) के नियम में एक खास छूट है।"
+  },
+  "b:19995": {
+    "en": "The sign shown does not allow parking for vehicles other than those serving disabled people.",
+    "pa": "Is sign da matlab ae ke disabled lokan di seva layi vartay hoye vehicles ton ilawa hor kise vi vehicle layi parking di ijazat nahi aa",
+    "ur": "دکھایا گیا نشان معذور افراد کی خدمت کرنے والی گاڑیوں کے علاوہ کسی اور گاڑی کو پارکنگ کی اجازت نہیں دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न विकलांग लोगों की सेवा करने वाली गाड़ियों के अलावा किसी और गाड़ी को पार्किंग की अनुमति नहीं देता है।"
+  },
+  "b:19996": {
+    "en": "The sign shown allows parking for school buses.",
+    "pa": "Dassya hoya sign scuolabus (school bus) layi parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان اسکول بسوں کو پارکنگ کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न स्कूल बसों को पार्किंग की अनुमति देता है।"
+  },
+  "b:19997": {
+    "en": "The sign shown indicates a lane (corsia) reserved for vehicles serving disabled people.",
+    "pa": "Eh sign dasda aa ke eh lane (corsia) sirf unna gaddiyan layi hai jo invalide (mazoor) lokan di seva kardiyan ne",
+    "ur": "دکھایا گیا نشان ایک ایسی لین (corsia) کی نشاندہی کرتا ہے جو معذور افراد کی خدمت کرنے والی گاڑیوں کے لیے مخصوص ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसी लेन (corsia) बताता है जो विकलांग लोगों की सेवा करने वाली गाड़ियों के लिए आरक्षित है।"
+  },
+  "b:19998": {
+    "en": "The sign shown is a no parking (divieto di sosta) for vehicles serving disabled people, and it shows the nearest parking.",
+    "pa": "Is photo vich jo sign aa, oh invalidi (apahaj) di service waliyan gaddiyan layi parking mana (divieto di sosta) aa, te eh sab ton kol wali parking dasda aa",
+    "ur": "دکھایا گیا نشان معذور افراد کی خدمت کرنے والی گاڑیوں کے لیے پارکنگ منع (divieto di sosta) ہے، اور یہ قریب ترین پارکنگ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न विकलांग लोगों की सेवा करने वाली गाड़ियों के लिए पार्किंग मना (divieto di sosta) है, और यह सबसे पास वाली पार्किंग दिखाता है।"
+  },
+  "b:19999": {
+    "en": "The sign shown gives advance warning of a zone where regular traffic is forbidden because it is equipped for disabled people.",
+    "pa": "Dikhaya gaya sign pehlan ton khabardar karda aa ke agge aisi zone aa jithe aam traffic mana hai kyunke oh disabled lokan layi tyar kiti gayi aa",
+    "ur": "دکھایا گیا نشان پہلے سے خبردار کرتا ہے کہ یہ علاقہ عام ٹریفک کے لیے بند ہے کیونکہ یہ معذور افراد کے لیے بنایا گیا ہے۔",
+    "hi": "दिखाया गया चिह्न पहले से चेतावनी देता है कि यह इलाका आम ट्रैफिक के लिए मना है क्योंकि यह विकलांग लोगों के लिए बनाया गया है।"
+  },
+  "b:20000": {
+    "en": "The sign shown, on the road where it is placed, allows passage only to vehicles serving disabled people.",
+    "pa": "Is sign di wajah ton, jis sadak te eh laggaya hoya aa, sirf unna gaddiyan nu langhne di ijazat aa jo invalide (mazoor) lokan di seva layi ne",
+    "ur": "دکھایا گیا نشان، جس سڑک پر لگا ہے، صرف ان گاڑیوں کو گزرنے کی اجازت دیتا ہے جو معذور افراد کی خدمت کے لیے ہیں۔",
+    "hi": "दिखाया गया चिह्न, जिस सड़क पर लगा है, केवल विकलांग लोगों की सेवा करने वाले वाहनों को गुज़रने की अनुमति देता है।"
+  },
+  "b:20001": {
+    "en": "The sign shown allows parking for mopeds and motorcycles.",
+    "pa": "Dassya gaya sign moped te motorcycle layi parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان موپیڈ اور موٹر سائیکل کے لیے پارکنگ کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न मोपेड और मोटरसाइकिल के लिए पार्किंग की अनुमति देता है।"
+  },
+  "b:20002": {
+    "en": "The sign shown allows parking by showing the ticket issued by a parking meter.",
+    "pa": "Dikhaya gaya sign parking meter ton mili hoyi ticket dikha ke parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان پارکنگ میٹر سے ملنے والی ٹکٹ دکھا کر پارکنگ (sosta) کرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न पार्किंग मीटर से मिली टिकट दिखाकर पार्किंग (sosta) करने की अनुमति देता है।"
+  },
+  "b:20003": {
+    "en": "The sign shown represents a regulation of parking (sosta).",
+    "pa": "Dikhaya gaya sign parking (sosta) de rules nu represent karda aa",
+    "ur": "دکھایا گیا نشان پارکنگ (sosta) کی ترتیب کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पार्किंग (sosta) के नियम को दर्शाता है।"
+  },
+  "b:20004": {
+    "en": "The sign shown allows parking (sosta) from 9.00 to 17.00.",
+    "pa": "Dikhaya gaya sign 9.00 ton 17.00 tak parking (sosta) di ijazat denda aa",
+    "ur": "دکھایا گیا نشان 9.00 سے 17.00 تک پارکنگ (sosta) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न 9.00 से 17.00 तक पार्किंग (sosta) की अनुमति देता है।"
+  },
+  "b:20005": {
+    "en": "The sign shown forbids parking (sosta) from 17.00 to 20.00.",
+    "pa": "Dassya hoya sign 17.00 ton 20.00 tak parking (sosta) mana karda aa",
+    "ur": "دکھایا گیا نشان 17.00 سے 20.00 تک پارکنگ (sosta) منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न 17.00 से 20.00 तक पार्किंग (sosta) मना करता है।"
+  },
+  "b:20006": {
+    "en": "The sign shown allows parking (sosta) during some hours and forbids it during others.",
+    "pa": "Dassya hoya sign kujh ghantiyan vich parking (sosta) di ijazat denda aa te dooje ghantiyan vich mana karda aa",
+    "ur": "دکھایا گیا نشان کچھ گھنٹوں میں پارکنگ (sosta) کی اجازت دیتا ہے اور دوسرے گھنٹوں میں منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न कुछ घंटों में पार्किंग (sosta) की अनुमति देता है और अन्य घंटों में मना करता है।"
+  },
+  "b:20007": {
+    "en": "The sign shown allows parking (sosta) from 20.00 to 7.00.",
+    "pa": "Dikhaya gaya sign raati 20.00 ton savere 7.00 tak parking (sosta) di ijazat denda aa",
+    "ur": "دکھایا گیا نشان 20.00 سے 7.00 تک پارکنگ (sosta) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न 20.00 से 7.00 तक पार्किंग (sosta) की अनुमति देता है।"
+  },
+  "b:20008": {
+    "en": "The sign shown forbids parking (sosta) from 7.00 to 9.00.",
+    "pa": "Dassya hoya sign 7.00 ton 9.00 tak parking (sosta) mana karda aa",
+    "ur": "دکھایا گیا نشان 7.00 سے 9.00 تک پارکنگ (sosta) منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न 7.00 से 9.00 तक पार्किंग (sosta) मना करता है।"
+  },
+  "b:20009": {
+    "en": "The sign shown, in built-up areas, allows parking from 20.00 to 8.00.",
+    "pa": "Dikhaya gaya sign, shehri ilaqa vich, 20.00 ton 8.00 tak parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان، آبادی کے علاقوں (centri abitati) میں، رات 20.00 سے صبح 8.00 تک پارکنگ (sosta) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया निशान, आबादी वाले क्षेत्र (centri abitati) में, रात 20.00 से सुबह 8.00 तक पार्किंग (sosta) की अनुमति देता है।"
+  },
+  "b:20010": {
+    "en": "The sign shown indicates a zone for parking using a parking disc.",
+    "pa": "Ditta hoya sign dassda aa ke eh parking zone aa jithe disco orario (parking disc) istemal karni paindi aa",
+    "ur": "دکھایا گیا نشان ایک ایسا علاقہ بتاتا ہے جہاں پارکنگ (parcheggio) کے لیے ڈسک (disco orario) استعمال کرنا ضروری ہے۔",
+    "hi": "दिखाया गया निशान एक ऐसा क्षेत्र बताता है जहाँ पार्किंग (parcheggio) के लिए पार्किंग डिस्क (disco orario) का इस्तेमाल करना होता है।"
+  },
+  "b:20011": {
+    "en": "The sign shown forbids a short stop of the vehicle between 17.00 and 20.00.",
+    "pa": "Dassya hoya sign 17.00 te 20.00 de vichkar gaddi nu thori der rukna mana karda aa",
+    "ur": "دکھایا گیا نشان شام 17.00 سے رات 20.00 کے درمیان گاڑی کا تھوڑی دیر رکنا (fermata) منع کرتا ہے۔",
+    "hi": "दिखाया गया निशान शाम 17.00 से रात 20.00 के बीच गाड़ी का थोड़ी देर रुकना (fermata) मना करता है।"
+  },
+  "b:20012": {
+    "en": "The sign shown allows parking from 7.00 to 9.00.",
+    "pa": "Dikhaya gaya sign 7.00 ton 9.00 tak parking di ijazat denda aa",
+    "ur": "دکھایا گیا نشان صبح 7.00 سے 9.00 تک پارکنگ (parcheggio) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया निशान सुबह 7.00 से 9.00 तक पार्किंग (parcheggio) की अनुमति देता है।"
+  },
+  "b:20013": {
+    "en": "During the hours when parking is forbidden, the sign shown results in the vehicle being removed.",
+    "pa": "Jina ghanteya vich parking (sosta) mana hai, os sign (segnale) karke gaddi hata ditti jandi aa",
+    "ur": "ان گھنٹوں میں جب پارکنگ (sosta) منع ہے، دکھایا گیا نشان گاڑی کو ہٹوا دینے (rimozione) کا باعث بنتا ہے۔",
+    "hi": "उन घंटों के दौरान जब पार्किंग (sosta) मना है, दिखाया गया निशान गाड़ी को हटवा देने (rimozione) का कारण बनता है।"
+  },
+  "b:20014": {
+    "en": "The sign shown is a TEMPORARY NO PARKING (DIVIETO DI SOSTA TEMPORANEO) sign.",
+    "pa": "Dikhaya gaya sign thorey waqt layi parking mana (DIVIETO DI SOSTA TEMPORANEO) da sign aa",
+    "ur": "دکھایا گیا نشان عارضی طور پر پارکنگ منع ہونے (DIVIETO DI SOSTA TEMPORANEO) کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न अस्थायी रूप से पार्किंग मना (DIVIETO DI SOSTA TEMPORANEO) का चिह्न है।"
+  },
+  "b:20015": {
+    "en": "The sign shown is placed on road sections where mechanical street cleaning operations are carried out.",
+    "pa": "Ditta hoya sign unna sadak de hisseyan vich laya gaya aa jithe sadkan di mechanical safai da kamm kita janda aa",
+    "ur": "دکھایا گیا نشان سڑک کے ان حصوں پر لگایا جاتا ہے جہاں مشینوں سے سڑکوں کی صفائی کی جاتی ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क के उन हिस्सों पर लगाया जाता है जहाँ मशीनों से सड़क की सफाई की जाती है।"
+  },
+  "b:20016": {
+    "en": "The sign shown forbids parking during the periods when mechanical street cleaning is carried out.",
+    "pa": "Eh sign os time parking te mana karda aa jadon sadak di mechanical safai (pulizia meccanica) kiti jandi aa",
+    "ur": "دکھایا گیا نشان ان اوقات میں پارکنگ منع کرتا ہے جب مشینوں سے سڑک کی صفائی کی جاتی ہے۔",
+    "hi": "दिखाया गया चिह्न उन समयों में पार्किंग मना करता है जब मशीनों से सड़क की सफाई की जाती है।"
+  },
+  "b:20017": {
+    "en": "The sign shown, in urban centres, signals a no parking (DIVIETO DI SOSTA) limit to the days and hours indicated.",
+    "pa": "Dikhaya gaya sign, shehar de ilaqiyan vich, parking mana (divieto di sosta) nu sirf ditte gaye dinan te ghantiyan tak limit karda aa",
+    "ur": "دکھایا گیا نشان، شہروں کے اندر، صرف بتائے گئے دنوں اور اوقات میں پارکنگ (DIVIETO DI SOSTA) کی ممانعت کا نشان دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न, शहरों के अंदर, केवल बताए गए दिनों और घंटों तक ही पार्किंग (DIVIETO DI SOSTA) की मनाही का संकेत देता है।"
+  },
+  "b:20018": {
+    "en": "The sign shown indicates the presence of snow ploughs working on the road.",
+    "pa": "Dassya gaya sign eh dassda aa ke sadak te barf saaf karan waliyan machina (macchine sgombraneve) kamm kar rahiyan ne",
+    "ur": "دکھایا گیا نشان سڑک پر برف ہٹانے والی مشینوں کے کام کرنے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क पर बर्फ हटाने वाली मशीनों के काम करने का संकेत देता है।"
+  },
+  "b:20019": {
+    "en": "The sign shown signals that during the indicated hours, there is a NO PARKING (DIVIETO DI SOSTA) for the vehicles shown in the picture.",
+    "pa": "Is sign da matlab aa ke dasse hoye ghanteyan vich, photo vich dikhaye gaye vehicles layi parking mana (DIVIETO DI SOSTA) aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ بتائے گئے اوقات میں، تصویر میں دکھائی گئی گاڑیوں کے لیے پارکنگ (DIVIETO DI SOSTA) منع ہے۔",
+    "hi": "दिखाया गया चिह्न संकेत देता है कि बताए गए घंटों के दौरान, चित्र में दिखाई गई गाड़ियों के लिए पार्किंग (DIVIETO DI SOSTA) मना है।"
+  },
+  "b:20020": {
+    "en": "The sign shown indicates that on the days and at the hours shown, parking is forbidden for cleaning vehicles.",
+    "pa": "Dassya hoya sign eh dassda aa ke dassayian hoyian dinan te dassayian hoyian ghantiyan vich safai waliyan gaddiyan layi parking mana hai",
+    "ur": "تصویر میں دکھایا گیا نشان بتاتا ہے کہ بتائے گئے دنوں اور اوقات میں صفائی کرنے والی گاڑیوں کی پارکنگ (sosta) منع ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि बताए गए दिनों और घंटों में सफाई करने वाली गाड़ियों की पार्किंग (sosta) मना है।"
+  },
+  "b:20021": {
+    "en": "The sign shown indicates the presence of a depot with the probable exit of vehicles for mechanical street cleaning.",
+    "pa": "Dassya gaya sign eh dassda aa ke ethe ikk depot aa jithon sadkan di mechanical safai waliyan gaddiyan nikalne de chances ne",
+    "ur": "تصویر میں دکھایا گیا نشان ایک ڈپو کی موجودگی بتاتا ہے جہاں سے سڑکوں کی میکانکی صفائی کرنے والی گاڑیوں کے نکلنے کا امکان ہے۔",
+    "hi": "दिखाया गया चिह्न एक डिपो की मौजूदगी बताता है जहाँ से सड़कों की मैकेनिकल सफाई करने वाली गाड़ियों के निकलने की संभावना है।"
+  },
+  "b:20022": {
+    "en": "The sign shown forbids passage to lorries with trailer (autotreno) and articulated lorries (autoarticolato).",
+    "pa": "Dassya gaya sign trailer wala truck (autotreno) te semi-trailer wala truck (autoarticolato) nu langhne ton mana karda aa",
+    "ur": "دکھایا گیا نشان ٹریلر والے ٹرک (autotreno) اور سیمی ٹریلر والے ٹرک (autoarticolato) کے گزرنے پر پابندی لگاتا ہے۔",
+    "hi": "दिखाया गया चिह्न ट्रेलर वाले ट्रक (autotreno) और सेमी-ट्रेलर वाले ट्रक (autoarticolato) के गुज़रने पर रोक लगाता है।"
+  },
+  "b:20023": {
+    "en": "When the sign shown is present, passage is forbidden for the types of vehicles shown in the picture.",
+    "pa": "Je eh sign (segnale) maujood aa, te is vich dikhaye gaye vehicles di categories layi langhna mana hai",
+    "ur": "جب دکھایا گیا نشان موجود ہو، تو تصویر میں دکھائی گئی گاڑیوں کی اقسام کے گزرنے پر پابندی ہے۔",
+    "hi": "दिखाए गए चिह्न की मौजूदगी में, तस्वीर में दिखाई गई गाड़ियों की श्रेणियों के गुज़रने पर रोक है।"
+  },
+  "b:20024": {
+    "en": "The sign shown is a prohibition of passage for certain categories of vehicles.",
+    "pa": "Is sign da matlab hai ke kujh khaas qism diyan gaddiyan layi langhna (transito) mana hai",
+    "ur": "دکھایا گیا نشان گاڑیوں کی مخصوص اقسام کے گزرنے پر پابندی ہے۔",
+    "hi": "दिखाया गया चिह्न गाड़ियों की कुछ श्रेणियों के गुज़रने पर रोक है।"
+  },
+  "b:20025": {
+    "en": "The sign shown indicates that the types of vehicles shown in the picture cannot pass.",
+    "pa": "Ditta hoya sign eh dasda aa ke figure vich dikhaye gaye categories de vehicles nahi nikal sakde",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ تصویر میں دکھائی گئی گاڑیوں کی اقسام نہیں گزر سکتیں۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि तस्वीर में दिखाई गई गाड़ियों की श्रेणियां गुज़र नहीं सकतीं।"
+  },
+  "b:20026": {
+    "en": "The sign shown indicates that all vehicles can pass except those of the categories shown in the picture.",
+    "pa": "Dassya gaya sign eh dassda aa ke saariyan gaddiyan nikal sakdiyan ne, siwaye ohna categories di jo figure vich dassiyan ne",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ تصویر میں دکھائی گئی گاڑیوں کی اقسام کے علاوہ تمام گاڑیاں گزر سکتی ہیں۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि तस्वीर में दिखाई गई गाड़ियों की श्रेणियों को छोड़कर सभी गाड़ियाँ गुज़र सकती हैं।"
+  },
+  "b:20027": {
+    "en": "The sign shown indicates a mandatory route for the motor vehicles of the categories shown in the picture.",
+    "pa": "Eh sign dikhaya gaya rasta unna gaddiyan layi zaroori aa jo picture vich dikhayian gayian ne",
+    "ur": "دکھایا گیا نشان تصویر میں دکھائی گئی گاڑیوں کی اقسام کے لیے ایک لازمی راستہ بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न तस्वीर में दिखाई गई गाड़ियों की श्रेणियों के लिए एक ज़रूरी रास्ता बताता है।"
+  },
+  "b:20028": {
+    "en": "The sign shown warns of a parking area for lorries and lorries with trailers (autotreno).",
+    "pa": "Dikhaya gaya sign agge ton truck te trailer wale truck (autotreno) di parking layi khabardar karda aa",
+    "ur": "دکھایا گیا نشان ٹرکوں اور ٹریلر والے ٹرکوں (autotreno) کے لیے پارکنگ سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न ट्रकों और ट्रेलर वाले ट्रक (autotreno) के लिए पार्किंग की चेतावनी देता है।"
+  },
+  "b:20029": {
+    "en": "The sign shown forbids the passage of all vehicles, except for those shown in the picture.",
+    "pa": "Is sign vich dikhaya gaya sign saariyan gaddiyan de langhne te rok lagaunda aa, sirf ohna gaddiyan nu chhad ke jo figure vich dikhayian ne",
+    "ur": "دکھایا گیا نشان تمام گاڑیوں کا گزرنا منع کرتا ہے، سوائے ان کے جو تصویر میں دکھائی گئی ہیں۔",
+    "hi": "दिखाया गया चिह्न सभी वाहनों का गुज़रना मना करता है, सिवाय उन वाहनों के जो चित्र में दिखाए गए हैं।"
+  },
+  "b:20030": {
+    "en": "The sign shown forbids parking for lorries with trailers (autotreno) and articulated lorries (autoarticolato).",
+    "pa": "Dassya gaya sign trailer wala truck (autotreno) te semi-trailer wala truck (autoarticolato) layi parking mana karda aa",
+    "ur": "دکھایا گیا نشان ٹریلر والے ٹرکوں (autotreno) اور سیمی ٹریلر والے ٹرکوں (autoarticolato) کی پارکنگ منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न ट्रेलर वाले ट्रक (autotreno) और सेमी-ट्रेलर वाले ट्रक (autoarticolato) की पार्किंग मना करता है।"
+  },
+  "b:20031": {
+    "en": "The sign shown indicates a no parking (divieto di sosta) for lorries with trailers (autotreno) and articulated lorries (autoarticolato).",
+    "pa": "Dassya gaya sign trailer wala truck (autotreno) te semi-trailer wala truck (autoarticolato) layi parking mana (divieto di sosta) dassda aa",
+    "ur": "دکھایا گیا نشان ٹریلر والے ٹرکوں (autotreno) اور سیمی ٹریلر والے ٹرکوں (autoarticolato) کے لیے پارکنگ منع (divieto di sosta) ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न ट्रेलर वाले ट्रक (autotreno) और सेमी-ट्रेलर वाले ट्रक (autoarticolato) के लिए पार्किंग मना (divieto di sosta) बताता है।"
+  },
+  "b:20032": {
+    "en": "The sign shown warns of a road reserved for the types of vehicles shown in the picture.",
+    "pa": "Dikhaya gaya sign pehlan hi dasda aa ke eh sadak sirf figure vich dikhaye gaye categories de vehicles layi reserved aa",
+    "ur": "دکھایا گیا نشان ایک ایسی سڑک سے خبردار کرتا ہے جو تصویر میں دکھائی گئی گاڑیوں کے لیے مخصوص ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे रास्ते की चेतावनी देता है जो चित्र में दिखाए गए वाहनों के लिए आरक्षित है।"
+  },
+  "b:20033": {
+    "en": "The sign shown warns of something ahead: it is not allowed to go straight.",
+    "pa": "Dassya hoya sign agge ton khabardar karda aa ke sidha agge jana ijazat nahi hai",
+    "ur": "دکھایا گیا نشان آگے آنے والی چیز سے خبردار کرتا ہے کہ سیدھا جانا منع ہے۔",
+    "hi": "दिखाया गया चिह्न आगे आने वाली चीज़ की चेतावनी देता है कि सीधा जाना मना है।"
+  },
+  "b:20034": {
+    "en": "The sign shown warns of something ahead: it is not allowed to turn right.",
+    "pa": "Dikhaya gaya sign agge ton khabardar karda aa ke sajje mudna ijazat nahi hai",
+    "ur": "دکھایا گیا نشان آگے آنے والی چیز سے خبردار کرتا ہے کہ دائیں مڑنا منع ہے۔",
+    "hi": "दिखाया गया चिह्न आगे आने वाली चीज़ की चेतावनी देता है कि दाईं ओर मुड़ना मना है।"
+  },
+  "b:20035": {
+    "en": "The sign shown is placed before an intersection.",
+    "pa": "Dikhaya gaya sign chowk ton pehlan laya gaya aa",
+    "ur": "دکھایا گیا نشان ایک چوراہے سے پہلے لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे से पहले लगा हुआ है।"
+  },
+  "b:20036": {
+    "en": "The sign shown comes before a sign of MANDATORY DIRECTION TO THE LEFT.",
+    "pa": "Dikhaya gaya sign DIREZIONE OBBLIGATORIA A SINISTRA (khabbe vall jana zaroori aa) de sign ton pehlan aaunda aa",
+    "ur": "دکھایا گیا نشان بائیں (SINISTRA) طرف جانے کے لازمی حکم والے نشان سے پہلے آتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं (SINISTRA) ओर जाने के अनिवार्य दिशा वाले निशान से पहले आता है।"
+  },
+  "b:20037": {
+    "en": "The sign shown is a mandatory sign.",
+    "pa": "Dikhaya gaya sign ik mandatory (obbligo) sign aa",
+    "ur": "دکھایا گیا نشان ایک لازمی نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक अनिवार्य चिह्न है।"
+  },
+  "b:20038": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:20039": {
+    "en": "The sign shown warns of something ahead: a one-way street.",
+    "pa": "Dikhaya gaya sign agge ton ikk-tarfa (senso unico) traffic di khabardar karda aa",
+    "ur": "دکھایا گیا نشان آگے آنے والی چیز سے خبردار کرتا ہے: ایک طرفہ (senso unico) راستہ۔",
+    "hi": "दिखाया गया चिह्न आगे आने वाली चीज़ की चेतावनी देता है: एकतरफ़ा (senso unico) रास्ता।"
+  },
+  "b:20040": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20041": {
+    "en": "The sign shown indicates that it is mandatory to pass to the left of the obstacle",
+    "pa": "Dassya gaya sign dassda aa ke rukawat de khabbe paasiyon langna zaroori aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ رکاوٹ کے بائیں طرف سے گزرنا لازمی ہے",
+    "hi": "दिखाया गया चिह्न यह बताता है कि रुकावट के बाईं ओर से गुजरना अनिवार्य है"
+  },
+  "b:20042": {
+    "en": "The sign shown is placed at the beginning of a sloping road",
+    "pa": "Dikhaya gaya sign dhalan wali sadak de shuru vich laya gaya aa",
+    "ur": "دکھایا گیا نشان ڈھلوان والی سڑک کے شروع میں لگا ہوا ہے",
+    "hi": "दिखाया गया चिह्न ढलान वाली सड़क की शुरुआत में लगा है"
+  },
+  "b:20043": {
+    "en": "The sign shown indicates the obligation to change lane",
+    "pa": "Dassya hoya sign lane badalna zaroori dassda aa",
+    "ur": "دکھایا گیا نشان لین (corsia) تبدیل کرنے کا حکم دیتا ہے",
+    "hi": "दिखाया गया चिह्न लेन (corsia) बदलने का आदेश देता है"
+  },
+  "b:20044": {
+    "en": "The sign shown warns of a dangerous curve to the left",
+    "pa": "Dassya hoya sign khabbe paasi ik khatra (pericolosa) morh di pehlan ton warning denda aa",
+    "ur": "دکھایا گیا نشان بائیں طرف ایک خطرناک موڑ کی پیشگی اطلاع دیتا ہے",
+    "hi": "दिखाया गया चिह्न बाईं ओर एक खतरनाक मोड़ की चेतावनी देता है"
+  },
+  "b:20045": {
+    "en": "The sign shown indicates the obligation to continue straight ahead.",
+    "pa": "Dikhaya gaya sign sidha agge jaon di obligation (obbligo) dasda aa",
+    "ur": "دکھایا گیا نشان سیدھا جانے کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सीधा जाने का आदेश देता है।"
+  },
+  "b:20046": {
+    "en": "The sign shown does not allow turning left.",
+    "pa": "Dikhaya gaya sign khabbe mudan di ijazat nahi denda",
+    "ur": "دکھایا گیا نشان بائیں مڑنے کی اجازت نہیں دیتا۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने की अनुमति नहीं देता है।"
+  },
+  "b:20047": {
+    "en": "The sign shown, placed before an intersection, obliges to continue straight ahead.",
+    "pa": "Eh sign, jo ik chowk ton pehlan laya gaya ae, seedha agge nikalna zaroori karda ae",
+    "ur": "دکھایا گیا نشان، جو چوراہے سے پہلے لگا ہو، سیدھا جانے کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न, जो चौराहे से पहले लगा हो, सीधा जाने का आदेश देता है।"
+  },
+  "b:20048": {
+    "en": "The sign shown, at an intersection, does not allow turning right or left.",
+    "pa": "Eh sign, chowk de kol, sajje ya khabbe mudan di ijazat nahi denda",
+    "ur": "دکھایا گیا نشان، چوراہے پر، دائیں یا بائیں مڑنے کی اجازت نہیں دیتا۔",
+    "hi": "दिखाया गया चिह्न, चौराहे पर, दाईं या बाईं ओर मुड़ने की अनुमति नहीं देता है।"
+  },
+  "b:20049": {
+    "en": "The sign shown indicates the only allowed direction.",
+    "pa": "Dikhaya gaya sign sirf iko ijazat wali direction dassda aa",
+    "ur": "دکھایا گیا نشان صرف ایک ہی جانے کی سمت بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल एक ही जाने की दिशा बताता है।"
+  },
+  "b:20050": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:20051": {
+    "en": "The sign shown is a mandatory direction sign.",
+    "pa": "Dikhaya gaya sign ik mandatory direction wala sign aa",
+    "ur": "دکھایا گیا نشان لازمی سمت کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न अनिवार्य दिशा का चिह्न है।"
+  },
+  "b:20052": {
+    "en": "The sign shown is a mandatory sign (segnale di obbligo).",
+    "pa": "Dikhaya gaya sign ik segnale di obbligo (mandatory sign) aa",
+    "ur": "دکھایا گیا نشان ایک لازمی نشان (segnale di obbligo) ہے۔",
+    "hi": "दिखाया गया चिह्न एक अनिवार्य चिह्न (segnale di obbligo) है।"
+  },
+  "b:20053": {
+    "en": "The sign shown does not allow turning right",
+    "pa": "Dikhaya gaya sign sajje mudan di ijazat nahi denda",
+    "ur": "دکھایا گیا نشان دائیں مڑنے کی اجازت نہیں دیتا",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने की अनुमति नहीं देता"
+  },
+  "b:20054": {
+    "en": "The sign shown allows turning right or left",
+    "pa": "Dikhaya gaya sign sajje ya khabbe mudan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان دائیں یا بائیں مڑنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं या बाईं ओर मुड़ने की अनुमति देता है"
+  },
+  "b:20055": {
+    "en": "The sign shown allows turning at the intersection",
+    "pa": "Dikhaya gaya sign chowk te morhni di ijazat denda aa",
+    "ur": "دکھایا گیا نشان چوراہے پر مڑنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न चौराहे पर मुड़ने की अनुमति देता है"
+  },
+  "b:20056": {
+    "en": "The sign shown indicates the start of a one-way traffic",
+    "pa": "Dikhaya gaya sign ikk-tarfa traffic (senso unico) di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان یک طرفہ ٹریفک کے آغاز کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न एकतरफ़ा ट्रैफ़िक की शुरुआत बताता है"
+  },
+  "b:20057": {
+    "en": "The sign shown indicates the end of two-way traffic (doppio senso).",
+    "pa": "Dikhaya gaya sign do-tarfa traffic (doppio senso) de khatam hon nu dasda aa",
+    "ur": "دکھایا گیا نشان دو طرفہ (doppio senso) ٹریفک کے خاتمے کا اشارہ دیتا ہے۔",
+    "hi": "दिखाया गया निशान दोतरफ़ा (doppio senso) ट्रैफ़िक का अंत बताता है।"
+  },
+  "b:20058": {
+    "en": "The sign shown forces driving in a single file",
+    "pa": "Dassya hoya sign sirf ikk qatar vich chalan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان ایک ہی لائن میں چلنے کا حکم دیتا ہے",
+    "hi": "दिखाया गया चिह्न एक ही लाइन में चलने का आदेश देता है"
+  },
+  "b:20059": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20060": {
+    "en": "The sign shown is a prohibition sign.",
+    "pa": "Dikhaya gaya sign ik prohibition (divieto) wala sign aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न रोक लगाने वाला (prohibition) चिह्न है।"
+  },
+  "b:20061": {
+    "en": "The sign shown is a lane sign",
+    "pa": "Dikhaya gaya sign ik lane (corsia) sign aa",
+    "ur": "دکھایا گیا نشان لین (lane) کا نشان ہے",
+    "hi": "दिखाया गया चिह्न लेन (lane) का चिह्न है"
+  },
+  "b:20062": {
+    "en": "The sign shown warns of a recommended direction.",
+    "pa": "Dikhaya gaya sign agge ton ik recommended direction di khabar dinda aa",
+    "ur": "دکھایا گیا نشان ایک مشورہ دی گئی سمت کی خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक सुझाई गई दिशा की चेतावनी देता है।"
+  },
+  "b:20063": {
+    "en": "The sign shown obliges you to turn right or left.",
+    "pa": "Dikhaya gaya sign sajje ya khabbe mudan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان دائیں یا بائیں مڑنے کا پابند کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं या बाईं ओर मुड़ने के लिए मजबूर करता है।"
+  },
+  "b:20064": {
+    "en": "The sign shown excludes the possibility that vehicles come from the front.",
+    "pa": "Dassya hoya sign is gal nu khatam karda aa ke samne ton vehicles aa sakde ne",
+    "ur": "دکھایا گیا نشان اس بات کے امکان کو ختم کرتا ہے کہ سامنے سے گاڑیاں آ سکتی ہیں۔",
+    "hi": "दिखाया गया चिह्न इस बात की संभावना को खत्म करता है कि सामने से गाड़ियाँ आ सकती हैं।"
+  },
+  "b:20065": {
+    "en": "The sign shown indicates a one-way street from the front.",
+    "pa": "Dikhaya gaya sign ikk-tarfa (senso unico) traffic agge ton dassda aa",
+    "ur": "دکھایا گیا نشان سامنے سے یک طرفہ (senso unico) راستہ ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न सामने से एकतरफ़ा (senso unico) रास्ता बताता है।"
+  },
+  "b:20066": {
+    "en": "The sign shown indicates the obligation to turn left.",
+    "pa": "Dassya hoya sign khabbe mudan di ijazat (obbligo) dinda aa",
+    "ur": "دکھایا گیا نشان بائیں مڑنے (svoltare a sinistra) کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने (svoltare a sinistra) का आदेश देता है।"
+  },
+  "b:20067": {
+    "en": "The sign shown does not allow turning right.",
+    "pa": "Dikhaya gaya sign sajje mudan di ijazat nahi denda",
+    "ur": "دکھایا گیا نشان دائیں مڑنے (svoltare a destra) کی اجازت نہیں دیتا۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने (svoltare a destra) की अनुमति नहीं देता है।"
+  },
+  "b:20068": {
+    "en": "The sign shown, placed before an intersection, obliges to turn left.",
+    "pa": "Eh sign, jo chowk ton pehlan laya gaya aa, khabbe mudna zaroori karda aa",
+    "ur": "دکھایا گیا نشان، جو ایک چوراہے (incrocio) سے پہلے لگا ہو، بائیں مڑنے (svoltare a sinistra) کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न, जो एक चौराहे (incrocio) से पहले लगा हो, बाईं ओर मुड़ने (svoltare a sinistra) का आदेश देता है।"
+  },
+  "b:20069": {
+    "en": "The sign shown, at an intersection, does not allow going straight ahead.",
+    "pa": "Is sign da matlab hai ke chowk te sidha agge nahi ja sakde",
+    "ur": "دکھایا گیا نشان، ایک چوراہے (incrocio) پر، سیدھا جانے کی اجازت نہیں دیتا۔",
+    "hi": "दिखाया गया चिह्न, एक चौराहे (incrocio) पर, सीधा जाने की अनुमति नहीं देता है।"
+  },
+  "b:20070": {
+    "en": "The sign shown indicates the only allowed direction.",
+    "pa": "Dikhaya gaya sign sirf iko ijazat wali direction dassda aa",
+    "ur": "دکھایا گیا نشان صرف ایک ہی جانے کی سمت بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल एक ही जाने की दिशा बताता है।"
+  },
+  "b:20071": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:20072": {
+    "en": "The sign shown is a mandatory direction sign.",
+    "pa": "Dikhaya gaya sign ik mandatory direction wala sign aa",
+    "ur": "دکھایا گیا نشان لازمی سمت کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न अनिवार्य दिशा का चिह्न है।"
+  },
+  "b:20073": {
+    "en": "The sign shown is a mandatory sign (segnale di obbligo).",
+    "pa": "Dikhaya gaya sign ik segnale di obbligo (mandatory sign) aa",
+    "ur": "دکھایا گیا نشان ایک لازمی نشان (segnale di obbligo) ہے۔",
+    "hi": "दिखाया गया चिह्न एक अनिवार्य चिह्न (segnale di obbligo) है।"
+  },
+  "b:20074": {
+    "en": "The sign shown allows going straight ahead at the intersection.",
+    "pa": "Dikhaya gaya sign chowk te sidha jaan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان چوراہے (incrocio) پر سیدھا جانے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न चौराहे (incrocio) पर सीधा जाने की अनुमति देता है।"
+  },
+  "b:20075": {
+    "en": "The sign shown allows turning right at the intersection.",
+    "pa": "Dikhaya gaya sign chowk te sajje mudan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان چوراہے (incrocio) پر دائیں مڑنے (svoltare a destra) کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न चौराहे (incrocio) पर दाईं ओर मुड़ने (svoltare a destra) की अनुमति देता है।"
+  },
+  "b:20076": {
+    "en": "The sign shown indicates the start of a one-way traffic (senso unico) after a turn left (svolta a sinistra).",
+    "pa": "Dikhaya gaya sign khabbe mudan (svolta a sinistra) ton baad ikk-tarfa (senso unico) traffic di shuruat dasda aa",
+    "ur": "دکھایا گیا نشان بائیں مڑنے (svolta a sinistra) کے بعد ایک طرفہ (senso unico) ٹریفک (circolazione) کے شروع ہونے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने (svolta a sinistra) के बाद एकतरफ़ा (senso unico) ट्रैफ़िक (circolazione) के शुरू होने को दर्शाता है।"
+  },
+  "b:20077": {
+    "en": "The sign shown indicates the end of two-way traffic (doppio senso) after a turn right (svolta a destra).",
+    "pa": "Dikhaya gaya sign sajje mudan (svolta a destra) ton baad do-tarfa (doppio senso) traffic di khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان دائیں مڑنے (svolta a destra) کے بعد دو طرفہ (doppio senso) ٹریفک (circolazione) کے ختم ہونے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने (svolta a destra) के बाद दोतरफ़ा (doppio senso) ट्रैफ़िक (circolazione) के खत्म होने को दर्शाता है।"
+  },
+  "b:20078": {
+    "en": "The sign shown indicates that it is compulsory to pass on the left (sinistra) of an obstacle placed on the carriageway (carreggiata).",
+    "pa": "Dassya gaya sign eh dassda aa ke carreggiata te rakhi rukawat ton khabbe paasi nikalna zaroori aa",
+    "ur": "دکھایا گیا نشان یہ ظاہر کرتا ہے کہ کیرج وے (carreggiata) پر رکاوٹ کے بائیں (sinistra) طرف سے گزرنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न यह दर्शाता है कि कैरिजवे (carreggiata) पर रखी बाधा के बाईं (sinistra) ओर से गुजरना ज़रूरी है।"
+  },
+  "b:20079": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20080": {
+    "en": "The sign shown is a prohibition sign.",
+    "pa": "Dikhaya gaya sign ik prohibition (divieto) wala sign aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न रोक लगाने वाला (prohibition) चिह्न है।"
+  },
+  "b:20081": {
+    "en": "The sign shown indicates that the crossing road is a one-way (senso unico) towards the left (sinistra).",
+    "pa": "Dassya gaya sign eh dasda aa ke jo sadak cross ho rahi aa, oh khabbe (sinistra) vall ikk-tarfa (senso unico) aa",
+    "ur": "دکھایا گیا نشان یہ ظاہر کرتا ہے کہ جو سڑک آگے مل رہی ہے وہ بائیں (sinistra) کی طرف ایک طرفہ (senso unico) ہے۔",
+    "hi": "दिखाया गया चिह्न यह दर्शाता है कि जो सड़क आगे मिल रही है वह बाईं (sinistra) ओर एकतरफ़ा (senso unico) है।"
+  },
+  "b:20082": {
+    "en": "The sign shown indicates a parallel one-way (senso unico).",
+    "pa": "Dassya gaya sign ikk-tarfa (senso unico) parallel rasta dassda aa",
+    "ur": "دکھایا گیا نشان ایک متوازی (parallelo) ایک طرفہ (senso unico) کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक समानांतर (parallelo) एकतरफ़ा (senso unico) को दर्शाता है।"
+  },
+  "b:20083": {
+    "en": "The sign shown indicates that you can only turn left.",
+    "pa": "Dikhaya gaya sign dassda aa ke sirf khabbe vall modya ja sakda aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ آپ صرف بائیں مڑ سکتے ہیں۔",
+    "hi": "दिखाया गया चिह्न बताता है कि आप केवल बाईं ओर मुड़ सकते हैं।"
+  },
+  "b:20084": {
+    "en": "The sign shown indicates that you are not allowed to go straight.",
+    "pa": "Dassya hoya sign eh dassda aa ke sidha agge jaan di ijazat nahi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ سیدھا جانا منع ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि सीधा जाना मना है।"
+  },
+  "b:20085": {
+    "en": "The sign shown indicates the prohibition of turning left.",
+    "pa": "Dassya gaya sign khabbe mudna mana hai",
+    "ur": "دکھایا گیا نشان بائیں مڑنے کی ممانعت کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने की मनाही को दर्शाता है।"
+  },
+  "b:20086": {
+    "en": "The sign shown indicates that you can stop on the left of the road.",
+    "pa": "Dikhaya gaya sign dassda aa ke tusi sadak de khabbe paase ruk sakde o",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ آپ سڑک کی بائیں جانب رک سکتے ہیں۔",
+    "hi": "दिखाया गया चिह्न बताता है कि आप सड़क की बाईं ओर रुक सकते हैं।"
+  },
+  "b:20087": {
+    "en": "The sign shown indicates the obligation to continue straight ahead.",
+    "pa": "Dikhaya gaya sign sidha agge jaon di obligation (obbligo) dasda aa",
+    "ur": "دکھایا گیا نشان سیدھا جانے کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सीधा जाने का आदेश देता है।"
+  },
+  "b:20088": {
+    "en": "The sign shown means that you must go around the obstacle on the left.",
+    "pa": "Dassya hoya sign da matlab ae ke rukawat nu khabbe paasiyon ton ghum ke langhna zaroori aa",
+    "ur": "دکھایا گیا نشان کا مطلب ہے کہ رکاوٹ کے بائیں طرف سے گزرنا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न मतलब है कि बाधा के बाईं ओर से निकलना ज़रूरी है।"
+  },
+  "b:20089": {
+    "en": "The sign shown means warning of a left curve.",
+    "pa": "Dassya hoya sign khabbe morh (curva a sinistra) di pehlan di chetavani aa",
+    "ur": "دکھایا گیا نشان بائیں موڑ کی پیشگی اطلاع ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मोड़ की चेतावनी है।"
+  },
+  "b:20090": {
+    "en": "The sign shown indicates the obligation to turn right",
+    "pa": "Dassya gaya sign sajje mudan di ijazat (obbligo) denda aa",
+    "ur": "دکھایا گیا نشان دائیں مڑنے کا حکم دیتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने का आदेश देता है"
+  },
+  "b:20091": {
+    "en": "The sign shown does not allow turning left",
+    "pa": "Dassya gaya sign khabbe mudan di ijazat nahi denda",
+    "ur": "دکھایا گیا نشان بائیں مڑنے کی اجازت نہیں دیتا",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने की अनुमति नहीं देता"
+  },
+  "b:20092": {
+    "en": "The sign shown, at an intersection, obliges to turn right",
+    "pa": "Eh sign, chowk te, sajje mudna zaroori karda aa",
+    "ur": "دکھایا گیا نشان، ایک چوراہے پر، دائیں مڑنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न, एक चौराहे पर, दाईं ओर मुड़ने के लिए मजबूर करता है"
+  },
+  "b:20093": {
+    "en": "The sign shown, placed before an intersection, does not allow going straight",
+    "pa": "Eh sign, jo chowk ton pehlan laya gaya aa, sidha agge jaan di ijazat nahi denda",
+    "ur": "دکھایا گیا نشان، جو ایک چوراہے سے پہلے لگا ہے، سیدھا جانے کی اجازت نہیں دیتا",
+    "hi": "दिखाया गया चिह्न, जो एक चौराहे से पहले लगा है, सीधा जाने की अनुमति नहीं देता"
+  },
+  "b:20094": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:20095": {
+    "en": "The sign shown is a mandatory sign (segnale di obbligo).",
+    "pa": "Dikhaya gaya sign ik segnale di obbligo (mandatory sign) aa",
+    "ur": "دکھایا گیا نشان ایک لازمی نشان (segnale di obbligo) ہے۔",
+    "hi": "दिखाया गया चिह्न एक अनिवार्य चिह्न (segnale di obbligo) है।"
+  },
+  "b:20096": {
+    "en": "The sign shown is a mandatory direction sign.",
+    "pa": "Dikhaya gaya sign ik mandatory direction wala sign aa",
+    "ur": "دکھایا گیا نشان لازمی سمت کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न अनिवार्य दिशा का चिह्न है।"
+  },
+  "b:20097": {
+    "en": "The sign shown indicates the only allowed direction.",
+    "pa": "Dikhaya gaya sign sirf iko ijazat wali direction dassda aa",
+    "ur": "دکھایا گیا نشان صرف ایک ہی جانے کی سمت بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल एक ही जाने की दिशा बताता है।"
+  },
+  "b:20098": {
+    "en": "The sign shown indicates that it is dangerous to turn right",
+    "pa": "Dassya hoya sign dassda aa ke sajje mudna khatra aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دائیں مڑنا خطرناک ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि दाईं ओर मुड़ना खतरनाक है"
+  },
+  "b:20099": {
+    "en": "The sign shown prescribes going straight",
+    "pa": "Dikhaya gaya sign sidha jaan da kehnda aa",
+    "ur": "دکھایا گیا نشان سیدھا جانے کا حکم دیتا ہے",
+    "hi": "दिखाया गया चिह्न सीधा जाने का आदेश देता है"
+  },
+  "b:20100": {
+    "en": "The sign shown indicates the start of one-way traffic when turning right.",
+    "pa": "Dassya gaya sign sajje mudde hoye ikk-tarfa (senso unico) traffic di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان دائیں مڑتے وقت یک طرفہ ٹریفک (senso unico) کے آغاز کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ते समय एकतरफ़ा (senso unico) ट्रैफ़िक की शुरुआत को दर्शाता है।"
+  },
+  "b:20101": {
+    "en": "The sign shown indicates the end of two-way traffic when turning left.",
+    "pa": "Dikhaya gaya sign khabbe mudde (svolta a sinistra) te do-tarfa (doppio senso) traffic de khatam hon nu dasda aa",
+    "ur": "دکھایا گیا نشان بائیں مڑتے وقت دو طرفہ ٹریفک (doppio senso) کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने (svolta a sinistra) पर दोतरफ़ा (doppio senso) ट्रैफ़िक (circolazione) के खत्म होने को दर्शाता है।"
+  },
+  "b:20102": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20103": {
+    "en": "The sign shown is a prohibition sign.",
+    "pa": "Dikhaya gaya sign ik prohibition (divieto) wala sign aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न रोक लगाने वाला (prohibition) चिह्न है।"
+  },
+  "b:20104": {
+    "en": "The sign shown indicates that the crossing road is one-way towards the right.",
+    "pa": "Dassya gaya sign eh dasda aa ke jis road naal eh road mil rahi aa, oh road sajje vall ikk-tarfa (senso unico) aa",
+    "ur": "دکھایا گیا نشان ظاہر کرتا ہے کہ جو سڑک آگے آ رہی ہے وہ دائیں طرف یک طرفہ (senso unico) ہے۔",
+    "hi": "दिखाया गया चिह्न दर्शाता है कि आगे आने वाली सड़क दाईं ओर एकतरफ़ा (senso unico) है।"
+  },
+  "b:20105": {
+    "en": "The sign shown indicates a parallel one-way (senso unico).",
+    "pa": "Dassya gaya sign ikk-tarfa (senso unico) parallel rasta dassda aa",
+    "ur": "دکھایا گیا نشان ایک متوازی (parallelo) ایک طرفہ (senso unico) کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक समानांतर (parallelo) एकतरफ़ा (senso unico) को दर्शाता है।"
+  },
+  "b:20106": {
+    "en": "The sign shown indicates a mandatory direction to the right.",
+    "pa": "Dikhaya gaya sign sajje vall jana zaroori dasda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف جانے کا لازمی حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर जाने का अनिवार्य निर्देश देता है।"
+  },
+  "b:20107": {
+    "en": "The sign shown indicates that you can only turn right.",
+    "pa": "Dikhaya gaya sign dassda aa ke sirf sajje vall modeya ja sakda aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ آپ صرف دائیں مڑ سکتے ہیں۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि आप केवल दाईं ओर मुड़ सकते हैं।"
+  },
+  "b:20108": {
+    "en": "The sign shown indicates that you are not allowed to go straight.",
+    "pa": "Dassya hoya sign eh dassda aa ke sidha agge jaan di ijazat nahi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ سیدھا جانا منع ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि सीधा जाना मना है।"
+  },
+  "b:20109": {
+    "en": "The sign shown indicates that you must turn right.",
+    "pa": "Dassya gaya sign dassda aa ke sajje mudna chahida aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ آپ کو دائیں مڑنا چاہیے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि आपको दाईं ओर मुड़ना चाहिए।"
+  },
+  "b:20110": {
+    "en": "The sign shown indicates a ban on turning right.",
+    "pa": "Dassya gaya sign sajje mudan ton mana karda aa",
+    "ur": "دکھایا گیا نشان دائیں مڑنے کی ممانعت (prohibition) ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने पर रोक (ban) दिखाता है।"
+  },
+  "b:20111": {
+    "en": "The sign shown indicates a parking area to the right.",
+    "pa": "Dassya hoya sign sajje passe parking area dassda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف پارکنگ ایریا ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर पार्किंग एरिया दिखाता है।"
+  },
+  "b:20112": {
+    "en": "The sign shown indicates the obligation to continue straight ahead.",
+    "pa": "Dikhaya gaya sign sidha agge jaon di obligation (obbligo) dasda aa",
+    "ur": "دکھایا گیا نشان سیدھا جانے کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सीधा जाने का आदेश देता है।"
+  },
+  "b:20113": {
+    "en": "The sign shown indicates to pass to the right of the obstacle.",
+    "pa": "Dassya hoya sign dassda aa ke rukawat de sajje paasiyon langna aa",
+    "ur": "دکھایا گیا نشان رکاوٹ کے دائیں طرف سے گزرنے کا بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न रुकावट के दाईं ओर से गुजरने का निर्देश देता है।"
+  },
+  "b:20114": {
+    "en": "The sign shown indicates a warning of a curve to the right.",
+    "pa": "Dikhaya gaya sign sajje vall morh (curva a destra) di pehlan di chetavani denda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف موڑ آنے کی وارننگ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर मोड़ आने की चेतावनी देता है।"
+  },
+  "b:20115": {
+    "en": "The sign shown warns of an obligation to turn right.",
+    "pa": "Dikhaya gaya sign sajje mudan (svoltare a destra) di pehlan di chetavani aa",
+    "ur": "دکھایا گیا نشان دائیں مڑنے کے حکم سے پہلے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने के आदेश की चेतावनी देता है।"
+  },
+  "b:20116": {
+    "en": "The sign shown warns that it is not allowed to go straight or turn left.",
+    "pa": "Eh sign agge ton khabardar karda aa ke sidha jana ya khabbe mudna ijazat nahi hai",
+    "ur": "دکھایا گیا نشان خبردار کرتا ہے کہ سیدھا جانا یا بائیں مڑنا جائز نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न चेतावनी देता है कि सीधा जाना या बाईं ओर मुड़ना मना है।"
+  },
+  "b:20117": {
+    "en": "The sign shown comes before an intersection where you must turn right.",
+    "pa": "Dassya hoya sign ikk chowk ton pehlan aa, jithe sajje mudna zaroori aa",
+    "ur": "دکھایا گیا نشان ایک چوراہے سے پہلے آتا ہے جہاں دائیں مڑنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे से पहले आता है जहाँ दाईं ओर मुड़ना ज़रूरी है।"
+  },
+  "b:20118": {
+    "en": "The sign shown warns of an intersection where it is not allowed to go straight.",
+    "pa": "Dassya hoya sign agge ton khabardar karda aa ik chowk bare jithe sidha jana ijazat nahi hai",
+    "ur": "دکھایا گیا نشان ایک چوراہے سے خبردار کرتا ہے جہاں سیدھا جانا جائز نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे की चेतावनी देता है जहाँ सीधा जाना मना है।"
+  },
+  "b:20119": {
+    "en": "The sign shown warns that it is not allowed to turn left.",
+    "pa": "Eh sign agge ton khabardar karda aa ke khabbe murhna ijazat nahi hai",
+    "ur": "دکھایا گیا نشان خبردار کرتا ہے کہ بائیں مڑنا جائز نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न चेतावनी देता है कि बाईं ओर मुड़ना मना है।"
+  },
+  "b:20120": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:20121": {
+    "en": "The sign shown warns of the only allowed direction.",
+    "pa": "Eh sign agge ton khabardar karda aa ke sirf iko direction di ijazat aa",
+    "ur": "دکھایا گیا نشان صرف ایک ہی جائز سمت سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल एक ही मान्य दिशा की चेतावनी देता है।"
+  },
+  "b:20122": {
+    "en": "The sign shown is a mandatory sign.",
+    "pa": "Dikhaya gaya sign ik mandatory (obbligo) sign aa",
+    "ur": "دکھایا گیا نشان ایک لازمی نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक अनिवार्य चिह्न है।"
+  },
+  "b:20123": {
+    "en": "The sign shown can be used with a panel that shows the distance to the place where the obligation applies.",
+    "pa": "Dassya hoya sign ikk panel naal milaya ja sakda aa, jo us point ton doori dassda hove jithe eh obligation (obbligo) lagu hundi aa",
+    "ur": "دکھایا گیا نشان ایک ایسے پینل کے ساتھ استعمال کیا جا سکتا ہے جو اس جگہ سے فاصلہ بتاتا ہے جہاں حکم لاگو ہوتا ہے۔",
+    "hi": "दिखाए गए चिह्न के साथ एक पैनल लगाया जा सकता है जो उस जगह की दूरी बताता है जहाँ आदेश लागू होता है।"
+  },
+  "b:20124": {
+    "en": "The sign shown indicates that it is not allowed to turn right at the next intersection.",
+    "pa": "Dassya gaya sign eh dasda aa ke agle chowk te sajje mudna ijazat nahi hai",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ اگلے چوراہے پر دائیں مڑنا جائز نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि अगले चौराहे पर दाईं ओर मुड़ना मना है।"
+  },
+  "b:20125": {
+    "en": "The sign shown obliges you to go straight or turn right.",
+    "pa": "Dassya gaya sign seedha jaan ya sajje mudan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان سیدھا جانے یا دائیں مڑنے کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सीधा जाने या दाईं ओर मुड़ने के लिए मजबूर करता है।"
+  },
+  "b:20126": {
+    "en": "The sign shown prescribes the obligation to pass to the right of an obstacle.",
+    "pa": "Dassya gaya sign eh hukam denda aa ke rukawat (ostacolo) de sajje paasiyon nikalna zaroori aa",
+    "ur": "دکھایا گیا نشان کسی رکاوٹ کے دائیں طرف سے گزرنے کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न किसी बाधा के दाईं ओर से गुजरने का आदेश देता है।"
+  },
+  "b:20127": {
+    "en": "The sign shown indicates a dangerous curve to the right.",
+    "pa": "Dikhaya gaya sign sajje paasi khatre wala morh (curva pericolosa) dassda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف ایک خطرناک موڑ کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर एक खतरनाक मोड़ बताता है।"
+  },
+  "b:20128": {
+    "en": "The sign shown warns of a junction to the right.",
+    "pa": "Dikhaya gaya sign sajje vall joron (confluenza) da pehlan das denda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف ایک ملاپ (confluenza) کا پہلے سے پتہ دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर एक संगम (confluenza) की चेतावनी देता है।"
+  },
+  "b:20129": {
+    "en": "The sign shown obliges lorries and slow vehicles to form a line in the right lane.",
+    "pa": "Dassya hoya sign truck te slow vehicles nu sajje lane vich qatar banaun layi majboor karda aa",
+    "ur": "دکھایا گیا نشان ٹرکوں اور آہستہ گاڑیوں کو دائیں لین میں قطار بنانے کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न ट्रकों और धीमी गाड़ियों को दाईं लेन में लाइन में चलने के लिए मजबूर करता है।"
+  },
+  "b:20130": {
+    "en": "The sign shown is a prohibition sign.",
+    "pa": "Dikhaya gaya sign ik prohibition (divieto) wala sign aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न रोक लगाने वाला (prohibition) चिह्न है।"
+  },
+  "b:20131": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20132": {
+    "en": "The sign shown is a warning sign.",
+    "pa": "Dikhaya gaya sign khatre di pehlan di ittela (preavviso di pericolo) wala sign aa",
+    "ur": "دکھایا گیا نشان خطرے کی اطلاع دینے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न खतरे की चेतावनी देने वाला चिह्न है।"
+  },
+  "b:20133": {
+    "en": "The sign shown warns of a deceleration lane ahead.",
+    "pa": "Dikhaya gaya sign agge ton speed ghataun wali lane (corsia di decelerazione) bare khabardar karda aa",
+    "ur": "دکھایا گیا نشان آگے آنے والی رفتار کم کرنے والی لین (deceleration lane) سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न आगे आने वाली रफ़्तार कम करने वाली लेन (deceleration lane) की चेतावनी देता है।"
+  },
+  "b:20134": {
+    "en": "The sign shown precedes the MANDATORY DIRECTION RIGHT sign.",
+    "pa": "Dikhaya gaya sign DIREZIONE OBBLIGATORIA A DESTRA (sajje vall jann da zaroori sign) ton pehlan aaunda aa",
+    "ur": "دکھایا گیا نشان MANDATORY DIRECTION RIGHT کے نشان سے پہلے آتا ہے۔",
+    "hi": "दिखाया गया चिह्न MANDATORY DIRECTION RIGHT के चिह्न से पहले आता है।"
+  },
+  "b:20135": {
+    "en": "The sign shown warns of something ahead: it is not allowed to go straight.",
+    "pa": "Dassya hoya sign agge ton khabardar karda aa ke sidha agge jana ijazat nahi hai",
+    "ur": "دکھایا گیا نشان آگے آنے والی چیز سے خبردار کرتا ہے کہ سیدھا جانا منع ہے۔",
+    "hi": "दिखाया गया चिह्न आगे आने वाली चीज़ की चेतावनी देता है कि सीधा जाना मना है।"
+  },
+  "b:20136": {
+    "en": "The sign shown warns of something ahead: that turning left is not allowed.",
+    "pa": "Dikhaya gaya sign agge ton khabardar karda aa ke khabbe mudna ijazat nahi hai",
+    "ur": "دکھایا گیا نشان آگے آنے والی چیز سے خبردار کرتا ہے کہ بائیں مڑنا جائز نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न आगे आने वाली चीज़ की चेतावनी देता है कि बाईं ओर मुड़ना मना है।"
+  },
+  "b:20137": {
+    "en": "The sign shown is placed before an intersection.",
+    "pa": "Dikhaya gaya sign chowk ton pehlan laya gaya aa",
+    "ur": "دکھایا گیا نشان ایک چوراہے سے پہلے لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे से पहले लगा हुआ है।"
+  },
+  "b:20138": {
+    "en": "The sign shown is a mandatory sign (segnale di obbligo).",
+    "pa": "Dikhaya gaya sign ik segnale di obbligo (mandatory sign) aa",
+    "ur": "دکھایا گیا نشان ایک لازمی نشان (segnale di obbligo) ہے۔",
+    "hi": "दिखाया गया चिह्न एक अनिवार्य चिह्न (segnale di obbligo) है।"
+  },
+  "b:20139": {
+    "en": "The sign shown warns of something ahead: a one-way street.",
+    "pa": "Dikhaya gaya sign agge ton ikk-tarfa (senso unico) traffic di khabardar karda aa",
+    "ur": "دکھایا گیا نشان آگے آنے والی چیز سے خبردار کرتا ہے: ایک طرفہ (senso unico) راستہ۔",
+    "hi": "दिखाया गया चिह्न आगे आने वाली चीज़ की चेतावनी देता है: एकतरफ़ा (senso unico) रास्ता।"
+  },
+  "b:20140": {
+    "en": "The sign shown forces you to turn right immediately.",
+    "pa": "Dassya hoya sign furan sajje murran layi majboor karda aa",
+    "ur": "دکھایا گیا نشان فوراً دائیں مڑنے کا پابند کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न तुरंत दाईं ओर मुड़ने के लिए मजबूर करता है।"
+  },
+  "b:20141": {
+    "en": "The sign shown does not allow turning right",
+    "pa": "Dikhaya gaya sign sajje mudan di ijazat nahi denda",
+    "ur": "دکھایا گیا نشان دائیں مڑنے کی اجازت نہیں دیتا",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने की अनुमति नहीं देता"
+  },
+  "b:20142": {
+    "en": "The sign shown indicates that it is mandatory to pass to the right of the obstacle.",
+    "pa": "Dikhaya gaya sign dassda aa ke rukawat de sajje paasiyon langna zaroori aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ رکاوٹ کے دائیں طرف سے گزرنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि रुकावट के दाईं ओर से गुजरना अनिवार्य है।"
+  },
+  "b:20143": {
+    "en": "The sign shown warns of the obligation to turn left.",
+    "pa": "Dikhaya gaya sign agge ton khabardar karda aa ke khabbe mudna zaroori aa",
+    "ur": "دکھایا گیا نشان بائیں مڑنے کی پابندی سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने की अनिवार्यता की चेतावनी देता है।"
+  },
+  "b:20144": {
+    "en": "The sign shown is a warning of the obligation to turn left.",
+    "pa": "Dikhaya gaya sign khabbe mudan (svoltare a sinistra) di pehlan di warning aa",
+    "ur": "دکھایا گیا نشان بائیں مڑنے (svoltare a sinistra) کے حکم سے پہلے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने (svoltare a sinistra) के आदेश की चेतावनी देता है।"
+  },
+  "b:20145": {
+    "en": "The sign shown comes before an intersection where it is not allowed to go straight or turn right.",
+    "pa": "Dikhaya gaya sign ikk chowk ton pehlan aa jithe sidha jana ya sajje murhna ijazat nahi aa",
+    "ur": "دکھایا گیا نشان ایک چوراہے (incrocio) سے پہلے ہے جہاں سیدھا جانا یا دائیں (destra) مڑنا جائز نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे (incrocio) से पहले है जहाँ सीधा जाना या दाईं (destra) ओर मुड़ना मना है।"
+  },
+  "b:20146": {
+    "en": "The sign shown warns of the obligation to turn left at the next intersection.",
+    "pa": "Dikhaya gaya sign agge ton khabardar karda aa ke agle chowk te khabbe mudna zaroori aa",
+    "ur": "دکھایا گیا نشان اگلے چوراہے (incrocio) پر بائیں مڑنے (svoltare a sinistra) کے حکم سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न अगले चौराहे (incrocio) पर बाईं ओर मुड़ने (svoltare a sinistra) के आदेश की चेतावनी देता है।"
+  },
+  "b:20147": {
+    "en": "The sign shown comes before an intersection where it is mandatory to turn left.",
+    "pa": "Dassya hoya sign ikk chowk ton pehlan aa, jithe khabbe mudna zaroori aa",
+    "ur": "دکھایا گیا نشان ایک چوراہے (incrocio) سے پہلے ہے جہاں بائیں مڑنا (svoltare a sinistra) لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न एक चौराहे (incrocio) से पहले है जहाँ बाईं ओर मुड़ना (svoltare a sinistra) अनिवार्य है।"
+  },
+  "b:20148": {
+    "en": "The sign shown is a warning sign of a mandatory direction.",
+    "pa": "Dikhaya gaya sign mandatory direction da pehlan ton dasan wala (preavviso) sign aa",
+    "ur": "دکھایا گیا نشان لازمی سمت (direzione obbligatoria) سے پہلے خبردار کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न अनिवार्य दिशा (direzione obbligatoria) की चेतावनी देने वाला चिह्न है।"
+  },
+  "b:20149": {
+    "en": "The sign shown warns of the only allowed direction.",
+    "pa": "Eh sign agge ton khabardar karda aa ke sirf iko direction di ijazat aa",
+    "ur": "دکھایا گیا نشان صرف ایک ہی جائز سمت سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल एक ही मान्य दिशा की चेतावनी देता है।"
+  },
+  "b:20150": {
+    "en": "The sign shown can be combined with a panel that shows the distance from the point where the obligation starts.",
+    "pa": "Dassya gaya sign ikk panel naal jora ja sakda aa jo us point ton doori dassda hove jithe eh obligation shuru hundi aa",
+    "ur": "دکھایا گیا نشان (segnale) ایک ایسے پینل کے ساتھ لگایا جا سکتا ہے جو اس جگہ سے فاصلہ بتاتا ہو جہاں سے حکم لاگو ہوتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) एक ऐसे पैनल के साथ जोड़ा जा सकता है जो उस जगह से दूरी बताता हो जहाँ से नियम लागू होता है।"
+  },
+  "b:20151": {
+    "en": "The sign shown indicates that it is not allowed to turn left at the next intersection.",
+    "pa": "Dassya hoya sign eh dasda aa ke agle chowk te khabbe mudna ijazat nahi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ اگلے چوراہے (incrocio) پر بائیں مڑنا (svoltare a sinistra) جائز نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि अगले चौराहे (incrocio) पर बाईं ओर मुड़ना (svoltare a sinistra) मना है।"
+  },
+  "b:20152": {
+    "en": "The sign shown forces you to go straight or to turn left.",
+    "pa": "Dassya gaya sign seedha jaan ya khabbe mudan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان سیدھا جانے یا بائیں مڑنے (svoltare a sinistra) کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सीधा जाने या बाईं ओर मुड़ने (svoltare a sinistra) के लिए मजबूर करता है।"
+  },
+  "b:20153": {
+    "en": "The sign shown warns of going straight but not of turning right.",
+    "pa": "Is sign vich dikhaya gaya sign agge ton khabardar karda aa ke sidha jana ae, par sajje mudna (svoltare a destra) nahi ae",
+    "ur": "دکھایا گیا نشان سیدھا جانے کی خبردار کرتا ہے لیکن دائیں مڑنے (svoltare a destra) کی نہیں۔",
+    "hi": "दिखाया गया चिह्न सीधा जाने की चेतावनी देता है लेकिन दाईं ओर मुड़ने (svoltare a destra) की नहीं।"
+  },
+  "b:20154": {
+    "en": "The sign shown warns of a one-way (senso unico) traffic flow at the left turn.",
+    "pa": "Dikhaya gaya sign khabbe mudde (svolta a sinistra) te ikk-tarfa (senso unico) traffic di pehlan hi nishandahi karda aa",
+    "ur": "دکھایا گیا نشان بائیں مڑتے وقت یک طرفہ (senso unico) ٹریفک (circolazione) کی خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ते समय एकतरफ़ा (senso unico) ट्रैफ़िक (circolazione) की चेतावनी देता है।"
+  },
+  "b:20155": {
+    "en": "The sign shown is a prohibition sign.",
+    "pa": "Dikhaya gaya sign ik prohibition (divieto) wala sign aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न रोक लगाने वाला (prohibition) चिह्न है।"
+  },
+  "b:20156": {
+    "en": "The sign shown warns of an acceleration lane.",
+    "pa": "Dikhaya gaya sign agge ton speed vadhaun wali lane (corsia di accelerazione) di khabardar karda aa",
+    "ur": "دکھایا گیا نشان رفتار بڑھانے والی لین (acceleration lane) سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया निशान रफ़्तार बढ़ाने वाली लेन (acceleration lane) की चेतावनी देता है।"
+  },
+  "b:20157": {
+    "en": "The sign shown warns of a recommended direction.",
+    "pa": "Dikhaya gaya sign agge ton ik recommended direction di khabar dinda aa",
+    "ur": "دکھایا گیا نشان ایک مشورہ دی گئی سمت کی خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न एक सुझाई गई दिशा की चेतावनी देता है।"
+  },
+  "b:20158": {
+    "en": "The sign shown indicates the allowed directions to the right and to the left.",
+    "pa": "Dikhaya gaya sign sajje te khabbe vallan layi ijazat wali directions dassda aa",
+    "ur": "دکھایا گیا نشان دائیں اور بائیں جانے کی اجازت شدہ سمتیں بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं और बाईं ओर जाने की अनुमति वाली दिशाएं बताता है।"
+  },
+  "b:20159": {
+    "en": "The sign shown obliges you to turn right or to the left at the next intersection.",
+    "pa": "Dikhaya gaya sign agle chowk te sajje ya khabbe mudna zaroori karda aa",
+    "ur": "دکھایا گیا نشان اگلے چوراہے پر دائیں یا بائیں مڑنے کا پابند کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न अगले चौराहे पर दाईं या बाईं ओर मुड़ने के लिए मजबूर करता है।"
+  },
+  "b:20160": {
+    "en": "The sign shown indicates that it is not allowed to go straight at the intersection.",
+    "pa": "Dikhaya gaya sign dassda aa ke chowk te sidha jauna ijazat nahi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ چوراہے پر سیدھا جانا جائز نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि चौराहे पर सीधा जाना मना है।"
+  },
+  "b:20161": {
+    "en": "The sign shown is a mandatory sign (segnale di obbligo).",
+    "pa": "Dikhaya gaya sign ik segnale di obbligo (mandatory sign) aa",
+    "ur": "دکھایا گیا نشان ایک لازمی نشان (segnale di obbligo) ہے۔",
+    "hi": "दिखाया गया चिह्न एक अनिवार्य चिह्न (segnale di obbligo) है।"
+  },
+  "b:20162": {
+    "en": "The sign shown indicates the impossibility of going straight.",
+    "pa": "Dassya gaya sign eh dikhaunda aa ke sidha agge jauna mumkin nahi aa",
+    "ur": "دکھایا گیا نشان سیدھا جانے کے ناممکن ہونے کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न सीधा न जा पाने की स्थिति बताता है।"
+  },
+  "b:20163": {
+    "en": "The sign shown indicates the only allowed directions.",
+    "pa": "Dikhaya gaya sign sirf ijazat wali directions dassda aa",
+    "ur": "دکھایا گیا نشان صرف وہی سمتیں بتاتا ہے جن کی اجازت ہے۔",
+    "hi": "दिखाया गया चिह्न केवल वही दिशाएं बताता है जिनकी अनुमति है।"
+  },
+  "b:20164": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:20165": {
+    "en": "The sign shown indicates to line up in two rows to go straight.",
+    "pa": "Dassya gaya sign eh dasda aa ke sidha jawan layi do qataran vich lag jao",
+    "ur": "دکھایا گیا نشان سیدھا جانے کے لیے دو لائنوں میں لگنے کا بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न सीधा जाने के लिए दो लाइनों में लगने का संकेत देता है।"
+  },
+  "b:20166": {
+    "en": "The sign shown indicates that overtaking is allowed both on the right and on the left.",
+    "pa": "Dassya gaya sign eh dasda aa ke overtake karna sajje te khabbe, dono paasiyan ton ijazat aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ دائیں اور بائیں دونوں طرف سے اوورٹیک کرنا جائز ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि दाईं और बाईं दोनों तरफ से ओवरटेक करना जायज़ है।"
+  },
+  "b:20167": {
+    "en": "The sign shown indicates the start of two-way traffic.",
+    "pa": "Dikhaya gaya sign do-tarfa traffic di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان دو طرفہ ٹریفک کے آغاز کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दोतरफ़ा ट्रैफ़िक की शुरुआत को दर्शाता है।"
+  },
+  "b:20168": {
+    "en": "The sign shown indicates the option to pass on the right or on the left of a traffic island.",
+    "pa": "Dikhaya gaya sign eh dasda aa ke traffic island (isola spartitraffico) de sajje ya khabbe paasiyon ton guzran di ijazat aa",
+    "ur": "دکھایا گیا نشان ٹریفک آئی لینڈ کے دائیں یا بائیں سے گزرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न ट्रैफिक आइलैंड के दाईं या बाईं ओर से निकलने की सुविधा बताता है।"
+  },
+  "b:20169": {
+    "en": "The sign shown indicates that passing on the right and on the left of an obstacle is allowed.",
+    "pa": "Dikhaya gaya sign dasda aa ke kise rukawat (ostacolo) de sajje te khabbe paasiyon ton nikalna ijazat aa",
+    "ur": "دکھایا گیا نشان کسی رکاوٹ کے دائیں اور بائیں سے گزرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न किसी रुकावट के दाईं और बाईं ओर से निकलने की अनुमति देता है।"
+  },
+  "b:20170": {
+    "en": "The sign shown is a prohibition sign.",
+    "pa": "Dikhaya gaya sign ik prohibition (divieto) wala sign aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न रोक लगाने वाला (prohibition) चिह्न है।"
+  },
+  "b:20171": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20172": {
+    "en": "The sign shown indicates the start of traffic in parallel lanes.",
+    "pa": "Dassya gaya sign parallel qataran vich traffic di shuruat dassda aa",
+    "ur": "دکھایا گیا نشان متوازی لائنوں (file parallele) میں ٹریفک کے آغاز کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पैरेलल लेन (file parallele) में ट्रैफ़िक की शुरुआत को दर्शाता है।"
+  },
+  "b:20173": {
+    "en": "The sign shown indicates that turning right is allowed",
+    "pa": "Dassya hoya sign dassda aa ke sajje mudna ijazat hai",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دائیں مڑنا جائز ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि दाईं ओर मुड़ना जायज़ है"
+  },
+  "b:20174": {
+    "en": "The sign shown indicates that turning left is allowed",
+    "pa": "Dassya gaya sign dassda aa ke khabbe mudna ijazat hai",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بائیں مڑنا جائز ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि बाईं ओर मुड़ना जायज़ है"
+  },
+  "b:20175": {
+    "en": "The sign shown indicates that you are not allowed to go straight.",
+    "pa": "Dassya hoya sign eh dassda aa ke sidha agge jaan di ijazat nahi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ سیدھا جانا منع ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि सीधा जाना मना है।"
+  },
+  "b:20176": {
+    "en": "The sign shown indicates that you can choose between the two allowed directions",
+    "pa": "Dassya gaya sign eh dassda aa ke tusi doven ijazat waliyan directions vichon chun sakde o",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ آپ دو جائز سمتوں میں سے کسی ایک کا انتخاب کر سکتے ہیں",
+    "hi": "दिखाया गया चिह्न बताता है कि आप दो अनुमत दिशाओं में से किसी एक को चुन सकते हैं"
+  },
+  "b:20177": {
+    "en": "The sign shown indicates that there is a dangerous fork in the road very close by",
+    "pa": "Dassya hoya sign eh dassda aa ke bilkul kol ik khatra (biforcazione) wala mod aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بالکل قریب ہی سڑک دو حصوں میں خطرناک طریقے سے تقسیم ہو رہی ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि बिल्कुल पास ही सड़क खतरनाक तरीके से दो हिस्सों में बंट रही है"
+  },
+  "b:20178": {
+    "en": "The sign shown indicates that you must line up in two rows to go straight",
+    "pa": "Dassya hoya sign eh dassda aa ke sidha jaan layi do qataran vich lagna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ سیدھا جانے کے لیے دو لائنوں میں لگنا ضروری ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि सीधा जाने के लिए दो लाइनों में लगना ज़रूरी है"
+  },
+  "b:20179": {
+    "en": "The sign shown indicates that it is allowed to pass both to the right and to the left of the continuous line",
+    "pa": "Dikhaya gaya sign dassda aa ke continuous line de sajje te khabbe, dono paasiyon ton overtake karna ijazat hai",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ مسلسل لائن (striscia continua) کے دائیں اور بائیں دونوں طرف سے گزرنا جائز ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि लगातार लाइन (striscia continua) के दाईं और बाईं दोनों ओर से गुजरना जायज़ है"
+  },
+  "b:20180": {
+    "en": "The sign shown indicates two parallel one-way streets.",
+    "pa": "Dikhaya gaya sign do parallel one-way raste dassda aa",
+    "ur": "دکھایا گیا نشان دو متوازی ون وے (one-way) سڑکوں کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न दो समानांतर वन-वे (one-way) सड़कों की ओर इशारा करता है।"
+  },
+  "b:20181": {
+    "en": "The sign shown obliges you to go straight or turn right at the intersection.",
+    "pa": "Dikhaya gaya sign chowk te sidha jaan ya sajje mudan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان آپ کو چوراہے پر سیدھا جانے یا دائیں مڑنے کا پابند کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न आपको चौराहे पर सीधा जाने या दाईं ओर मुड़ने के लिए मजबूर करता है।"
+  },
+  "b:20182": {
+    "en": "The sign shown allows only to go straight or turn right.",
+    "pa": "Ditta hoya sign sirf sidha jaan ya sajje mudan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان صرف سیدھا جانے یا دائیں مڑنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल सीधा जाने या दाईं ओर मुड़ने की अनुमति देता है।"
+  },
+  "b:20183": {
+    "en": "The sign shown does not allow turning left at the intersection.",
+    "pa": "Dikhaya gaya sign chowk te khabbe mudan di ijazat nahi denda",
+    "ur": "دکھایا گیا نشان چوراہے پر بائیں مڑنے کی اجازت نہیں دیتا۔",
+    "hi": "दिखाया गया चिह्न चौराहे पर बाईं ओर मुड़ने की अनुमति नहीं देता है।"
+  },
+  "b:20184": {
+    "en": "The sign shown indicates the impossibility of turning left.",
+    "pa": "Dassya hoya sign dassda aa ke khabbe mudna mumkin nahi aa",
+    "ur": "دکھایا گیا نشان بائیں مڑنے کے ناممکن ہونے کی نشاندہی کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने के नामुमकिन होने का संकेत देता है।"
+  },
+  "b:20185": {
+    "en": "The sign shown indicates the only allowed directions.",
+    "pa": "Dikhaya gaya sign sirf ijazat wali directions dassda aa",
+    "ur": "دکھایا گیا نشان صرف وہی سمتیں بتاتا ہے جن کی اجازت ہے۔",
+    "hi": "दिखाया गया चिह्न केवल वही दिशाएं बताता है जिनकी अनुमति है।"
+  },
+  "b:20186": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:20187": {
+    "en": "The sign shown is a mandatory sign (segnale di obbligo).",
+    "pa": "Dikhaya gaya sign ik segnale di obbligo (mandatory sign) aa",
+    "ur": "دکھایا گیا نشان ایک لازمی نشان (segnale di obbligo) ہے۔",
+    "hi": "दिखाया गया चिह्न एक अनिवार्य चिह्न (segnale di obbligo) है।"
+  },
+  "b:20188": {
+    "en": "The sign shown allows only to go straight.",
+    "pa": "Dikhaya gaya sign sirf sidha jaan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان صرف سیدھا جانے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल सीधा जाने की अनुमति देता है।"
+  },
+  "b:20189": {
+    "en": "The sign shown indicates that only turning right is allowed.",
+    "pa": "Dassya gaya sign eh dassda aa ke sirf sajje mudna ijazat aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ صرف دائیں مڑنے کی اجازت ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि केवल दाईं ओर मुड़ने की अनुमति है।"
+  },
+  "b:20190": {
+    "en": "The sign shown obliges you to pass to the right of a roadwork site.",
+    "pa": "Dikhaya gaya sign road de cantiere (roadwork) ton sajje paasiyon langna zaroori karda aa",
+    "ur": "دکھایا گیا نشان آپ کو سڑک کے کام والی جگہ کے دائیں طرف سے گزرنے کا پابند کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न आपको सड़क के काम वाली जगह के दाईं ओर से गुजरने के लिए मजबूर करता है।"
+  },
+  "b:20191": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20192": {
+    "en": "The sign shown is a danger sign (segnale di pericolo).",
+    "pa": "Dikhaya gaya sign khatre da sign (segnale di pericolo) aa",
+    "ur": "دکھایا گیا نشان خطرے کا نشان (segnale di pericolo) ہے۔",
+    "hi": "दिखाया गया निशान खतरे का निशान (segnale di pericolo) है।"
+  },
+  "b:20193": {
+    "en": "The sign shown indicates the next start of an extra lane reserved for slow vehicles.",
+    "pa": "Dikhaya gaya sign dassda aa ke agge ik extra lane shuru hon wali aa jo slow vehicles layi reserved aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ آگے ایک اضافی لین (lane) شروع ہو رہی ہے جو آہستہ چلنے والی گاڑیوں کے لیے ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि आगे एक एक्स्ट्रा लेन (lane) शुरू हो रही है जो धीरे चलने वाले वाहनों के लिए है।"
+  },
+  "b:20194": {
+    "en": "The sign shown indicates that turning left is not allowed",
+    "pa": "Dassya gaya sign dassda aa ke khabbe mudna ijazat nahi hai",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بائیں مڑنا (svoltare a sinistra) منع ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि बाईं ओर मुड़ना (svoltare a sinistra) मना है।"
+  },
+  "b:20195": {
+    "en": "The sign shown indicates that turning right is allowed",
+    "pa": "Dassya hoya sign dassda aa ke sajje mudna ijazat hai",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دائیں مڑنا جائز ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि दाईं ओर मुड़ना जायज़ है"
+  },
+  "b:20196": {
+    "en": "The sign shown indicates that going straight ahead is allowed",
+    "pa": "Dassya hoya sign eh dassda aa ke sidha agge jaana ijazat hai",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ سیدھا جانا جائز ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि सीधा जाना जायज़ है।"
+  },
+  "b:20197": {
+    "en": "The sign shown indicates that you can choose between the two allowed directions",
+    "pa": "Dassya gaya sign eh dassda aa ke tusi doven ijazat waliyan directions vichon chun sakde o",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ آپ دو جائز سمتوں میں سے کسی ایک کا انتخاب کر سکتے ہیں",
+    "hi": "दिखाया गया चिह्न बताता है कि आप दो अनुमत दिशाओं में से किसी एक को चुन सकते हैं"
+  },
+  "b:20198": {
+    "en": "The sign shown indicates that it is mandatory to turn only to the right",
+    "pa": "Dassya gaya sign dassda aa ke sirf sajje vall modna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ صرف دائیں (destra) مڑنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि केवल दाईं (destra) ओर मुड़ना ज़रूरी है।"
+  },
+  "b:20199": {
+    "en": "The sign shown indicates that it is mandatory to go only straight ahead",
+    "pa": "Dassya gaya sign eh dassda aa ke sirf sidha agge jana zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ صرف سیدھا جانا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि केवल सीधा जाना ज़रूरी है।"
+  },
+  "b:20200": {
+    "en": "The sign shown indicates that it is mandatory to give way to the left",
+    "pa": "Dassya hoya sign dassda aa ke khabbe nu pehal deni zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بائیں (sinistra) سے آنے والوں کو راستہ دینا (dare la precedenza) لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि बाईं (sinistra) ओर से आने वालों को रास्ता देना (dare la precedenza) ज़रूरी है।"
+  },
+  "b:20201": {
+    "en": "The sign shown indicates that in any case you must stay as much as possible on the right edge of the carriageway",
+    "pa": "Dassya hoya sign eh dasda aa ke har haal vich carreggiata de sajje kinare ton jina zyada ho sake rehna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ ہر صورت میں کیرج وے (carreggiata) کے دائیں کنارے پر جتنا ہو سکے رہنا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि हर हाल में कैरिजवे (carreggiata) के दाईं ओर के किनारे पर जितना हो सके रहना ज़रूरी है।"
+  },
+  "b:20202": {
+    "en": "The sign shown indicates that a dangerous fork in the road is coming up.",
+    "pa": "Dassya hoya sign eh dassda aa ke agge khatre wali biforcazione (fork) aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ آگے ایک خطرناک موڑ آنے والا ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि आगे एक खतरनाक मोड़ आने वाला है।"
+  },
+  "b:20203": {
+    "en": "The sign shown allows only to go straight or turn left",
+    "pa": "Is sign da matlab sirf sidha jana ya khabbe mudna aa",
+    "ur": "دکھایا گیا نشان صرف سیدھا جانے یا بائیں مڑنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न केवल सीधा जाने या बाईं ओर मुड़ने की अनुमति देता है"
+  },
+  "b:20204": {
+    "en": "The sign shown does not allow turning right",
+    "pa": "Dikhaya gaya sign sajje mudan di ijazat nahi denda",
+    "ur": "دکھایا گیا نشان دائیں مڑنے کی اجازت نہیں دیتا",
+    "hi": "दिखाया गया चिह्न दाईं ओर मुड़ने की अनुमति नहीं देता"
+  },
+  "b:20205": {
+    "en": "The sign shown forces you to turn left or go straight",
+    "pa": "Dassya hoya sign khabbe mudan ya seedha jawan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان بائیں مڑنے یا سیدھا جانے کا حکم دیتا ہے",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने या सीधा जाने के लिए मजबूर करता है"
+  },
+  "b:20206": {
+    "en": "The sign shown indicates that you must not turn right",
+    "pa": "Dassya gaya sign dassda aa ke sajje mudna nahi chahida",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دائیں نہیں مڑنا چاہیے",
+    "hi": "दिखाया गया चिह्न बताता है कि दाईं ओर नहीं मुड़ना चाहिए"
+  },
+  "b:20207": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:20208": {
+    "en": "The sign shown is also found outside of built-up areas",
+    "pa": "Dassya hoya sign shehri ilaqiyan ton bahar vi mil janda aa",
+    "ur": "دکھایا گیا نشان آبادی کے علاقوں سے باہر بھی پایا جاتا ہے",
+    "hi": "दिखाया गया चिह्न आबादी वाले क्षेत्रों के बाहर भी पाया जाता है"
+  },
+  "b:20209": {
+    "en": "The sign shown allows only to go straight.",
+    "pa": "Dikhaya gaya sign sirf sidha jaan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان صرف سیدھا جانے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल सीधा जाने की अनुमति देता है।"
+  },
+  "b:20210": {
+    "en": "The sign shown indicates that only turning left is allowed",
+    "pa": "Dassya gaya sign eh dassda aa ke sirf khabbe mudna ijazat hai",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ صرف بائیں مڑنے کی اجازت ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि केवल बाईं ओर मुड़ने की अनुमति है"
+  },
+  "b:20211": {
+    "en": "The sign shown forces you to pass to the left of a roadwork site",
+    "pa": "Dassya hoya sign zaroori karda aa ke tusi roadwork site de khabbe paasiyon langho",
+    "ur": "دکھایا گیا نشان سڑک کے کام والی جگہ کے بائیں طرف سے گزرنے کا حکم دیتا ہے",
+    "hi": "दिखाया गया चिह्न सड़क के काम वाली जगह के बाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20212": {
+    "en": "The sign shown allows overtaking on the left of the central reservation.",
+    "pa": "Dassya hoya sign spartitraffico (traffic divider) nu khabbe paasiyon overtake karan di ijazat denda aa",
+    "ur": "دیا گیا نشان (segnale) سینٹرل ریزرویشن (spartitraffico) کے بائیں طرف سے اوورٹیک کرنا (sorpassare) کرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) सेंट्रल रिजर्वेशन (spartitraffico) के बाईं (sinistra) ओर से ओवरटेक (sorpassare) करने की अनुमति देता है।"
+  },
+  "b:20213": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20214": {
+    "en": "The sign shown is a danger sign (segnale di pericolo).",
+    "pa": "Dikhaya gaya sign khatre da sign (segnale di pericolo) aa",
+    "ur": "دکھایا گیا نشان خطرے کا نشان (segnale di pericolo) ہے۔",
+    "hi": "दिखाया गया निशान खतरे का निशान (segnale di pericolo) है।"
+  },
+  "b:20215": {
+    "en": "The sign shown indicates that going straight ahead is allowed",
+    "pa": "Dassya hoya sign eh dassda aa ke sidha agge jaana ijazat hai",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ سیدھا جانا جائز ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि सीधा जाना जायज़ है।"
+  },
+  "b:20216": {
+    "en": "The sign shown indicates that turning left is allowed",
+    "pa": "Dassya gaya sign dassda aa ke khabbe mudna ijazat hai",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بائیں مڑنا جائز ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि बाईं ओर मुड़ना जायज़ है"
+  },
+  "b:20217": {
+    "en": "The sign shown indicates that you can choose between the two allowed directions",
+    "pa": "Dassya gaya sign eh dassda aa ke tusi doven ijazat waliyan directions vichon chun sakde o",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ آپ دو جائز سمتوں میں سے کسی ایک کا انتخاب کر سکتے ہیں",
+    "hi": "दिखाया गया चिह्न बताता है कि आप दो अनुमत दिशाओं में से किसी एक को चुन सकते हैं"
+  },
+  "b:20218": {
+    "en": "The sign shown indicates that you must give way to the right",
+    "pa": "Dassya hoya sign eh dasda aa ke sajje wal nu pehal deni chahidi aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ آپ کو دائیں (right) سے آنے والوں کو راستہ دینا ہے",
+    "hi": "दिखाया गया चिह्न यह बताता है कि आपको दाईं (right) ओर से आने वालों को रास्ता देना है"
+  },
+  "b:20219": {
+    "en": "The sign shown indicates that it is mandatory to go only straight ahead",
+    "pa": "Dassya gaya sign eh dassda aa ke sirf sidha agge jana zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ صرف سیدھا جانا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि केवल सीधा जाना ज़रूरी है।"
+  },
+  "b:20220": {
+    "en": "The sign shown indicates that it is mandatory to turn only to the left",
+    "pa": "Dassya gaya sign eh dassda aa ke sirf khabbe vall morhna zaroori aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ صرف بائیں (left) طرف مڑنا لازمی ہے",
+    "hi": "दिखाया गया चिह्न यह बताता है कि सिर्फ बाईं (left) ओर मुड़ना ज़रूरी है"
+  },
+  "b:20221": {
+    "en": "The sign shown indicates that you are crossing a dangerous fork in the road",
+    "pa": "Dassya hoya sign eh dassda aa ke tusi ik khatre wala bifurcation (biforcazione) cross kar rahe ho",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ آپ ایک خطرناک موڑ (fork) سے گزر رہے ہیں",
+    "hi": "दिखाया गया चिह्न यह बताता है कि आप सड़क के एक खतरनाक मोड़ (fork) से गुज़र रहे हैं"
+  },
+  "b:20222": {
+    "en": "The sign shown indicates that in any case you must get as close as possible to the centre line of the carriageway",
+    "pa": "Dassya hoya sign eh dasda aa ke har haal vich carreggiata di center line de jina ho sake qareeb jaana zaroori aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ ہر صورت میں آپ کو کیرج وے (carriageway) کی درمیانی لائن کے جتنا ہو سکے قریب ہونا چاہیے",
+    "hi": "दिखाया गया चिह्न यह बताता है कि किसी भी हालत में आपको कैरिजवे (carriageway) की बीच वाली लाइन के जितना हो सके करीब जाना चाहिए"
+  },
+  "b:20223": {
+    "en": "The sign shown indicates that the available lanes become two",
+    "pa": "Dikhaya gaya sign dassda aa ke lanes di tadad ghatt ke do reh jandi aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ دستیاب لین (lane) دو ہو جاتی ہیں",
+    "hi": "दिखाया गया चिह्न यह बताता है कि उपलब्ध लेन (lane) दो हो जाती हैं"
+  },
+  "b:20224": {
+    "en": "The sign shown obliges drivers to pass to the left of an obstacle",
+    "pa": "Dassya hoya sign driver nu rukawat de khabbe paasiyon nikalne layi majboor karda aa",
+    "ur": "دکھایا گیا نشان ڈرائیوروں کو کسی رکاوٹ کے بائیں طرف سے گزرنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न चालकों को किसी बाधा के बाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20225": {
+    "en": "The sign shown obliges drivers to pass to the left of a traffic island (isola di traffico)",
+    "pa": "Dikhaya gaya sign driveran nu traffic island (isola di traffico) de khabbe paasiyon ton langna zaroori karda aa",
+    "ur": "دکھایا گیا نشان ڈرائیوروں کو ٹریفک آئی لینڈ (isola di traffico) کے بائیں طرف سے گزرنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न चालकों को ट्रैफ़िक आइलैंड (isola di traffico) के बाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20226": {
+    "en": "The sign shown obliges drivers to pass to the left of a lifebuoy",
+    "pa": "Is sign karke driver nu lifebuoy (salvagente) de khabbe paasi nikalna zaroori aa",
+    "ur": "دکھایا گیا نشان ڈرائیوروں کو لائف بوائے (lifebuoy) کے بائیں طرف سے گزرنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न चालकों को लाइफबॉय के बाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20227": {
+    "en": "The sign shown obliges drivers to pass to the left of a roadwork site",
+    "pa": "Dikhaya gaya sign driver nu road de cantiere (roadwork) de khabbe paasiyon ton langna zaroori karda aa",
+    "ur": "دکھایا گیا نشان ڈرائیوروں کو سڑک کے کام (cantiere stradale) کے بائیں طرف سے گزرنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न चालकों को सड़क के काम (cantiere stradale) के बाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20228": {
+    "en": "The sign shown obliges drivers to pass to the left of a traffic divider",
+    "pa": "Dassya gaya sign driveran nu spartitraffico (traffic divider) de khabbe paasiyon ton langna zaroori karda aa",
+    "ur": "دکھایا گیا نشان ڈرائیوروں کو ٹریفک ڈیائیڈر (spartitraffico) کے بائیں طرف سے گزرنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न चालकों को ट्रैफ़िक डिवाइडर (spartitraffico) के बाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20229": {
+    "en": "The sign shown can be preceded by the roundabout (ROTATORIA) sign",
+    "pa": "Is sign ton pehlan gol chakkar (ROTATORIA) wala sign aa sakda aa",
+    "ur": "دکھایا گیا نشان گول چکر (ROTATORIA) کے نشان سے پہلے آ سکتا ہے",
+    "hi": "दिखाया गया चिह्न गोल चक्कर (ROTATORIA) के चिह्न से पहले आ सकता है"
+  },
+  "b:20230": {
+    "en": "The sign shown indicates a dangerous descent to the left",
+    "pa": "Eh sign khabbe paasi ik khatra (pericolosa) dhalan (discesa) dassda aa",
+    "ur": "دکھایا گیا نشان بائیں طرف خطرناک ڈھلوان کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न बाईं ओर खतरनाक ढलान बताता है"
+  },
+  "b:20231": {
+    "en": "The sign shown obliges drivers to turn left",
+    "pa": "Dikhaya gaya sign driver nu khabbe mudan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان ڈرائیوروں کے لیے بائیں مڑنا لازمی قرار دیتا ہے",
+    "hi": "दिखाया गया चिह्न चालकों के लिए बाईं ओर मुड़ना अनिवार्य करता है"
+  },
+  "b:20232": {
+    "en": "The sign shown warns of the obligation to turn left.",
+    "pa": "Dikhaya gaya sign agge ton khabardar karda aa ke khabbe mudna zaroori aa",
+    "ur": "دکھایا گیا نشان بائیں مڑنے کی پابندی سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर मुड़ने की अनिवार्यता की चेतावनी देता है।"
+  },
+  "b:20233": {
+    "en": "The sign shown indicates that it is mandatory to turn right",
+    "pa": "Dassya gaya sign dassda aa ke sajje mudna zaroori aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ دائیں مڑنا لازمی ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि दाईं ओर मुड़ना अनिवार्य है"
+  },
+  "b:20234": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20235": {
+    "en": "The sign shown indicates you must pass to the left.",
+    "pa": "Dassya hoya sign dassda aa ke khabbe paasi ton guzarna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بائیں طرف سے گزرنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि बाईं ओर से गुजरना अनिवार्य है।"
+  },
+  "b:20236": {
+    "en": "The sign shown says not to pass the obstacle on the right.",
+    "pa": "Dassya gaya sign eh kehnda aa ke sajje passe wale obstacle (rukawat) nu overtake nahi karna",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ رکاوٹ کو دائیں طرف سے پار نہ کریں۔",
+    "hi": "दिखाया गया चिह्न बताता है कि रुकावट को दाईं ओर से पार न करें।"
+  },
+  "b:20237": {
+    "en": "The sign shown indicates you must pass a roadwork site from the left side.",
+    "pa": "Dassya gaya sign eh dasda aa ke roadwork site nu khabbe paasiyon ton guzarna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ سڑک کے کام والی جگہ (cantiere stradale) کو بائیں طرف سے پار کرنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि सड़क के काम वाली जगह (cantiere stradale) को बाईं ओर से पार करना अनिवार्य है।"
+  },
+  "b:20238": {
+    "en": "The sign shown indicates you must leave the obstacle on the right.",
+    "pa": "Dassya hoya sign eh dasda aa ke rukawat nu sajje paasi chhadna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ رکاوٹ کو دائیں طرف چھوڑنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि रुकावट को दाईं ओर छोड़ना अनिवार्य है।"
+  },
+  "b:20239": {
+    "en": "The sign shown indicates you must turn left.",
+    "pa": "Dassya gaya sign khabbe mudan da hukam denda aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ بائیں مڑنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि बाईं ओर मुड़ना अनिवार्य है।"
+  },
+  "b:20240": {
+    "en": "The sign shown indicates that you must pass the lifebuoy leaving it on your left.",
+    "pa": "Dassya gaya sign eh dasda aa ke lifebuoy nu apne khabbe paasi chhadde hoye overtake karna chahida aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ لائف بوائے (salvagente) کو اپنی بائیں طرف چھوڑ کر پار کرنا ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि लाइफबॉय (salvagente) को अपनी बाईं ओर छोड़कर पार करना है।"
+  },
+  "b:20241": {
+    "en": "The sign shown indicates a mandatory direction to the left",
+    "pa": "Dikhaya gaya sign khabbe vall jann da zaroori rasta dasda aa",
+    "ur": "دکھایا گیا نشان بائیں طرف جانے کا لازمی راستہ بتاتا ہے",
+    "hi": "दिखाया गया चिह्न बाईं ओर जाने का अनिवार्य रास्ता बताता है"
+  },
+  "b:20242": {
+    "en": "The sign shown indicates that we are near an intersection",
+    "pa": "Dikhaya gaya sign dassda aa ke asin ikk chowk de nede aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ ہم ایک چوراہے کے قریب ہیں",
+    "hi": "दिखाया गया चिह्न बताता है कि हम एक चौराहे के पास हैं"
+  },
+  "b:20243": {
+    "en": "The sign shown indicates that it is not possible to continue on that road",
+    "pa": "Dikhaya gaya sign dassda aa ke us sadak te agge nahi ja sakde",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ اس سڑک پر آگے جانا ممکن نہیں ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि उस सड़क पर आगे जाना संभव नहीं है"
+  },
+  "b:20244": {
+    "en": "The sign shown obliges drivers to pass to the right of an obstacle",
+    "pa": "Dikhaya gaya sign driver nu rukawat de sajje paasiyon ton langna zaroori karda aa",
+    "ur": "دکھایا گیا نشان ڈرائیوروں کو کسی رکاوٹ کے دائیں طرف سے گزرنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न चालकों को किसी बाधा के दाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20245": {
+    "en": "The sign shown, placed in the presence of a traffic island (isola di traffico), obliges drivers to pass to the right",
+    "pa": "Dassya hoya sign, jo traffic island (isola di traffico) de kol laya hoya aa, driveran nu sajje paason langan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان، جو ٹریفک آئی لینڈ (isola di traffico) کی موجودگی میں لگا ہو، ڈرائیوروں کو دائیں طرف سے گزرنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न, जो ट्रैफ़िक आइलैंड (isola di traffico) की मौजूदगी में लगा हो, चालकों को दाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20246": {
+    "en": "The sign shown, placed in the presence of a lifebuoy, obliges drivers to pass to the right",
+    "pa": "Dikhaya gaya sign, jo salvagente (lifebuoy) de naal laya gaya ae, driver nu sajje paasi nikalne layi majboor karda aa",
+    "ur": "دکھایا گیا نشان، جو لائف بوائے (salvagente) کی موجودگی میں لگا ہو، ڈرائیوروں کو دائیں طرف سے گزرنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न, जो लाइफबॉय (salvagente) की मौजूदगी में लगा हो, चालकों को दाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20247": {
+    "en": "The sign shown, placed in the presence of a roadwork site, obliges drivers to pass to the right",
+    "pa": "Dikhaya gaya sign, jo road construction (cantiere stradale) de mauqe te laya gaya ae, driver nu sajje paasi nikalne layi majboor karda aa",
+    "ur": "دکھایا گیا نشان، جو سڑک کے کام (cantiere stradale) کی موجودگی میں لگا ہو، ڈرائیوروں کو دائیں طرف سے گزرنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न, जो सड़क के काम (cantiere stradale) की मौजूदगी में लगा हो, चालकों को दाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20248": {
+    "en": "The sign shown obliges drivers to pass to the right of a traffic divider (spartitraffico)",
+    "pa": "Dikhaya gaya sign driver nu spartitraffico (traffic divider) de sajje paasiyon ton langna zaroori karda aa",
+    "ur": "دکھایا گیا نشان ڈرائیوروں کو ٹریفک ڈیائیڈر (spartitraffico) کے دائیں طرف سے گزرنے کا پابند کرتا ہے",
+    "hi": "दिखाया गया चिह्न चालकों को ट्रैफ़िक डिवाइडर (spartitraffico) के दाईं ओर से गुजरने के लिए मजबूर करता है"
+  },
+  "b:20249": {
+    "en": "The sign shown warns of a dangerous curve to the right",
+    "pa": "Dassya hoya sign sajje paasi ik khatre wala morh (curva) pehlan hi das reha aa",
+    "ur": "دکھایا گیا نشان دائیں طرف ایک خطرناک موڑ کا پہلے سے بتاتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर एक खतरनाक मोड़ की चेतावनी देता है"
+  },
+  "b:20250": {
+    "en": "The sign shown indicates a deformed road to the right",
+    "pa": "Eh sign dikhaunda aa ke sajje paasi sadak kharab (deformata) aa",
+    "ur": "دکھایا گیا نشان دائیں طرف ٹیڑھی سڑک کی نشاندہی کرتا ہے",
+    "hi": "दिखाया गया चिह्न दाईं ओर ऊबड़-खाबड़ सड़क बताता है"
+  },
+  "b:20251": {
+    "en": "The sign shown obliges drivers to turn right",
+    "pa": "Dikhaya gaya sign driver nu sajje mudan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان ڈرائیورز کے لیے دائیں مڑنا لازمی قرار دیتا ہے",
+    "hi": "दिखाया गया चिह्न चालकों के लिए दाईं ओर मुड़ना अनिवार्य बनाता है"
+  },
+  "b:20252": {
+    "en": "The sign shown warns of the obligation to turn right ahead",
+    "pa": "Dikhaya gaya sign agge ton sajje mudan (svoltare a destra) di zaroorat bare khabardar karda aa",
+    "ur": "دکھایا گیا نشان آگے دائیں مڑنے کی پابندی سے خبردار کرتا ہے",
+    "hi": "दिखाया गया चिह्न आगे दाईं ओर मुड़ने की अनिवार्यता की चेतावनी देता है"
+  },
+  "b:20253": {
+    "en": "The sign shown indicates you must pass to the right.",
+    "pa": "Dassya hoya sign dassda aa ke sajje paasi ton guzarna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دائیں طرف سے گزرنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि दाईं ओर से गुजरना ज़रूरी है।"
+  },
+  "b:20254": {
+    "en": "The sign shown indicates that it is not allowed to pass the obstacle on the left.",
+    "pa": "Dassya gaya sign eh dasda aa ke khabbe passe rukawat nu overtake karan di ijazat nahi aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ رکاوٹ کے بائیں طرف سے گزرنے کی اجازت نہیں ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि रुकावट के बाईं ओर से गुजरने की अनुमति नहीं है।"
+  },
+  "b:20255": {
+    "en": "The sign shown indicates the obligation to pass the traffic divider on the right side.",
+    "pa": "Dassya hoya sign eh dasda aa ke spartitraffico nu sajje paasiyon ton cross karna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ ٹریفک ڈیوائیڈر (spartitraffico) کے دائیں طرف سے گزرنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि ट्रैफिक डिवाइडर (spartitraffico) के दाईं ओर से गुजरना ज़रूरी है।"
+  },
+  "b:20256": {
+    "en": "The sign shown indicates the obligation to leave a safety island on the left.",
+    "pa": "Dassya gaya sign eh dasda aa ke khabbe passe ikk safety island (isola salvagente) chadna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ سیفٹی آئی لینڈ (isola salvagente) کو بائیں طرف چھوڑنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि सेफ्टी आइलैंड (isola salvagente) को बाईं ओर छोड़ना ज़रूरी है।"
+  },
+  "b:20257": {
+    "en": "The sign shown indicates the obligation to pass to the right of a roadwork site.",
+    "pa": "Dikhaya gaya sign eh dasda aa ke road construction (cantiere stradale) ton sajje paasi nikalna zaroori aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ سڑک کے کام والی جگہ (cantiere stradale) کے دائیں طرف سے گزرنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि सड़क के काम वाली जगह (cantiere stradale) के दाईं ओर से गुजरना ज़रूरी है।"
+  },
+  "b:20258": {
+    "en": "The sign shown indicates the obligation to turn right.",
+    "pa": "Dassya gaya sign sajje mudan di ijazat (obbligo) denda aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ دائیں مڑنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि दाईं ओर मुड़ना ज़रूरी है।"
+  },
+  "b:20259": {
+    "en": "The sign shown indicates an obligation to pass the obstacle by leaving it on your right.",
+    "pa": "Dikhaya gaya sign eh dasda aa ke rukawat nu apne sajje paasi chhad ke paar karna zaroori aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ رکاوٹ کو اپنے دائیں طرف چھوڑتے ہوئے آگے گزرنا لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न यह बताता है कि बाधा को अपने दाईं ओर छोड़ते हुए आगे निकलना ज़रूरी है।"
+  },
+  "b:20260": {
+    "en": "The sign shown indicates a mandatory direction to the right.",
+    "pa": "Dikhaya gaya sign sajje vall jana zaroori dasda aa",
+    "ur": "دکھایا گیا نشان دائیں طرف جانے کا لازمی حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न दाईं ओर जाने का अनिवार्य निर्देश देता है।"
+  },
+  "b:20261": {
+    "en": "The sign shown indicates that we are near an intersection",
+    "pa": "Dikhaya gaya sign dassda aa ke asin ikk chowk de nede aa",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ ہم ایک چوراہے کے قریب ہیں",
+    "hi": "दिखाया गया चिह्न बताता है कि हम एक चौराहे के पास हैं"
+  },
+  "b:20262": {
+    "en": "The sign shown indicates that it is not possible to continue on that road",
+    "pa": "Dikhaya gaya sign dassda aa ke us sadak te agge nahi ja sakde",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ اس سڑک پر آگے جانا ممکن نہیں ہے",
+    "hi": "दिखाया गया चिह्न बताता है कि उस सड़क पर आगे जाना संभव नहीं है"
+  },
+  "b:20263": {
+    "en": "The sign shown indicates to the driver the only permitted passages.",
+    "pa": "Dassya hoya sign driver nu sirf ehna hi rasteyan ton langhan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان ڈرائیور کو صرف وہی راستے بتاتا ہے جن سے گزرنا جائز ہے۔",
+    "hi": "दिखाया गया चिह्न चालक को केवल वही रास्ते बताता है जिनसे गुजरना जायज़ है।"
+  },
+  "b:20264": {
+    "en": "The sign shown indicates the permitted passages to the right and to the left of a traffic island (isola di traffico).",
+    "pa": "Dikhaya gaya sign traffic island (isola di traffico) de sajje te khabbe paasiyon ton nikalne di ijazat denda aa",
+    "ur": "دکھایا گیا نشان ٹریفک آئی لینڈ (isola di traffico) کے دائیں اور بائیں طرف سے گزرنے کے جائز راستے بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न ट्रैफ़िक आइलैंड (isola di traffico) के दाईं और बाईं ओर से गुजरने के जायज़ रास्ते बताता है।"
+  },
+  "b:20265": {
+    "en": "The sign shown allows drivers to pass both to the right and to the left of a lifebuoy.",
+    "pa": "Dikhaya gaya sign driver nu ijazat denda aa ke oh salvagente (lifebuoy) de sajje te khabbe, dono paasiyon ton nikal sakde ne",
+    "ur": "دکھایا گیا نشان ڈرائیوروں کو لائف بوائے (lifebuoy) کے دائیں اور بائیں دونوں طرف سے گزرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न चालकों को लाइफबॉय (lifebuoy) के दाईं और बाईं दोनों ओर से गुजरने की अनुमति देता है।"
+  },
+  "b:20266": {
+    "en": "The sign shown allows passing to the right and to the left of a roadwork site.",
+    "pa": "Dikhaya gaya sign road de cantiere (roadwork site) de sajje te khabbe paasiyon ton nikalne di ijazat denda aa",
+    "ur": "دکھایا گیا نشان سڑک پر کام کی جگہ (roadwork site) کے دائیں اور بائیں طرف سے گزرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न सड़क पर काम चल रही जगह (roadwork site) के दाईं और बाईं ओर से गुजरने की अनुमति देता है।"
+  },
+  "b:20267": {
+    "en": "The sign shown indicates that you can pass to the right and to the left of a traffic divider.",
+    "pa": "Dassya gaya sign eh dassda aa ke tusi spartitraffico (traffic divider) de sajje te khabbe, dono paasiyon ton nikal sakde o",
+    "ur": "دکھایا گیا نشان بتاتا ہے کہ آپ ٹریفک ڈیائیڈر (traffic divider) کے دائیں اور بائیں طرف سے گزر سکتے ہیں۔",
+    "hi": "दिखाया गया चिह्न बताता है कि आप ट्रैफ़िक डिवाइडर (traffic divider) के दाईं और बाईं ओर से गुजर सकते हैं।"
+  },
+  "b:20268": {
+    "en": "The sign shown allows passing from both sides of the obstacle.",
+    "pa": "Dassya gaya sign rukawat de dono paasiyon ton langhan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان رکاوٹ کے دونوں طرف سے گزرنے کی اجازت دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न रुकावट के दोनों तरफ से गुजरने की अनुमति देता है।"
+  },
+  "b:20269": {
+    "en": "The sign shown obliges you to turn left or right at the intersection.",
+    "pa": "Dikhaya gaya sign chowk te khabbe ya sajje mudna zaroori karda aa",
+    "ur": "دکھایا گیا نشان چوراہے پر بائیں مڑنے یا دائیں مڑنے کا پابند کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न चौराहे पर बाईं ओर मुड़ने या दाईं ओर मुड़ने के लिए मजबूर करता है।"
+  },
+  "b:20270": {
+    "en": "The sign shown forbids continuing on that road.",
+    "pa": "Ditta hoyi sign us sadak te agge jaan ton mana kardi aa",
+    "ur": "دکھایا گیا نشان اس سڑک پر آگے جانے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न उस सड़क पर आगे जाने से मना करता है।"
+  },
+  "b:20271": {
+    "en": "The sign shown is, normally, preceded by the ROTATORIA (roundabout) sign.",
+    "pa": "Is sign ton pehlan, aam taur te, gol chakkar (ROTATORIA) wala sign hunda aa",
+    "ur": "دکھایا گیا نشان، عام طور پر، ROTATORIA (گول چکر) کے نشان سے پہلے آتا ہے۔",
+    "hi": "दिखाया गया चिह्न, आमतौर पर, ROTATORIA (गोल चक्कर) के चिह्न से पहले आता है।"
+  },
+  "b:20272": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20273": {
+    "en": "The sign shown is a prohibition sign.",
+    "pa": "Dikhaya gaya sign ik prohibition (divieto) wala sign aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न रोक लगाने वाला (prohibition) चिह्न है।"
+  },
+  "b:20274": {
+    "en": "The sign shown warns of an intersection regulated with roundabout (rotatoria) traffic.",
+    "pa": "Dassya gaya sign gol chakkar (rotatoria) wale chowk di pehlan nishani dinda aa",
+    "ur": "دکھایا گیا نشان ایک ایسے چوراہا (incrocio) سے خبردار کرتا ہے جہاں ٹریفک (circolazione) گول چکر (rotatoria) کے مطابق چلتی ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे चौराहे (incrocio) की चेतावनी देता है जहाँ ट्रैफ़िक (circolazione) गोल चक्कर (rotatoria) के अनुसार चलता है।"
+  },
+  "b:20275": {
+    "en": "The sign shown, at a square, requires traffic to follow the direction indicated.",
+    "pa": "Is sign da matlab ae, ikk piazza (chowk) de kol, traffic nu dikhayi gayi direction vich chalna zaroori aa",
+    "ur": "دکھایا گیا نشان، ایک چوک پر، اس سمت میں ٹریفک (circolazione) چلنے کا حکم دیتا ہے جو نشان (segnale) میں دکھائی گئی ہے۔",
+    "hi": "दिखाया गया चिह्न, एक चौक पर, उस दिशा में ट्रैफ़िक (circolazione) चलाने का आदेश देता है जो निशान (segnale) में दिखाई गई है।"
+  },
+  "b:20276": {
+    "en": "The sign shown is placed before the exit into an area where roundabout (rotatoria) traffic is required.",
+    "pa": "Ditta gaya sign us area de nikalne ton pehlan laya gaya aa jithe gol chakkar (rotatoria) wala traffic zaroori aa",
+    "ur": "دکھایا گیا نشان اس جگہ میں داخل ہونے سے پہلے لگا ہوا ہے جہاں گول چکر (rotatoria) والی ٹریفک (circolazione) لازمی ہے۔",
+    "hi": "दिखाया गया चिह्न उस जगह में जाने से पहले लगा है जहाँ गोल चक्कर (rotatoria) वाला ट्रैफ़िक (circolazione) ज़रूरी है।"
+  },
+  "b:20277": {
+    "en": "The sign shown is a prescription sign (segnale di prescrizione).",
+    "pa": "Dikhaya gaya sign ik prescription sign (segnale di prescrizione) aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان (segnale di prescrizione) ہے",
+    "hi": "दिखाया गया चिह्न एक आदेश देने वाला चिह्न (segnale di prescrizione) है"
+  },
+  "b:20278": {
+    "en": "The sign shown is a prohibition sign.",
+    "pa": "Dikhaya gaya sign ik prohibition (divieto) wala sign aa",
+    "ur": "دکھایا گیا نشان پابندی کا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न रोक लगाने वाला (prohibition) चिह्न है।"
+  },
+  "b:20279": {
+    "en": "The sign shown warns of a mandatory direction to the left (sinistra).",
+    "pa": "Dikhaya gaya sign agge ton khabbe (sinistra) vall jana zaroori hon di khabardar karda aa",
+    "ur": "دکھایا گیا نشان بائیں (sinistra) طرف جانے کے لازمی راستے سے خبردار کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं (sinistra) ओर जाने के अनिवार्य रास्ते की चेतावनी देता है।"
+  },
+  "b:20280": {
+    "en": "The sign shown is placed on the light post in the centre of a roundabout (rotatoria).",
+    "pa": "Dikhaya gaya sign gol chakkar (rotatoria) de vichkar light wali pillar te laggaya hoya aa",
+    "ur": "دکھایا گیا نشان گول چکر (rotatoria) کے بیچ میں لگے ہوئے لائٹ والے کھمبے پر لگا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न गोल चक्कर (rotatoria) के बीच में लगे लाइट वाले खंभे पर लगा है।"
+  },
+  "b:20281": {
+    "en": "The sign shown is combined with a PASSAGGIO OBBLIGATORIO A SINISTRA sign.",
+    "pa": "Dikhaya gaya sign PASSAGGIO OBBLIGATORIO A SINISTRA (khabbe paasi jao) de sign naal milaya gaya aa",
+    "ur": "دکھایا گیا نشان بائیں طرف سے گزرنے کے لازمی نشان (PASSAGGIO OBBLIGATORIO A SINISTRA) کے ساتھ ملا ہوا ہے۔",
+    "hi": "दिखाया गया चिह्न बाईं ओर से गुजरने के अनिवार्य निशान (PASSAGGIO OBBLIGATORIO A SINISTRA) के साथ जुड़ा हुआ है।"
+  },
+  "b:20282": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20283": {
+    "en": "The sign shown is placed before the exit into a square with roundabout (rotatoria) traffic.",
+    "pa": "Dikhaya gaya sign gol chakkar (rotatoria) wale chowk vich nikalne ton pehlan laya gaya aa",
+    "ur": "دکھایا گیا نشان ایک ایسے چوک میں داخل ہونے سے پہلے لگا ہوا ہے جہاں گول چکر (rotatoria) کا ٹریفک ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे चौक में जाने से पहले लगा है जहाँ गोल चक्कर (rotatoria) का ट्रैफ़िक है।"
+  },
+  "b:20284": {
+    "en": "The sign shown indicates the presence of an intersection (incrocio) where the traffic is regulated as a roundabout (rotatoria).",
+    "pa": "Dikhaya gaya sign eh dasda aa ke ik chowk (incrocio) aa jithe traffic gol chakkar (rotatoria) de hisab naal chalda aa",
+    "ur": "دکھایا گیا نشان ایک ایسے چوراہے (incrocio) کی موجودگی بتاتا ہے جہاں ٹریفک کا نظام گول چکر (rotatoria) کے مطابق ہے۔",
+    "hi": "दिखाया गया चिह्न एक ऐसे चौराहे (incrocio) की मौजूदगी बताता है जहाँ ट्रैफ़िक का नियम गोल चक्कर (rotatoria) के अनुसार है।"
+  },
+  "b:20285": {
+    "en": "The sign shown is a mandatory sign (segnale di obbligo).",
+    "pa": "Dikhaya gaya sign ik segnale di obbligo (mandatory sign) aa",
+    "ur": "دکھایا گیا نشان ایک لازمی نشان (segnale di obbligo) ہے۔",
+    "hi": "दिखाया गया चिह्न एक अनिवार्य चिह्न (segnale di obbligo) है।"
+  },
+  "b:20286": {
+    "en": "The sign shown obliges drivers (conducenti) to drive according to the direction indicated by the arrows.",
+    "pa": "Dassya gaya sign driver nu arrows di dikhayi gayi direction vich chalan layi majboor karda aa",
+    "ur": "دکھایا گیا نشان ڈرائیورز (conducenti) کو تیر کے نشانات میں بتائی گئی سمت میں چلنے کا پابند کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न चालकों (conducenti) को तीरों द्वारा दिखाए गए दिशा में चलने के लिए बाध्य करता है।"
+  },
+  "b:20287": {
+    "en": "The sign in figure (A) on roads outside built-up areas (extraurbane) is preceded by the danger sign of roundabout (rotatoria) traffic in figure (B).",
+    "pa": "Shehar ton bahar is sign (A) ton pehlan gol chakkar (rotatoria) traffic de khatre wala sign (B) hunda aa",
+    "ur": "شہر سے باہر (extraurbane) سڑکوں پر شکل (A) والا نشان، شکل (B) میں دکھائے گئے گول چکر (rotatoria) کے ٹریفک کے خطرے کے نشان سے پہلے آتا ہے۔",
+    "hi": "शहर से बाहर (extraurbane) सड़कों पर चित्र (A) वाला चिह्न, चित्र (B) में दिखाए गए गोल चक्कर (rotatoria) के ट्रैफ़िक के खतरे के चिह्न से पहले आता है।"
+  },
+  "b:20288": {
+    "en": "The sign shown prescribes a roundabout (rotatoria) obligation only for cars (autovetture).",
+    "pa": "Is sign da matlab ae ke gol chakkar (ROTATORIA) sirf car (autovetture) layi zaroori aa",
+    "ur": "دکھایا گیا نشان صرف کاروں (autovetture) کے لیے گول چکر (rotatoria) کی پابندی کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न केवल कारों (autovetture) के लिए गोल चक्कर (rotatoria) की अनिवार्यता बताता है।"
+  },
+  "b:20289": {
+    "en": "The sign shown is placed on a small post in the middle of the intersection, around which you must drive following the arrows.",
+    "pa": "Dikhaya gaya sign chowk de vichkar ik choti colonnina te laggaya hoya aa, jis de charo paase tiran (frecce) de mutabiq ghumna zaroori aa",
+    "ur": "دکھایا گیا نشان چوراہے (incrocio) کے بیچ میں ایک چھوٹے ستون پر لگا ہوا ہے، جس کے گرد آپ کو تیر کے نشانات کے مطابق مڑنا چاہیے۔",
+    "hi": "दिखाया गया चिह्न चौराहे (incrocio) के बीच में एक छोटे खंभे पर लगा है, जिसके चारों ओर आपको तीरों के अनुसार मुड़ना चाहिए।"
+  },
+  "b:20290": {
+    "en": "The sign shown is placed at the beginning of a dead-end road.",
+    "pa": "Dikhaya gaya sign ikk band sadak (senza uscita) de shuru vich laya gaya aa",
+    "ur": "دکھایا گیا نشان ایک ایسی سڑک کے شروع میں لگا ہے جس کا کوئی راستہ نہیں نکلتا (senza uscita)۔",
+    "hi": "दिखाया गया चिह्न एक ऐसी सड़क की शुरुआत में लगा है जो आगे जाकर बंद हो जाती है (senza uscita)।"
+  },
+  "b:20291": {
+    "en": "The sign shown indicates the obligation to turn back.",
+    "pa": "Dassya gaya sign wapas mun (torn back) hon da hukam dinda aa",
+    "ur": "دکھایا گیا نشان واپس مڑنے کا حکم دیتا ہے۔",
+    "hi": "दिखाया गया चिह्न वापस मुड़ने का आदेश देता है।"
+  },
+  "b:20292": {
+    "en": "The sign shown does not apply to mopeds (ciclomotori).",
+    "pa": "Dikhaya gaya sign moped (ciclomotori) layi nahi hai",
+    "ur": "دکھایا گیا نشان موپیڈ (ciclomotori) کے لیے لاگو نہیں ہوتا۔",
+    "hi": "दिखाया गया चिह्न मोपेड (ciclomotori) के लिए लागू नहीं होता है।"
+  },
+  "b:20293": {
+    "en": "When the sign shown is present, it is allowed to drive at a speed of 40 km/h",
+    "pa": "Jadon eh sign (segnale) dikhda hove, te 40 km/h di speed te chalna ijazat hai",
+    "ur": "جب دکھایا گیا نشان موجود ہو، تو 40 km/h کی رفتار سے گاڑی چلانے کی اجازت ہے",
+    "hi": "जब दिखाया गया चिह्न मौजूद हो, तो 40 km/h की रफ़्तार से गाड़ी चलाने की अनुमति है"
+  },
+  "b:20294": {
+    "en": "The sign shown indicates the speed limit below which it is forbidden to drive",
+    "pa": "Dassya gaya sign us speed limit nu dassda aa jis ton ghatt speed te gaddi chalana mana aa",
+    "ur": "دکھایا گیا نشان اس رفتار کی حد کو ظاہر کرتا ہے جس سے کم رفتار پر گاڑی چلانا منع ہے",
+    "hi": "दिखाया गया चिह्न उस स्पीड लिमिट को बताता है जिससे कम रफ़्तार पर गाड़ी चलाना मना है"
+  },
+  "b:20295": {
+    "en": "The sign shown is a mandatory sign (segnale di obbligo).",
+    "pa": "Dikhaya gaya sign ik segnale di obbligo (mandatory sign) aa",
+    "ur": "دکھایا گیا نشان ایک لازمی نشان (segnale di obbligo) ہے۔",
+    "hi": "दिखाया गया चिह्न एक अनिवार्य चिह्न (segnale di obbligo) है।"
+  },
+  "b:20296": {
+    "en": "The sign shown requires driving at a speed of at least 30 km/h",
+    "pa": "Dassya hoya sign eh hukam denda aa ke kam az kam 30 km/h di speed te chalo",
+    "ur": "دکھایا گیا نشان کم از کم 30 km/h کی رفتار سے گاڑی چلانے کا حکم دیتا ہے",
+    "hi": "दिखाया गया चिह्न कम से कम 30 km/h की रफ़्तार से गाड़ी चलाने का आदेश देता है"
+  },
+  "b:20297": {
+    "en": "The sign shown forces vehicles to maintain at least the indicated speed",
+    "pa": "Dassya gaya sign vehicles nu kam az kam dassi gayi speed (velocità) te chalna majboor karda aa",
+    "ur": "دکھایا گیا نشان گاڑیوں کے لیے بتائی گئی رفتار سے کم نہ چلنا لازمی قرار دیتا ہے",
+    "hi": "दिखाया गया चिह्न गाड़ियों के लिए बताई गई रफ़्तार से कम न चलना ज़रूरी बनाता है"
+  },
+  "b:20298": {
+    "en": "The sign shown forbids the transito (passage) to vehicles that are not able to follow the rule",
+    "pa": "Dikhaya gaya sign unna vehriyan nu langhne ton mana karda aa jo prescription nu follow karan de kabil nahi ne",
+    "ur": "دکھایا گیا نشان ان گاڑیوں کے گزرنے (transito) پر پابندی لگاتا ہے جو حکم پر عمل کرنے کے قابل نہ ہوں",
+    "hi": "दिखाया गया चिह्न उन गाड़ियों के गुज़रने (transito) पर रोक लगाता है जो नियम का पालन करने में सक्षम न हों"
+  },
+  "b:20299": {
+    "en": "The sign shown allows driving at a speed of 20 km/h",
+    "pa": "Dassya gaya sign 20 km/h di speed te chalan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان 20 km/h کی رفتار سے گاڑی چلانے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न 20 km/h की रफ़्तार से गाड़ी चलाने की अनुमति देता है"
+  },
+  "b:20300": {
+    "en": "The sign shown indicates the end of the maximum speed limit.",
+    "pa": "Dassya hoya sign maximum speed limit di khatam hon da pata denda aa",
+    "ur": "دکھایا گیا نشان زیادہ سے زیادہ رفتار کی حد کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न अधिकतम स्पीड लिमिट के खत्म होने को बताता है।"
+  },
+  "b:20301": {
+    "en": "The sign shown forbids exceeding the indicated speed",
+    "pa": "Dassya hoya sign dassi gayi speed ton zyada speed naal chalan ton mana karda aa",
+    "ur": "دکھایا گیا نشان بتائی گئی رفتار سے زیادہ تیز چلنے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न बताई गई स्पीड से तेज़ चलने से मना करता है"
+  },
+  "b:20302": {
+    "en": "The sign shown allows driving at a speed higher than 30 km/h, without any limit",
+    "pa": "Dikhaya gaya sign 30 km/h ton zyada speed naal chalan di ijazat denda aa, bina kise limit de",
+    "ur": "دکھایا گیا نشان 30 km/h سے زیادہ رفتار پر بغیر کسی حد کے گاڑی چلانے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न 30 km/h से ज़्यादा की रफ़्तार पर, बिना किसी सीमा के गाड़ी चलाने की अनुमति देता है"
+  },
+  "b:20303": {
+    "en": "The sign shown requires driving at a constant speed of 30 km/h",
+    "pa": "Dassya hoya sign eh kehnda aa ke 30 km/h di constant speed naal chalna zaroori aa",
+    "ur": "دکھایا گیا نشان 30 km/h کی مستقل رفتار پر گاڑی چلانے کا حکم دیتا ہے",
+    "hi": "दिखाया गया चिह्न 30 km/h की एक समान रफ़्तार पर गाड़ी चलाने का आदेश देता है"
+  },
+  "b:20304": {
+    "en": "The sign shown is an indication sign.",
+    "pa": "Dikhaya gaya sign ik indication sign aa",
+    "ur": "دکھایا گیا نشان ایک اشارہ کرنے والا نشان ہے۔",
+    "hi": "दिखाया गया चिह्न एक संकेत देने वाला चिह्न है।"
+  },
+  "b:20305": {
+    "en": "The sign shown forbids traffic for vehicles that are not able to drive at least 30 km/h.",
+    "pa": "Dassya gaya sign unna vehicles layi traffic rokda aa jo ghat ton ghat 30 km/h di speed te nahi chal sakde",
+    "ur": "دکھایا گیا نشان ان گاڑیوں کے ٹریفک (circolazione) پر پابندی لگاتا ہے جو کم از کم 30 km/h کی رفتار سے نہیں چل سکتیں۔",
+    "hi": "दिखाया गया चिह्न (segnale) उन वाहनों के ट्रैफ़िक (circolazione) पर रोक लगाता है जो कम से कम 30 km/h की रफ़्तार से नहीं चल सकते।"
+  },
+  "b:20306": {
+    "en": "The sign shown sets a minimum speed limit.",
+    "pa": "Dassya gaya sign speed di ikk minimum limit dasda aa",
+    "ur": "دکھایا گیا نشان کم از کم رفتار کی حد مقرر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) कम से कम स्पीड की लिमिट तय करता है।"
+  },
+  "b:20307": {
+    "en": "The sign shown forces you to keep a speed not lower than 30 km/h.",
+    "pa": "Dassya gaya sign eh zaroori karda aa ke speed 30 km/h ton ghatt na rakhi jave",
+    "ur": "دکھایا گیا نشان 30 km/h سے کم نہ ہونے والی رفتار برقرار رکھنے کا پابند کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) 30 km/h से कम न होने वाली स्पीड बनाए रखने के लिए मजबूर करता है।"
+  },
+  "b:20308": {
+    "en": "When the sign shown is present, it is allowed to drive within the maximum speed limits valid for that road.",
+    "pa": "Je eh sign (segnale) maujood aa, te is sadak layi jo maximum speed limits ne, unna de andar gaddi chalaun di ijazat aa",
+    "ur": "دکھایا گیا نشان موجود ہونے کی صورت میں، اس سڑک کے لیے موجود زیادہ سے زیادہ رفتار کی حد کے اندر چلنے کی اجازت ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) होने पर, उस सड़क के लिए लागू अधिकतम स्पीड लिमिट के अंदर गाड़ी चलाना जायज़ है।"
+  },
+  "b:20309": {
+    "en": "The sign shown allows traffic for vehicles moving at a speed equal to or higher than the one shown.",
+    "pa": "Dassya gaya sign unna vehicles nu traffic di ijazat denda aa jo dassi gayi speed de barabar ya us ton zyada speed te chal rahe ne",
+    "ur": "دکھایا گیا نشان ان گاڑیوں کے ٹریفک (circolazione) کی اجازت دیتا ہے جو دکھائی گئی رفتار کے برابر یا اس سے زیادہ رفتار پر چل رہی ہوں۔",
+    "hi": "दिखाया गया चिह्न (segnale) उन वाहनों के ट्रैफ़िक (circolazione) की अनुमति देता है जो दिखाई गई स्पीड के बराबर या उससे ज़्यादा स्पीड पर चल रहे हैं।"
+  },
+  "b:20310": {
+    "en": "The sign shown indicates the maximum speed limit.",
+    "pa": "Dikhaya gaya sign maximum speed di limit dassda aa",
+    "ur": "دکھایا گیا نشان زیادہ سے زیادہ رفتار کی حد بتاتا ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) अधिकतम स्पीड लिमिट बताता है।"
+  },
+  "b:20311": {
+    "en": "The sign shown indicates that traffic is reserved for vehicles with a maximum speed lower than the one shown",
+    "pa": "Dassya gaya sign eh dassda aa ke traffic sirf unna vehicles layi hai jinna di maximum speed dassi gayi speed ton ghatt aa",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ ٹریفک صرف ان گاڑیوں کے لیے ہے جن کی زیادہ سے زیادہ رفتار دکھائی گئی رفتار سے کم ہے",
+    "hi": "दिखाया गया चिह्न यह बताता है कि ट्रैफ़िक केवल उन वाहनों के लिए है जिनकी अधिकतम स्पीड दिखाई गई स्पीड से कम है"
+  },
+  "b:20312": {
+    "en": "The sign shown forbids driving at a speed higher than the one shown",
+    "pa": "Dassya hoya sign eh mana karda aa ke tusi dassi gayi speed ton zyada speed naal na chalo",
+    "ur": "دکھایا گیا نشان دکھائی گئی رفتار سے زیادہ رفتار پر گاڑی چلانے سے منع کرتا ہے",
+    "hi": "दिखाया गया चिह्न दिखाई गई स्पीड से ज़्यादा स्पीड पर गाड़ी चलाने से मना करता है"
+  },
+  "b:20313": {
+    "en": "The sign shown allows driving at a speed of 25 km/h",
+    "pa": "Dassya hoya sign 25 km/h di speed te chalan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان 25 km/h کی رفتار سے گاڑی چلانے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न 25 km/h की स्पीड पर गाड़ी चलाने की अनुमति देता है"
+  },
+  "b:20314": {
+    "en": "The sign shown obliges to maintain a minimum safety distance of 30 metres from the vehicle in front",
+    "pa": "Dassya gaya sign agge wali gaddi ton 30 metre di kam az kam safety distance rakhna zaroori karda aa",
+    "ur": "دکھایا گیا نشان آگے والی گاڑی سے کم از کم 30 میٹر کا حفاظتی فاصلہ برقرار رکھنا لازمی قرار دیتا ہے",
+    "hi": "दिखाया गया चिह्न आगे वाले वाहन से कम से कम 30 मीटर की सेफ़्टी दूरी बनाए रखना ज़रूरी बनाता है"
+  },
+  "b:20315": {
+    "en": "The sign shown indicates the prohibition of passage to vehicles with a total mass higher than 30 t",
+    "pa": "Dassya gaya sign 30 t ton zyada kul wazan (massa complessiva) waliyan gaddiyan de langhne (transito) te pabandi dassda aa",
+    "ur": "دکھایا گیا نشان 30 t سے زیادہ کل وزن (massa complessiva) والی گاڑیوں کے گزرنے (transito) پر پابندی لگاتا ہے",
+    "hi": "दिखाया गया चिह्न 30 t से ज़्यादा कुल वज़न (massa complessiva) वाले वाहनों के गुज़रने (transito) पर रोक लगाता है"
+  },
+  "b:20316": {
+    "en": "The sign shown allows driving at a speed lower than the one indicated",
+    "pa": "Dassya hoya sign eh ijazat denda aa ke tusi dassi gayi speed ton ghatt speed te chal sakde o",
+    "ur": "دکھایا گیا نشان بتائی گئی رفتار سے کم رفتار پر چلنے کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न बताई गई स्पीड से कम स्पीड पर चलने की इजाज़त देता है"
+  },
+  "b:20317": {
+    "en": "The sign shown indicates the recommended speed",
+    "pa": "Dikhaya gaya sign recommended speed dassda aa",
+    "ur": "دکھایا گیا نشان تجویز کردہ رفتار بتاتا ہے",
+    "hi": "दिखाया गया चिह्न सुझाई गई स्पीड बताता है"
+  },
+  "b:20318": {
+    "en": "The sign shown indicates the end of a restriction.",
+    "pa": "Dikhaya gaya sign ikk prescription (prescrizione) de khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان پابندی کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न पाबंदी के खत्म होने को बताता है।"
+  },
+  "b:20319": {
+    "en": "The sign shown indicates the end of the minimum speed limit",
+    "pa": "Dassya hoya sign minimum speed limit de khatam hon nu dassda aa",
+    "ur": "دکھایا گیا نشان کم از کم سپیڈ کی حد کا خاتمہ بتاتا ہے",
+    "hi": "दिखाया गया चिह्न कम से कम स्पीड की सीमा का खत्म होना बताता है"
+  },
+  "b:20320": {
+    "en": "The sign shown indicates that you no longer have the obligation to travel at a speed at least equal to the one indicated",
+    "pa": "Dassya hoya sign eh dasda aa ke hun tuhade layi eh zaroori nahi reha ke tusi dikhayi gayi speed de barabar ya us ton zyada speed te chalo",
+    "ur": "دکھایا گیا نشان یہ بتاتا ہے کہ اب آپ پر اتنی رفتار سے ٹریفک (circolazione) میں چلنا لازمی نہیں ہے جتنی نشان میں بتائی گئی ہے",
+    "hi": "दिखाया गया चिह्न यह बताता है कि अब आप पर उतनी स्पीड से ट्रैफ़िक (circolazione) में चलना ज़रूरी नहीं है जितनी बताई गई है"
+  },
+  "b:20321": {
+    "en": "The sign shown allows you to travel within the maximum speed limits in force for that road",
+    "pa": "Dikhaya gaya sign os sadak layi maujooda maximum speed limits de andar chalan di ijazat denda aa",
+    "ur": "دکھایا گیا نشان اس سڑک کے لیے موجود زیادہ سے زیادہ رفتار کی حد کے اندر ٹریفک (circolazione) کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न उस सड़क के लिए लागू अधिकतम स्पीड लिमिट के अंदर ट्रैफ़िक (circolazione) की अनुमति देता है"
+  },
+  "b:20322": {
+    "en": "The sign shown allows you to travel at a speed higher than the one indicated",
+    "pa": "Dikhaya gaya sign is gall di ijazat denda aa ke tusi dassi gayi speed ton zyada speed naal chal sakde o",
+    "ur": "دکھایا گیا نشان بتائی گئی رفتار سے زیادہ رفتار پر ٹریفک (circolazione) کی اجازت دیتا ہے",
+    "hi": "दिखाया गया चिह्न बताई गई स्पीड से ज़्यादा स्पीड पर ट्रैफ़िक (circolazione) की अनुमति देता है"
+  },
+  "b:20323": {
+    "en": "The sign shown indicates the end of the maximum speed limit.",
+    "pa": "Dassya hoya sign maximum speed limit di khatam hon da pata denda aa",
+    "ur": "دکھایا گیا نشان زیادہ سے زیادہ رفتار کی حد کے خاتمے کو ظاہر کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न अधिकतम स्पीड लिमिट के खत्म होने को बताता है।"
+  },
+  "b:20324": {
+    "en": "The sign shown indicates the end of the ban on passage for vehicles with a total mass (massa complessiva) higher than 30 tonnes",
+    "pa": "Is sign da matlab ae ke 30 ton ton zyada kul wazan (massa complessiva) waliyan gaddiyan de langhne (transito) di pabandi khatam ho gayi ae",
+    "ur": "دکھایا گیا نشان 30 ٹن سے زیادہ کل وزن (massa complessiva) والے گاڑیوں کے گزرنے (transito) کی پابندی کے خاتمے کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न 30 टन से ज़्यादा कुल वज़न (massa complessiva) वाले वाहनों के गुज़रने (transito) की पाबंदी के खत्म होने को दर्शाता है"
+  },
+  "b:20325": {
+    "en": "The sign shown forbids traffic for vehicles with a mass higher than 30 tonnes",
+    "pa": "Dassya gaya sign 30 ton ton zyada mass (massa) waliyan gaddiyan layi traffic mana karda aa",
+    "ur": "دکھایا گیا نشان 30 ٹن سے زیادہ وزن والی گاڑیوں کی ٹریفک (circolazione) پر پابندی لگاتا ہے",
+    "hi": "दिखाया गया चिह्न 30 टन से ज़्यादा वज़न वाले वाहनों के ट्रैफ़िक (circolazione) पर रोक लगाता है"
+  },
+  "b:20326": {
+    "en": "The sign shown indicates the end of the maximum length limit for vehicle combinations",
+    "pa": "Dikhaya gaya sign veehlan de combinations (complessi di veicoli) di maximum length di limit khatam hon da pata denda aa",
+    "ur": "دکھایا گیا نشان گاڑیوں کے مجموعے (complexes of vehicles) کی زیادہ سے زیادہ لمبائی کی حد کے خاتمے کو ظاہر کرتا ہے",
+    "hi": "दिखाया गया चिह्न गाड़ियों के समूह की अधिकतम लंबाई की लिमिट के खत्म होने को दर्शाता है"
+  },
+  "b:20327": {
+    "en": "The sign shown indicates the end of the obligation to keep a distance of at least 30 metres from the vehicle in front.",
+    "pa": "Dassya gaya sign eh dassda aa ke agge wali gaddi ton ghat ton ghat 30 metres da fasla rakhna zaroori nahi reha",
+    "ur": "دکھایا گیا نشان اس بات کا اشارہ ہے کہ آگے والے گاڑی سے کم از کم 30 میٹر کا فاصلہ رکھنے کی پابندی ختم ہو گئی ہے۔",
+    "hi": "दिखाया गया चिह्न बताता है कि आगे वाली गाड़ी से कम से कम 30 मीटर की दूरी बनाए रखने की मजबूरी खत्म हो गई है।"
+  },
+  "b:20328": {
+    "en": "The sign shown forbids driving at a speed of 30 km/h.",
+    "pa": "Dassya hoya sign 30 km/h di speed te chalan ton mana karda aa",
+    "ur": "دکھایا گیا نشان 30 km/h کی رفتار سے گاڑی چلانے سے منع کرتا ہے۔",
+    "hi": "दिखाया गया चिह्न 30 km/h की स्पीड पर गाड़ी चलाने से मना करता है।"
+  },
+  "b:20329": {
+    "en": "The sign shown requires driving with chains or winter tyres (pneumatici).",
+    "pa": "Dikhaya gaya sign eh kehnda aa ke chains ya winter tyres (pneumatici) naal gaddi chalani zaroori aa",
+    "ur": "دکھایا گیا نشان (segnale) یہ حکم دیتا ہے کہ زنجیروں یا سردیوں کے ٹائروں (pneumatici) کے ساتھ گاڑی چلانی چاہیے۔",
+    "hi": "दिखाया गया चिह्न (segnale) यह आदेश देता है कि चेन या सर्दियों के टायर (pneumatici) के साथ गाड़ी चलाएं।"
+  },
+  "b:20330": {
+    "en": "The sign shown indicates that traffic (circolazione) is allowed only with chains or winter tyres (pneumatici).",
+    "pa": "Eh sign dassda aa ke traffic sirf chains ya winter tyres (pneumatici) naal hi chal sakda aa",
+    "ur": "دکھایا گیا نشان (segnale) یہ بتاتا ہے کہ ٹریفک (circolazione) صرف زنجیروں یا سردیوں کے ٹائروں (pneumatici) کے ساتھ ہی allowed ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) यह बताता है कि ट्रैफ़िक (circolazione) केवल चेन या सर्दियों के टायर (pneumatici) के साथ ही allowed है।"
+  },
+  "b:20331": {
+    "en": "The sign shown allows passage (transito) only to vehicles equipped with chains or winter tyres (pneumatici).",
+    "pa": "Is sign da matlab ae ke sirf ohna gaddiyan nu langhne di ijazat aa jinna vich chains ya winter tyres (pneumatici) lage hoye ne",
+    "ur": "دکھایا گیا نشان (segnale) صرف ان گاڑیوں کو گزرنے (transito) کی اجازت دیتا ہے جن میں زنجیریں یا سردیوں کے ٹائر (pneumatici) لگے ہوں۔",
+    "hi": "दिखाया गया चिह्न (segnale) केवल उन्हीं गाड़ियों को गुज़रने (transito) की अनुमति देता है जिनमें चेन या सर्दियों के टायर (pneumatici) लगे हों।"
+  },
+  "b:20332": {
+    "en": "The sign shown forbids passage (transito) to vehicles without chains or winter tyres (pneumatici).",
+    "pa": "Eh sign unna vehicles nu langhne ton mana karda aa jinna kol chains ya winter tyres (pneumatici) nahi ne",
+    "ur": "دکھایا گیا نشان (segnale) ان گاڑیوں کے گزرنے (transito) پر پابندی لگاتا ہے جن میں زنجیریں یا سردیوں کے ٹائر (pneumatici) نہ ہوں۔",
+    "hi": "दिखाया गया चिह्न (segnale) उन गाड़ियों के गुज़रने (transito) पर रोक लगाता है जिनमें चेन या सर्दियों के टायर (pneumatici) न हों।"
+  },
+  "b:20333": {
+    "en": "The sign shown warns of a stretch of road where it is necessary to proceed with particular caution.",
+    "pa": "Dassya hoya sign pehlan hi dassda aa ke sadak da agla hissa aisa aa jithe khaas ehtiyat naal chalna zaroori aa",
+    "ur": "دکھایا گیا نشان (segnale) سڑک کے اس حصے کے بارے میں خبردار کرتا ہے جہاں خاص احتیاط کے ساتھ چلنا ضروری ہے۔",
+    "hi": "दिखाया गया चिह्न (segnale) सड़क के उस हिस्से के बारे में चेतावनी देता है जहाँ खास सावधानी के साथ आगे बढ़ना ज़रूरी है।"
+  },
+  "b:20334": {
+    "en": "The sign shown is found on roads that, in particular conditions, are covered in snow or ice.",
+    "pa": "Eh sign unna sadkan te milda aa jo khaas halatan vich, barf naal dhakiyan ya barfili (innevate o ghiacciate) hundiyan ne",
+    "ur": "دکھایا گیا نشان (segnale) ایسی سڑکوں پر ہوتا ہے جو خاص حالات میں برف یا برفانی تہوں (ice) سے ڈھکی ہوتی ہیں۔",
+    "hi": "दिखाया गया चिह्न (segnale) उन सड़कों पर पाया जाता है जो खास स्थितियों में बर्फ या पाले (ice) से ढकी होती हैं।"
+  },
+  "b:20335": {
+    "en": "The sign shown forbids traffic for vehicles fitted with tyres having chains.",
+    "pa": "Eh sign chains wale tyreyan waliyan gaddiyan layi traffic mana karda aa",
+    "ur": "دکھایا گیا نشان ان گاڑیوں کے ٹریفک (circolazione) پر پابندی لگاتا ہے جن کے ٹائر (pneumatici) پر زنجیریں لگی ہوں۔",
+    "hi": "दिखाया गया चिह्न उन गाड़ियों के ट्रैफ़िक (circolazione) पर रोक लगाता है जिनके टायर (pneumatici) में चेन लगी हो।"
+  }
+}

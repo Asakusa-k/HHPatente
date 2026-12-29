@@ -1,0 +1,236 @@
+{
+  "cqc:36568": {
+    "en": "Kinetic energy (energia cinetica) affects the vehicle's braking distance.",
+    "pa": "Kinetic energy (energia cinetica) gaddi di braking distance te asar paundi aa",
+    "ur": "حرکی توانائی (kinetic energy) گاڑی کے بریک لگانے کے فاصلے پر اثر انداز ہوتی ہے۔",
+    "hi": "काइनेटिक एनर्जी (kinetic energy) गाड़ी के ब्रेक लगाने की दूरी पर असर डालती है।"
+  },
+  "cqc:36569": {
+    "en": "Braking the vehicle involves the dissipation of kinetic energy (energia cinetica) possessed by the vehicle.",
+    "pa": "Gaddi di brake lagon naal gaddi vich jo kinetic energy (energia cinetica) aa, oh khatam ho jandi aa",
+    "ur": "گاڑی پر بریک لگانے سے گاڑی کی حرکی توانائی (kinetic energy) ختم ہو جاتی ہے۔",
+    "hi": "गाड़ी पर ब्रेक लगाने से गाड़ी की काइनेटिक एनर्जी (kinetic energy) खत्म हो जाती है।"
+  },
+  "cqc:36570": {
+    "en": "During braking, kinetic energy (energia cinetica) is dissipated as heat through the braking system.",
+    "pa": "Brake laun de doran kinetic energy (energia cinetica) braking system de rahi garmi vich badal jandi aa",
+    "ur": "بریک لگاتے وقت، حرکی توانائی (kinetic energy) بریک سسٹم کے ذریعے گرمی میں بدل جاتی ہے۔",
+    "hi": "ब्रेक लगाते समय, काइनेटिक एनर्जी (kinetic energy) ब्रेकिंग सिस्टम के ज़रिए गर्मी में बदल जाती है।"
+  },
+  "cqc:36571": {
+    "en": "The presence of ABS (anti-lock braking system) compensates for bad reaction times (tempi di reazione).",
+    "pa": "ABS (dispositivo antibloccaggio del sistema frenante) da hona kharab reaction time (tempi di reazione) nu poora kar dinda aa",
+    "ur": "ABS (بریک سسٹم کا اینٹی لاک ڈیوائس) کا ہونا برے ردعمل کے وقت (reaction time) کی کمی کو پورا کر دیتا ہے۔",
+    "hi": "ABS (ब्रेकिंग सिस्टम का एंटी-लॉक डिवाइस) का होना खराब रिएक्शन टाइम (reaction time) की भरपाई कर देता है।"
+  },
+  "cqc:36572": {
+    "en": "The force of inertia changes when the grip (aderenza) coefficient of the road surface changes.",
+    "pa": "Inertia di force sadak di pakad (aderenza) coefficient badlan naal badal jandi aa",
+    "ur": "انرشیا کی طاقت سڑک کی گرفت (aderenza) کے بدلنے سے بدل جاتی ہے۔",
+    "hi": "इनर्शिया की ताकत सड़क की पकड़ (aderenza) के बदलने से बदल जाती है।"
+  },
+  "cqc:36573": {
+    "en": "The force of inertia does not change when the speed of the vehicle changes.",
+    "pa": "Inertia di force (forza di inerzia) nahi badldi jadon gaddi di speed badaldi aa",
+    "ur": "گاڑی کی رفتار بدلنے سے انرشیا کی طاقت نہیں بدلتی ہے۔",
+    "hi": "गाड़ी की स्पीड बदलने से इनर्शिया की ताकत नहीं बदलती है।"
+  },
+  "cqc:36574": {
+    "en": "The force of inertia is lower for a lighter vehicle.",
+    "pa": "Inertia di force ghatt hundi aa je gaddi halki hove",
+    "ur": "ہلکی گاڑی کے لیے انرشیا کی طاقت کم ہوتی ہے۔",
+    "hi": "हल्की गाड़ी के लिए इनर्शिया की ताकत कम होती है।"
+  },
+  "cqc:36575": {
+    "en": "Inertia force does not depend on the mass of the vehicle but only on the speed.",
+    "pa": "Inertia force gaddi de mass te nahi, sirf speed te depend kardi aa",
+    "ur": "انرشیا فورس (inertia force) گاڑی کے وزن پر نہیں بلکہ صرف اس کی رفتار پر منحصر ہوتی ہے۔",
+    "hi": "इनर्शिया फोर्स (inertia force) गाड़ी के वजन पर नहीं बल्कि सिर्फ उसकी स्पीड पर निर्भर करती है।"
+  },
+  "cqc:36576": {
+    "en": "Inertia force opposes the slowing down of the vehicle.",
+    "pa": "Inertia force gaddi de slow hon (rallentamento) nu rokdi aa",
+    "ur": "انرشیا فورس (inertia force) گاڑی کی رفتار کم ہونے کے خلاف کام کرتی ہے۔",
+    "hi": "इनर्शिया फोर्स (inertia force) गाड़ी की स्पीड कम होने का विरोध करती है।"
+  },
+  "cqc:36577": {
+    "en": "Inertia force opposes the change in the speed of the vehicle.",
+    "pa": "Inertia force gaddi di speed vich badlav nu rokdi aa",
+    "ur": "انرشیا فورس (inertia force) گاڑی کی رفتار میں تبدیلی کے خلاف کام کرتی ہے۔",
+    "hi": "इनर्शिया फोर्स (inertia force) गाड़ी की स्पीड में बदलाव का विरोध करती है।"
+  },
+  "cqc:36578": {
+    "en": "Inertia force helps the braking of the vehicle.",
+    "pa": "Inertia force gaddi di braking vich madad kardi aa",
+    "ur": "انرشیا فورس (inertia force) گاڑی کو بریک لگانے میں مدد دیتی ہے۔",
+    "hi": "इनर्शिया फोर्स (inertia force) गाड़ी को ब्रेक लगाने में मदद करती है।"
+  },
+  "cqc:36579": {
+    "en": "Inertia force acts on a vehicle every time there are changes to its movement.",
+    "pa": "Inertia force gaddi te har vaari osde movement vich tabdeeli aun te asar kardi aa",
+    "ur": "انرشیا فورس (inertia force) گاڑی پر ہر اس بار اثر کرتی ہے جب اس کی حرکت میں کوئی تبدیلی آتی ہے۔",
+    "hi": "इनर्शिया फोर्स (inertia force) गाड़ी पर हर उस बार असर करती है जब उसकी मूवमेंट में कोई बदलाव आता है।"
+  },
+  "cqc:36580": {
+    "en": "Inertia force is the same for vehicles travelling at the same speed.",
+    "pa": "Inertia force (forza di inerzia) unwan gaddiyan layi barabar aa jo ikko speed te chal rahiya ne",
+    "ur": "انرشیا فورس (inertia force) ان گاڑیوں کے لیے ایک جیسی ہوتی ہے جو ایک ہی رفتار سے چل رہی ہوں۔",
+    "hi": "इनर्शिया फोर्स (inertia force) उन गाड़ियों के लिए एक जैसी होती है जो एक ही स्पीड पर चल रही हैं।"
+  },
+  "cqc:36581": {
+    "en": "Inertia force allows the vehicle to have better road grip when turning.",
+    "pa": "Inertia force naal gaddi morh te sadak te behtar grip rakh sakdi aa",
+    "ur": "انرشیا فورس (inertia force) موڑ کاٹتے وقت گاڑی کی سڑک پر گرفت کو بہتر بناتی ہے۔",
+    "hi": "इनर्शिया फोर्स (inertia force) मोड़ काटते समय गाड़ी की सड़क पर पकड़ को बेहतर बनाती है।"
+  },
+  "cqc:36582": {
+    "en": "Inertia force increases with the mass of the vehicle.",
+    "pa": "Inertia force gaddi de mass naal vadhdi aa",
+    "ur": "انرشیا فورس (inertia force) گاڑی کے وزن کے ساتھ بڑھتی ہے۔",
+    "hi": "इनर्शिया फोर्स (inertia force) गाड़ी के वजन के साथ बढ़ती है।"
+  },
+  "cqc:36583": {
+    "en": "The movement of the centre of gravity (baricentro) affects the stability of the vehicle.",
+    "pa": "Wazan da center (baricentro) badlan naal gaddi di stability te asar painda aa",
+    "ur": "مرکزِ ثقل (baricentro) کی حرکت گاڑی کے استحکام پر اثر ڈالتی ہے۔",
+    "hi": "गुरुत्व केंद्र (baricentro) की हलचल गाड़ी के संतुलन पर असर डालती है।"
+  },
+  "cqc:36584": {
+    "en": "The height of the centre of gravity (baricentro) of an empty vehicle is constant",
+    "pa": "Khali gaddi da baricentro (centre of gravity) di height constant aa",
+    "ur": "خالی گاڑی کا مرکزِ ثقل (baricentro) کی اونچائی ایک جیسی رہتی ہے",
+    "hi": "खाली गाड़ी का गुरुत्व केंद्र (baricentro) की ऊंचाई एक समान रहती है"
+  },
+  "cqc:36585": {
+    "en": "The position of the centre of gravity (baricentro) changes depending on both the load and its position on the vehicle",
+    "pa": "Wazan da center (baricentro) di position load te gaddi te ohdi jagah, dono de hisab naal badal jandi aa",
+    "ur": "مرکزِ ثقل (baricentro) کی جگہ لوڈ اور گاڑی پر اس کی جگہ، دونوں کی وجہ سے بدلتی ہے",
+    "hi": "गुरुत्व केंद्र (baricentro) की जगह लोड और गाड़ी पर उसकी जगह, दोनों के हिसाब से बदलती है"
+  },
+  "cqc:36586": {
+    "en": "The centre of gravity (baricentro) of a vehicle is located in the middle of the axis of the drive wheels (ruote motrici)",
+    "pa": "Gaddi da wazan da center (baricentro) engine ton chalan wale pahiyan (ruote motrici) de axis de vichkar vich hunda aa",
+    "ur": "گاڑی کا مرکزِ ثقل (baricentro) انجن سے چلنے والے پہیوں (ruote motrici) کے ایکسس کے بالکل درمیان میں ہوتا ہے",
+    "hi": "गाड़ी का गुरुत्व केंद्र (baricentro) इंजन से चलने वाले पहियों (ruote motrici) के एक्सिस के बिल्कुल बीच में होता है"
+  },
+  "cqc:36587": {
+    "en": "The centre of gravity (baricentro) changes depending on whether the vehicle is driving on a straight road or in a curve",
+    "pa": "Wazan da center (baricentro) badal janda aa is gall te ke gaddi sidhi sadak te chal rahi aa ya morh (curva) te",
+    "ur": "مرکزِ ثقل (baricentro) اس بات پر بدلتا ہے کہ گاڑی سیدھی سڑک پر چل رہی ہے یا موڑ پر",
+    "hi": "गुरुत्व केंद्र (baricentro) इस बात पर बदलता है कि गाड़ी सीधी सड़क पर चल रही है या मोड़ पर"
+  },
+  "cqc:36588": {
+    "en": "The position of the vehicle's load affects the position of the centre of gravity (baricentro)",
+    "pa": "Gaddi de load di position wazan da center (baricentro) di position nu badal dendi aa",
+    "ur": "گاڑی کے لوڈ کی جگہ مرکزِ ثقل (baricentro) کی جگہ پر اثر ڈالتی ہے",
+    "hi": "गाड़ी के लोड की जगह गुरुत्व केंद्र (baricentro) की जगह पर असर डालती है"
+  },
+  "cqc:36589": {
+    "en": "The different position of the load does not change the centre of gravity (baricentro) of the vehicle",
+    "pa": "Load di position badlan naal gaddi da wazan da center (baricentro) nahi badalda",
+    "ur": "لوڈ کی مختلف جگہ گاڑی کے مرکزِ ثقل (baricentro) کو تبدیل نہیں کرتی",
+    "hi": "लोड की अलग जगह गाड़ी के गुरुत्व केंद्र (baricentro) को नहीं बदलती"
+  },
+  "cqc:36590": {
+    "en": "The position of a vehicle's centre of gravity (baricentro) changes with its age.",
+    "pa": "Gaddi de wazan da center (baricentro) di position gaddi di umar naal badal jandi aa",
+    "ur": "گاڑی کے مرکزِ ثقل (baricentro) کی پوزیشن اس کی عمر کے ساتھ بدلتی ہے۔",
+    "hi": "गाड़ी के गुरुत्व केंद्र (baricentro) की स्थिति उसकी उम्र के साथ बदलती है।"
+  },
+  "cqc:36591": {
+    "en": "The centre of gravity (baricentro) is the point where, by convention, all the forces acting on the vehicle are considered to be applied.",
+    "pa": "Wazan da center (baricentro) oh point aa jithe, convention de mutabiq, gaddi te laggan waliyan saariyan forces nu lagaya hoya mannya janda aa",
+    "ur": "مرکزِ ثقل (baricentro) وہ پوائنٹ ہے جہاں، ایک طے شدہ اصول کے مطابق، گاڑی پر لگنے والی تمام قوتوں کو مانا جاتا ہے۔",
+    "hi": "गुरुत्व केंद्र (baricentro) वह बिंदु है जहाँ, एक तय नियम के अनुसार, गाड़ी पर लगने वाले सभी बलों (forces) को माना जाता है।"
+  },
+  "cqc:36592": {
+    "en": "The grip coefficient (coefficiente di aderenza) increases if the contact surface between two bodies is wet.",
+    "pa": "Je do cheezan de vichkar contact di surface gilli hove, te pakad da coefficient (coefficiente di aderenza) vadh janda aa",
+    "ur": "اگر دو چیزوں کے درمیان رابطے والی سطح گیلی ہو تو گرفت کا گتانک (coefficiente di aderenza) بڑھ جاتا ہے۔",
+    "hi": "अगर दो चीज़ों के बीच संपर्क वाली सतह गीली हो, तो पकड़ का गुणांक (coefficiente di aderenza) बढ़ जाता है।"
+  },
+  "cqc:36593": {
+    "en": "The grip coefficient (coefficiente di aderenza) between the tyre (pneumatico) and the road surface area (sede stradale) is higher on gravel than on asphalt.",
+    "pa": "Tyre (pneumatico) te sadak (sede stradale) de vichkar pakad da coefficient (coefficiente di aderenza) gravel te asphalt ton zyada aa",
+    "ur": "ٹائر (pneumatico) اور سڑک (sede stradale) کے درمیان گرفت کا گتانک (coefficiente di aderenza) اسفالٹ کے مقابلے میں بجری پر زیادہ ہوتا ہے۔",
+    "hi": "टायर (pneumatico) और सड़क (sede stradale) के बीच पकड़ का गुणांक (coefficiente di aderenza) डामर (asphalt) की तुलना में बजरी पर ज़्यादा होता है।"
+  },
+  "cqc:36594": {
+    "en": "The grip coefficient (coefficiente di aderenza) varies between zero and one.",
+    "pa": "Pakad da coefficient (coefficiente di aderenza) zero te ikk de vichkar badalda aa",
+    "ur": "گریپ کا گتانک (coefficiente di aderenza) زیرو اور ایک کے درمیان ہوتا ہے۔",
+    "hi": "पकड़ का गुणांक (coefficiente di aderenza) जीरो और एक के बीच होता है।"
+  },
+  "cqc:36595": {
+    "en": "The grip coefficient (coefficiente di aderenza) varies between one and two.",
+    "pa": "Pakad da coefficient (coefficiente di aderenza) ikk te do de vichkar badalda aa",
+    "ur": "گریپ کا گتانک (coefficiente di aderenza) ایک اور دو کے درمیان بدلتا ہے۔",
+    "hi": "पकड़ का गुणांक (coefficiente di aderenza) एक और दो के बीच बदलता है।"
+  },
+  "cqc:36596": {
+    "en": "The grip coefficient (coefficiente di aderenza) between the tyre (pneumatico) and the asphalt increases if the asphalt is rough.",
+    "pa": "Je asfalto khurdra aa, te tyre (pneumatico) te asfalto vichkar pakad da coefficient (coefficiente di aderenza) vadh janda aa",
+    "ur": "ٹائر (pneumatico) اور اسفالٹ کے درمیان گرفت کا گتانک (grip coefficient) بڑھ جاتا ہے اگر اسفالٹ کھردرا ہو۔",
+    "hi": "टायर (pneumatico) और डामर के बीच पकड़ का गुणांक (grip coefficient) बढ़ जाता है अगर डामर खुरदरा हो।"
+  },
+  "cqc:36597": {
+    "en": "The grip coefficient (coefficiente di aderenza) between the tyre (pneumatico) and the asphalt is low if the asphalt is icy.",
+    "pa": "Je asfalto barfili (ghiacciato) hove, te tyre (pneumatico) te asfalto vichkar pakad da coefficient (coefficiente di aderenza) ghatt janda aa",
+    "ur": "ٹائر (pneumatico) اور اسفالٹ کے درمیان گرفت کا گتانک (grip coefficient) کم ہوتا ہے اگر اسفالٹ پر برف جمی ہو۔",
+    "hi": "टायर (pneumatico) और डामर के बीच पकड़ का गुणांक (grip coefficient) कम होता है अगर डामर पर बर्फ जमी हो।"
+  },
+  "cqc:36598": {
+    "en": "Friction force is a force that is generated when two surfaces in contact slide against each other.",
+    "pa": "Attrito (friction) di force ikk aisi force aa jo odon paida hundi aa jadon do surfaces aapas vich ragad khandi ne",
+    "ur": "رگڑ کی طاقت (forza di attrito) وہ طاقت ہے جو تب پیدا ہوتی ہے جب ایک دوسرے کے ساتھ جڑی ہوئی دو سطحیں آپس میں رگڑ کھاتی ہیں۔",
+    "hi": "घर्षण बल (forza di attrito) वह बल है जो तब पैदा होता है जब एक-दूसरे के संपर्क में मौजूद दो सतहें आपस में रगड़ खाती हैं।"
+  },
+  "cqc:36599": {
+    "en": "Friction force (forza di attrito) opposes the sliding of two surfaces in contact.",
+    "pa": "Forza di attrito (friction force) dovan surfaces de aapas vich fislan nu rokdi aa",
+    "ur": "رگڑ کی طاقت (forza di attrito) ایک دوسرے کے ساتھ جڑی ہوئی دو سطحوں کے پھسلنے کو روکتی ہے۔",
+    "hi": "घर्षण बल (forza di attrito) एक-दूसरे के संपर्क में मौजूद दो सतहों के फिसलने का विरोध करता है।"
+  },
+  "cqc:36600": {
+    "en": "The friction force that develops between the tyres (pneumatici) and the asphalt helps to decrease fuel consumption.",
+    "pa": "Tyre (pneumatici) te asphalt de vichkaar jo friction force paida hundi aa, oh fuel consumption ghataun vich madad kardi aa",
+    "ur": "ٹائر (pneumatici) اور اسفالٹ کے درمیان پیدا ہونے والی رگڑ کی طاقت ایندھن کے خرچ کو کم کرنے میں مدد دیتی ہے۔",
+    "hi": "टायर (pneumatici) और डामर के बीच पैदा होने वाला घर्षण बल (friction force) ईंधन की खपत को कम करने में मदद करता है।"
+  },
+  "cqc:36601": {
+    "en": "The friction force opposes the braking force of the vehicle.",
+    "pa": "Friction di force vehicle di braking force da muqabla kardi aa",
+    "ur": "رگڑ کی طاقت گاڑی کی بریک لگانے والی طاقت کے خلاف کام کرتی ہے۔",
+    "hi": "घर्षण बल गाड़ी के ब्रेक लगाने वाले बल का विरोध करता है।"
+  },
+  "cqc:36602": {
+    "en": "The friction force increases the efficiency of the vehicle because it is not a dissipative force.",
+    "pa": "Friction force gaddi di efficiency vadha dindi aa kyunke eh dissipative force nahi aa",
+    "ur": "رگڑ کی طاقت گاڑی کی کارکردگی بڑھاتی ہے کیونکہ یہ توانائی ضائع کرنے والی طاقت نہیں ہے۔",
+    "hi": "घर्षण बल गाड़ी की कार्यक्षमता (efficiency) को बढ़ाता है क्योंकि यह ऊर्जा नष्ट करने वाला बल नहीं है।"
+  },
+  "cqc:36603": {
+    "en": "The friction force is a dissipative force.",
+    "pa": "Friction di force ik dissipative force aa",
+    "ur": "رگڑ کی طاقت توانائی ضائع کرنے والی طاقت ہے۔",
+    "hi": "घर्षण बल ऊर्जा नष्ट करने वाला बल है।"
+  },
+  "cqc:36604": {
+    "en": "The friction force tends to keep the vehicle moving at a constant speed.",
+    "pa": "Friction di force koshish kardi aa ke gaddi di speed constant rakhe",
+    "ur": "رگڑ کی طاقت گاڑی کو ایک ہی رفتار سے چلتے رہنے میں مدد دیتی ہے۔",
+    "hi": "घर्षण बल गाड़ी को एक ही रफ्तार से चलते रहने में मदद करता है।"
+  },
+  "cqc:36605": {
+    "en": "The friction force generates heat.",
+    "pa": "Friction di force garmi paida kardi aa",
+    "ur": "رگڑ کی طاقت سے گرمی پیدا ہوتی ہے۔",
+    "hi": "घर्षण बल से गर्मी पैदा होती है।"
+  },
+  "cqc:36606": {
+    "en": "Friction force results in lowering the centre of gravity (baricentro) of the vehicle.",
+    "pa": "Friction force karke gaddi da wazan da center (baricentro) ghatt janda aa",
+    "ur": "رگڑ کی طاقت (friction force) کی وجہ سے گاڑی کا مرکزِ ثقل (baricentro) نیچے ہو جاتا ہے۔",
+    "hi": "घर्षण बल (friction force) की वजह से गाड़ी का गुरुत्व केंद्र (baricentro) नीचे हो जाता है।"
+  }
+}

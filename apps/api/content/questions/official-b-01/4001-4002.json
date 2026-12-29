@@ -1,0 +1,344 @@
+{
+  "b:18315": {
+    "it": "Ci sono due corsie per senso di marcia: per sorpassare in curva non serve occupare il senso opposto.",
+    "en": [
+      "On a carriageway of the type shown, you can overtake even on a bend",
+      "There are two lanes in each direction, so you can overtake on a bend without entering the opposite side."
+    ],
+    "pa": [
+      "Is qism di carreggiata te morh te vi overtake kar sakde ne",
+      "Har direction vich do lanes ne, is layi morh te overtake karan layi saamne wali side te nahi jana painda."
+    ],
+    "ur": [
+      "دکھائی گئی قسم کے کیرج وے پر موڑ پر بھی اوورٹیک کیا جا سکتا ہے",
+      "ہر سمت میں دو لینیں ہیں، اس لیے موڑ پر اوورٹیک کرنے کے لیے سامنے والی سمت میں نہیں جانا پڑتا۔"
+    ],
+    "hi": [
+      "दिखाए गए प्रकार के कैरिजवे पर मोड़ पर भी ओवरटेक किया जा सकता है",
+      "हर दिशा में दो लेन हैं, इसलिए मोड़ पर ओवरटेक करने के लिए सामने वाली दिशा में नहीं जाना पड़ता।"
+    ],
+    "ps": [
+      "د ښودل شوي ډول په کېرېج وې کې په تاو کې هم اوورټېک کېدای شي",
+      "هر لوري ته دوه لېنونه دي، نو په تاو کې د اوورټېک لپاره مخامخ لوري ته تلل نه غواړي."
+    ]
+  },
+  "b:18316": {
+    "it": "La doppia striscia continua al centro divide i due sensi di marcia sulla stessa carreggiata.",
+    "en": [
+      "The carriageway of the type shown is two-way",
+      "The double solid line in the middle separates the two directions of traffic on the same carriageway."
+    ],
+    "pa": [
+      "Is qism di carreggiata te traffic dono directions vich chaldi aa",
+      "Vichkar di dohri pakki lakeer ikko carreggiata te dono directions nu vakh kardi aa."
+    ],
+    "ur": [
+      "دکھائی گئی قسم کا کیرج وے دو طرفہ ٹریفک کا ہے",
+      "درمیان کی دوہری مسلسل لکیر ایک ہی کیرج وے پر دونوں سمتوں کو الگ کرتی ہے۔"
+    ],
+    "hi": [
+      "दिखाए गए प्रकार का कैरिजवे दोतरफ़ा यातायात वाला है",
+      "बीच की दोहरी लगातार रेखा एक ही कैरिजवे पर दोनों दिशाओं को अलग करती है।"
+    ],
+    "ps": [
+      "د ښودل شوي ډول کېرېج وې دوه طرفه ترافیک لري",
+      "په منځ کې دوه ګونې پرله پسې کرښه په یوه کېرېج وې کې دواړه لوري سره جلا کوي."
+    ]
+  },
+  "b:18317": {
+    "it": "Fuori città si marcia di norma nella corsia di destra; quella interna, vicina al centro, serve per sorpassare.",
+    "en": [
+      "On a carriageway of the type shown outside built-up areas, the inner lanes are normally reserved for overtaking",
+      "Outside towns you normally drive in the right-hand lane; the inner lane, next to the centre line, is for overtaking."
+    ],
+    "pa": [
+      "Shehar ton bahar is qism di carreggiata te andar waliyan lanes aam taur te overtake layi hundiyan ne",
+      "Shehar ton bahar aam taur te sajji lane vich chalde ne; vichkar de nerhe wali andar di lane overtake layi aa."
+    ],
+    "ur": [
+      "آبادی سے باہر دکھائی گئی قسم کے کیرج وے پر اندرونی لینیں عام طور پر اوورٹیکنگ کے لیے مخصوص ہوتی ہیں",
+      "آبادی سے باہر عام طور پر دائیں لین میں چلتے ہیں؛ درمیانی لکیر کے پاس والی اندرونی لین اوورٹیکنگ کے لیے ہے۔"
+    ],
+    "hi": [
+      "आबादी से बाहर दिखाए गए प्रकार के कैरिजवे पर अंदर की लेनें आम तौर पर ओवरटेकिंग के लिए आरक्षित होती हैं",
+      "आबादी से बाहर आम तौर पर दाईं लेन में चलते हैं; बीच की रेखा के पास वाली अंदर की लेन ओवरटेकिंग के लिए है।"
+    ],
+    "ps": [
+      "له مېشتې سیمې بهر د ښودل شوي ډول په کېرېج وې کې دننني لېنونه معمولاً د اوورټېک لپاره ځانګړي وي",
+      "له مېشتې سیمې بهر معمولاً په ښي لېن کې ځو؛ منځنۍ کرښې ته نږدې دننی لېن د اوورټېک لپاره دی."
+    ]
+  },
+  "b:18318": {
+    "it": "Per invertire la marcia si dovrebbe attraversare la doppia striscia continua, ed è vietato.",
+    "en": [
+      "On a carriageway of the type shown, you cannot make a U-turn",
+      "To make a U-turn you would have to cross the double solid line, which is forbidden."
+    ],
+    "pa": [
+      "Is qism di carreggiata te U-turn nahi le sakde",
+      "U-turn layi dohri pakki lakeer paar karni payegi, te eh mana aa."
+    ],
+    "ur": [
+      "دکھائی گئی قسم کے کیرج وے پر یو ٹرن نہیں لیا جا سکتا",
+      "یو ٹرن کے لیے دوہری مسلسل لکیر پار کرنی پڑے گی، اور یہ منع ہے۔"
+    ],
+    "hi": [
+      "दिखाए गए प्रकार के कैरिजवे पर यू-टर्न नहीं लिया जा सकता",
+      "यू-टर्न के लिए दोहरी लगातार रेखा पार करनी पड़ेगी, और यह मना है।"
+    ],
+    "ps": [
+      "د ښودل شوي ډول په کېرېج وې کې یو ټرن نه شي کېدای",
+      "د یو ټرن لپاره باید له دوه ګونې پرله پسې کرښې تېر شئ، او دا منع دي."
+    ]
+  },
+  "b:18319": {
+    "it": "Di norma si sorpassa a sinistra; a destra solo nei casi previsti dal Codice, non a scelta.",
+    "en": [
+      "On a carriageway of the type shown outside built-up areas, you can overtake on either the right or the left",
+      "You normally overtake on the left; on the right only in the cases the Highway Code allows, not as you please."
+    ],
+    "pa": [
+      "Shehar ton bahar is qism di carreggiata te sajje ya khabbe, kise vi paasiyon overtake kar sakde ne",
+      "Aam taur te khabbe paasiyon overtake karde ne; sajje paasiyon sirf qanoon de dasse halaat vich, apni marzi naal nahi."
+    ],
+    "ur": [
+      "آبادی سے باہر دکھائی گئی قسم کے کیرج وے پر دائیں یا بائیں، کسی بھی طرف سے اوورٹیک کیا جا سکتا ہے",
+      "عام طور پر بائیں طرف سے اوورٹیک کرتے ہیں؛ دائیں طرف سے صرف قانون میں بتائی گئی صورتوں میں، اپنی مرضی سے نہیں۔"
+    ],
+    "hi": [
+      "आबादी से बाहर दिखाए गए प्रकार के कैरिजवे पर दाईं या बाईं, किसी भी तरफ़ से ओवरटेक किया जा सकता है",
+      "आम तौर पर बाईं तरफ़ से ओवरटेक करते हैं; दाईं तरफ़ से केवल क़ानून में बताई गई स्थितियों में, अपनी मर्ज़ी से नहीं।"
+    ],
+    "ps": [
+      "له مېشتې سیمې بهر د ښودل شوي ډول په کېرېج وې کې له ښي یا کیڼ، له هر لوري اوورټېک کېدای شي",
+      "معمولاً له کیڼ لوري اوورټېک کوو؛ له ښي لوري یوازې په هغو حالتونو کې چې قانون یې اجازه ورکوي، نه په خپله خوښه."
+    ]
+  },
+  "b:18320": {
+    "it": "La marcia per file parallele è ammessa solo in certi casi, per esempio con traffico intenso; mai «sempre».",
+    "en": [
+      "On a carriageway of the type shown outside built-up areas, you can always drive in parallel lines",
+      "Driving in parallel lines is allowed only in certain cases, for example in heavy traffic, not always."
+    ],
+    "pa": [
+      "Shehar ton bahar is qism di carreggiata te hamesha naal-naal qataran vich chal sakde ne",
+      "Naal-naal qataran vich chalna sirf kujh halaat vich jaiz aa, jiven bahut zyada traffic vich; hamesha nahi."
+    ],
+    "ur": [
+      "آبادی سے باہر دکھائی گئی قسم کے کیرج وے پر ہمیشہ متوازی قطاروں میں چلا جا سکتا ہے",
+      "متوازی قطاروں میں چلنا صرف بعض صورتوں میں جائز ہے، مثلاً زیادہ ٹریفک میں؛ ہمیشہ نہیں۔"
+    ],
+    "hi": [
+      "आबादी से बाहर दिखाए गए प्रकार के कैरिजवे पर हमेशा समानांतर क़तारों में चला जा सकता है",
+      "समानांतर क़तारों में चलना केवल कुछ स्थितियों में मान्य है, जैसे भारी यातायात में; हमेशा नहीं।"
+    ],
+    "ps": [
+      "له مېشتې سیمې بهر د ښودل شوي ډول په کېرېج وې کې تل په موازي کتارونو کې تلل کېدای شي",
+      "په موازي کتارونو کې تلل یوازې په ځینو حالتونو کې روا دي، لکه په ګڼه ګوڼه کې؛ تل نه."
+    ]
+  },
+  "b:18321": {
+    "it": "Se chi segue ha già iniziato a sorpassare, bisogna lasciarlo passare prima di iniziare la manovra.",
+    "en": [
+      "On a carriageway of the type shown, we can start overtaking even if the driver behind us has already started to overtake",
+      "If the driver behind has already started overtaking, you must let them pass before you start."
+    ],
+    "pa": [
+      "Is qism di carreggiata te asin overtake shuru kar sakde aan, bhaven pichhla driver pehlan hi overtake shuru kar chukka hove",
+      "Je pichhle driver ne overtake shuru kar ditta aa, taan pehlan us nu langhan deo, phir aap shuru karo."
+    ],
+    "ur": [
+      "دکھائی گئی قسم کے کیرج وے پر ہم اوورٹیک شروع کر سکتے ہیں، چاہے پیچھے والا ڈرائیور پہلے ہی اوورٹیک شروع کر چکا ہو",
+      "اگر پیچھے والا ڈرائیور اوورٹیک شروع کر چکا ہے تو پہلے اسے گزرنے دیں، پھر خود شروع کریں۔"
+    ],
+    "hi": [
+      "दिखाए गए प्रकार के कैरिजवे पर हम ओवरटेक शुरू कर सकते हैं, चाहे पीछे वाला चालक पहले ही ओवरटेक शुरू कर चुका हो",
+      "अगर पीछे वाला चालक ओवरटेक शुरू कर चुका है, तो पहले उसे निकलने दें, फिर ख़ुद शुरू करें।"
+    ],
+    "ps": [
+      "د ښودل شوي ډول په کېرېج وې کې موږ اوورټېک پیلولی شو، که څه هم شاته چلوونکي لا دمخه اوورټېک پیل کړی وي",
+      "که شاته چلوونکي اوورټېک پیل کړی وي، لومړی هغه تېرېدو ته پرېږدئ، بیا یې خپله پیل کړئ."
+    ]
+  },
+  "b:18322": {
+    "it": "Si marcia di norma nella corsia più libera a destra; le altre servono per sorpassare.",
+    "en": [
+      "On the road shown, in each direction, the right-hand lane is normally for ordinary driving",
+      "You normally drive in the free lane furthest to the right; the others are for overtaking."
+    ],
+    "pa": [
+      "Is sadak te har direction vich sajji lane aam taur te aam chalan layi aa",
+      "Aam taur te sab ton sajji khaali lane vich chalde ne; baaki lanes overtake layi ne."
+    ],
+    "ur": [
+      "دکھائی گئی سڑک پر ہر سمت میں دائیں لین عام طور پر معمول کے مطابق چلنے کے لیے ہوتی ہے",
+      "عام طور پر سب سے دائیں خالی لین میں چلتے ہیں؛ باقی لینیں اوورٹیکنگ کے لیے ہیں۔"
+    ],
+    "hi": [
+      "दिखाई गई सड़क पर हर दिशा में दाईं लेन आम तौर पर सामान्य रूप से चलने के लिए होती है",
+      "आम तौर पर सबसे दाईं ख़ाली लेन में चलते हैं; बाकी लेनें ओवरटेकिंग के लिए हैं।"
+    ],
+    "ps": [
+      "په ښودل شوي سړک کې په هر لوري کې ښی لېن معمولاً د عادي تګ لپاره وي",
+      "معمولاً تر ټولو ښي خالي لېن کې ځو؛ نور لېنونه د اوورټېک لپاره دي."
+    ]
+  },
+  "b:18323": {
+    "it": "Da ogni lato della doppia striscia continua, le strisce tratteggiate formano tre corsie.",
+    "en": [
+      "The road shown has three lanes in each direction",
+      "On each side of the double solid line, the broken lines mark out three lanes."
+    ],
+    "pa": [
+      "Is sadak te har direction vich tinn lanes ne",
+      "Dohri pakki lakeer de har paase tuttiyan lakeeran tinn lanes banaundiyan ne."
+    ],
+    "ur": [
+      "دکھائی گئی سڑک پر ہر سمت میں تین لینیں ہیں",
+      "دوہری مسلسل لکیر کے ہر طرف ٹوٹی لکیریں تین لینیں بناتی ہیں۔"
+    ],
+    "hi": [
+      "दिखाई गई सड़क पर हर दिशा में तीन लेन हैं",
+      "दोहरी लगातार रेखा के हर तरफ़ टूटी रेखाएँ तीन लेन बनाती हैं।"
+    ],
+    "ps": [
+      "ښودل شوی سړک هر لوري ته درې لېنونه لري",
+      "د دوه ګونې پرله پسې کرښې هر لوري ته ماتې کرښې درې لېنونه جوړوي."
+    ]
+  },
+  "b:18324": {
+    "it": "Si marcia di norma a destra: la corsia centrale e quella di sinistra servono per sorpassare.",
+    "en": [
+      "On the road shown, in each direction, the middle and left-hand lanes are normally for overtaking",
+      "You normally drive on the right, so the middle and left-hand lanes are for overtaking."
+    ],
+    "pa": [
+      "Is sadak te har direction vich vichkarli te khabbi lane aam taur te overtake layi ne",
+      "Aam taur te sajje chalde ne, is layi vichkarli te khabbi lane overtake layi ne."
+    ],
+    "ur": [
+      "دکھائی گئی سڑک پر ہر سمت میں درمیانی اور بائیں لینیں عام طور پر اوورٹیکنگ کے لیے ہوتی ہیں",
+      "عام طور پر دائیں طرف چلتے ہیں، اس لیے درمیانی اور بائیں لینیں اوورٹیکنگ کے لیے ہیں۔"
+    ],
+    "hi": [
+      "दिखाई गई सड़क पर हर दिशा में बीच की और बाईं लेन आम तौर पर ओवरटेकिंग के लिए होती हैं",
+      "आम तौर पर दाईं तरफ़ चलते हैं, इसलिए बीच की और बाईं लेन ओवरटेकिंग के लिए हैं।"
+    ],
+    "ps": [
+      "په ښودل شوي سړک کې په هر لوري کې منځنی او کیڼ لېن معمولاً د اوورټېک لپاره وي",
+      "معمولاً په ښي لوري ځو، نو منځنی او کیڼ لېن د اوورټېک لپاره دي."
+    ]
+  },
+  "b:18325": {
+    "it": "Le strisce non creano carreggiate diverse: senza spartitraffico la carreggiata è una sola.",
+    "en": [
+      "The road shown has one carriageway",
+      "Painted lines do not create separate carriageways: with no central reservation, there is only one."
+    ],
+    "pa": [
+      "Is sadak di ikk carreggiata aa",
+      "Lakeeran naal vakh carreggiata nahi bandi: divider na hove taan carreggiata ikko hundi aa."
+    ],
+    "ur": [
+      "دکھائی گئی سڑک ایک کیرج وے پر مشتمل ہے",
+      "لکیروں سے الگ کیرج وے نہیں بنتے: ڈیوائیڈر نہ ہو تو کیرج وے ایک ہی ہوتا ہے۔"
+    ],
+    "hi": [
+      "दिखाई गई सड़क में एक कैरिजवे है",
+      "रेखाओं से अलग कैरिजवे नहीं बनते: डिवाइडर न हो तो कैरिजवे एक ही होता है।"
+    ],
+    "ps": [
+      "ښودل شوی سړک یو کېرېج وې لري",
+      "کرښې جلا کېرېج وې نه جوړوي: چې جلاکوونکی نه وي، کېرېج وې یو وي."
+    ]
+  },
+  "b:18326": {
+    "it": "La marcia ordinaria si tiene nella corsia di destra; quella di centro serve per sorpassare.",
+    "en": [
+      "On the road shown, in each direction, the middle lane is normally for ordinary driving",
+      "Ordinary driving is in the right-hand lane; the middle lane is for overtaking."
+    ],
+    "pa": [
+      "Is sadak te har direction vich vichkarli lane aam taur te aam chalan layi aa",
+      "Aam chalna sajji lane vich hunda aa; vichkarli lane overtake layi aa."
+    ],
+    "ur": [
+      "دکھائی گئی سڑک پر ہر سمت میں درمیانی لین عام طور پر معمول کے مطابق چلنے کے لیے ہوتی ہے",
+      "معمول کے مطابق دائیں لین میں چلتے ہیں؛ درمیانی لین اوورٹیکنگ کے لیے ہے۔"
+    ],
+    "hi": [
+      "दिखाई गई सड़क पर हर दिशा में बीच की लेन आम तौर पर सामान्य रूप से चलने के लिए होती है",
+      "सामान्य रूप से दाईं लेन में चलते हैं; बीच की लेन ओवरटेकिंग के लिए है।"
+    ],
+    "ps": [
+      "په ښودل شوي سړک کې په هر لوري کې منځنی لېن معمولاً د عادي تګ لپاره وي",
+      "عادي تګ په ښي لېن کې کېږي؛ منځنی لېن د اوورټېک لپاره دی."
+    ]
+  },
+  "b:18327": {
+    "it": "È il contrario: a destra si marcia, al centro e a sinistra si sorpassa.",
+    "en": [
+      "On the road shown, in each direction, the right-hand lane is normally for overtaking",
+      "It is the other way round: you drive on the right and overtake in the middle and left-hand lanes."
+    ],
+    "pa": [
+      "Is sadak te har direction vich sajji lane aam taur te overtake layi aa",
+      "Gall ulti aa: sajji lane vich chalde ne, vichkarli te khabbi lane vich overtake karde ne."
+    ],
+    "ur": [
+      "دکھائی گئی سڑک پر ہر سمت میں دائیں لین عام طور پر اوورٹیکنگ کے لیے ہوتی ہے",
+      "بات الٹ ہے: دائیں لین میں چلتے ہیں، درمیانی اور بائیں لین میں اوورٹیک کرتے ہیں۔"
+    ],
+    "hi": [
+      "दिखाई गई सड़क पर हर दिशा में दाईं लेन आम तौर पर ओवरटेकिंग के लिए होती है",
+      "बात उलटी है: दाईं लेन में चलते हैं, बीच की और बाईं लेन में ओवरटेक करते हैं।"
+    ],
+    "ps": [
+      "په ښودل شوي سړک کې په هر لوري کې ښی لېن معمولاً د اوورټېک لپاره وي",
+      "خبره برعکس ده: په ښي لېن کې ځو، په منځني او کیڼ لېن کې اوورټېک کوو."
+    ]
+  },
+  "b:18328": {
+    "it": "Non c'è spartitraffico: la carreggiata è una sola, a doppio senso, con sei corsie.",
+    "en": [
+      "The road shown has two carriageways",
+      "There is no central reservation: it is a single two-way carriageway with six lanes."
+    ],
+    "pa": [
+      "Is sadak diyan do carreggiata ne",
+      "Divider nahi aa: eh ikko carreggiata aa, dono directions wali, chhe lanes naal."
+    ],
+    "ur": [
+      "دکھائی گئی سڑک دو کیرج وے پر مشتمل ہے",
+      "ڈیوائیڈر نہیں ہے: یہ ایک ہی دو طرفہ کیرج وے ہے جس میں چھ لینیں ہیں۔"
+    ],
+    "hi": ["दिखाई गई सड़क में दो कैरिजवे हैं", "डिवाइडर नहीं है: यह एक ही दोतरफ़ा कैरिजवे है जिसमें छह लेन हैं।"],
+    "ps": [
+      "ښودل شوی سړک دوه کېرېج وې لري",
+      "جلاکوونکی نشته: دا یو دوه طرفه کېرېج وې دی چې شپږ لېنونه لري."
+    ]
+  },
+  "b:18329": {
+    "it": "La corsia di sinistra serve per sorpassare; la marcia ordinaria si tiene a destra.",
+    "en": [
+      "On the road shown, in each direction, the left-hand lane is normally for ordinary driving",
+      "The left-hand lane is for overtaking; ordinary driving is on the right."
+    ],
+    "pa": [
+      "Is sadak te har direction vich khabbi lane aam taur te aam chalan layi aa",
+      "Khabbi lane overtake layi aa; aam chalna sajje paase hunda aa."
+    ],
+    "ur": [
+      "دکھائی گئی سڑک پر ہر سمت میں بائیں لین عام طور پر معمول کے مطابق چلنے کے لیے ہوتی ہے",
+      "بائیں لین اوورٹیکنگ کے لیے ہے؛ معمول کے مطابق دائیں طرف چلتے ہیں۔"
+    ],
+    "hi": [
+      "दिखाई गई सड़क पर हर दिशा में बाईं लेन आम तौर पर सामान्य रूप से चलने के लिए होती है",
+      "बाईं लेन ओवरटेकिंग के लिए है; सामान्य रूप से दाईं तरफ़ चलते हैं।"
+    ],
+    "ps": [
+      "په ښودل شوي سړک کې په هر لوري کې کیڼ لېن معمولاً د عادي تګ لپاره وي",
+      "کیڼ لېن د اوورټېک لپاره دی؛ عادي تګ په ښي لوري کېږي."
+    ]
+  }
+}

@@ -1,0 +1,794 @@
+{
+  "b:25376": {
+    "en": "In a motor vehicle, worn shock absorbers cause uneven wear of the tyre tread (battistrada).",
+    "pa": "Motor vehicle vich, ghatt (scarichi) shock absorber tyre di guddi (battistrada) di na-barabar ghisao (usura) paida karde ne",
+    "ur": "موٹر گاڑی میں، خراب شاک ابزاربر (ammortizzatori) ٹائر کی گڈی (battistrada) کے غیر برابر گھساؤ کا باعث بنتے ہیں۔",
+    "hi": "मोटर गाड़ी में, खराब शॉक एब्जॉर्बर (ammortizzatori) टायर की गुड्डी (battistrada) के असमान घिसाव का कारण बनते हैं।"
+  },
+  "b:25377": {
+    "en": "In a motor vehicle, worn shock absorbers increase the risk of breaking the suspension (sospensioni) springs.",
+    "pa": "Motor vehicle vich, ghissay hoye shock absorber gaddi da suspension (sospensioni) de spring tuttan da khatra vadhaunde ne",
+    "ur": "موٹر گاڑی میں، خراب شاک ابزاربر (ammortizzatori) گاڑی کے سسپنشن (sospensioni) کی اسپرنگ ٹوٹنے کے خطرے کو بڑھاتے ہیں۔",
+    "hi": "मोटर गाड़ी में, खराब शॉक एब्जॉर्बर (ammortizzatori) गाड़ी के सस्पेंशन (sospensioni) की स्प्रिंग टूटने के खतरे को बढ़ाते हैं।"
+  },
+  "b:25378": {
+    "en": "In a motor vehicle, worn shock absorbers cause a decrease in driving comfort for passengers.",
+    "pa": "Motor vehicle vich, ghisay hoye shock absorber (ammortizzatori) passengers de chalan de comfort nu ghatt karde ne",
+    "ur": "موٹر گاڑی میں، خراب شاک ابزاربر (ammortizzatori) مسافروں کے سفر کے آرام میں کمی کا باعث بنتے ہیں۔",
+    "hi": "मोटर गाड़ी में, खराब शॉक एब्जॉर्बर (ammortizzatori) यात्रियों के सफर के आराम में कमी का कारण बनते हैं।"
+  },
+  "b:25379": {
+    "en": "In a motor vehicle, worn shock absorbers make the road holding worse.",
+    "pa": "Motor vehicle vich, ghisay hoye shock absorber gaddi di sadak te pakar nu ghatt kar dende ne",
+    "ur": "موٹر گاڑی میں، خراب شاک ابزاربر (ammortizzatori) سڑک پر گرفت (tenuta di strada) کو خراب کرتے ہیں۔",
+    "hi": "मोटर गाड़ी में, खराब शॉक एब्जॉर्बर (ammortizzatori) सड़क पर पकड़ (tenuta di strada) को खराब करते हैं।"
+  },
+  "b:25380": {
+    "en": "In a vehicle, worn-out shock absorbers (ammortizzatori) cause abnormal engine operation.",
+    "pa": "Gaddi vich, ghissay hoye shock absorber (ammortizzatori) engine de kamm vich kharabi paida karde ne",
+    "ur": "ایک گاڑی میں، خراب شاک ابزاربر (ammortizzatori) انجن کے کام کرنے میں خرابی پیدا کرتے ہیں۔",
+    "hi": "एक गाड़ी में, खराब शॉक एब्जॉर्बर (ammortizzatori) इंजन के काम करने में खराबी पैदा करते हैं।"
+  },
+  "b:25381": {
+    "en": "In a motor vehicle, worn-out shock absorbers (ammortizzatori) cause higher lubricant consumption.",
+    "pa": "Motor vehicle vich, ghisay hoye shock absorber (ammortizzatori) naal lubricant zyada kharch hunda aa",
+    "ur": "ایک موٹر گاڑی میں، خراب شاک ابزاربر (ammortizzatori) سے لیوبریکنٹ (lubricant) کا استعمال زیادہ ہو جاتا ہے۔",
+    "hi": "एक मोटर गाड़ी में, खराब शॉक एब्जॉर्बर (ammortizzatori) की वजह से लुब्रिकेंट (lubricant) का इस्तेमाल बढ़ जाता है।"
+  },
+  "b:25382": {
+    "en": "In a motor vehicle, worn-out shock absorbers (ammortizzatori), by lowering the ground clearance of the chassis, improve the vehicle's road holding, especially in curves.",
+    "pa": "Ik motor vehicle vich, ghisay hoye ammortizzatori (shock absorber), chassis di zameen ton unchai ghata ke, gaddi di road holding nu behtar banaunde ne, khaas karke morh te",
+    "ur": "ایک موٹر گاڑی میں، خراب شاک ابزاربر (ammortizzatori)، چیسس کی زمین سے اونچائی کم کر کے، گاڑی کی روڈ ہولڈنگ (tenuta di strada) کو بہتر بناتے ہیں، خاص طور پر موڑ پر۔",
+    "hi": "एक मोटर गाड़ी में, खराब शॉक एब्जॉर्बर (ammortizzatori), चेसिस की जमीन से ऊंचाई कम करके, गाड़ी की रोड होल्डिंग (tenuta di strada) को बेहतर बनाते हैं, खासकर मोड़ पर।"
+  },
+  "b:25383": {
+    "en": "In a motor vehicle, shock absorbers (ammortizzatori) can be replaced with a reinforced suspension (sospensioni).",
+    "pa": "Motor vehicle vich, shock absorber (ammortizzatori) nu mazboot suspension naal badal sakde ne",
+    "ur": "ایک موٹر گاڑی میں، شاک ابزاربر (ammortizzatori) کو مضبوط سسپنشن (sospensioni) سے بدلا جا سکتا ہے۔",
+    "hi": "एक मोटर गाड़ी में, शॉक एब्जॉर्बर (ammortizzatori) को मजबूत सस्पेंशन (sospensioni) से बदला जा सकता है।"
+  },
+  "b:25384": {
+    "en": "A motor vehicle is equipped with suspension (sospensioni) or shock absorbers (ammortizzatori), but rarely with both.",
+    "pa": "Ik motor vehicle vich gaddi da suspension (sospensioni) ya shock absorber (ammortizzatori) hunde ne, par mushkil naal hi dono hunde ne",
+    "ur": "ایک موٹر گاڑی میں یا تو سسپنشن (sospensioni) ہوتا ہے یا شاک ابزاربر (ammortizzatori)، لیکن مشکل ہی ہے کہ دونوں ہوں۔",
+    "hi": "एक मोटर गाड़ी में या तो सस्पेंशन (sospensioni) होता है या शॉक एब्जॉर्बर (ammortizzatori), लेकिन मुश्किल ही है कि दोनों हों।"
+  },
+  "b:25385": {
+    "en": "A vehicle's shock absorbers (ammortizzatori), if they are of the sealed circuit type, do not need maintenance.",
+    "pa": "Gaddi de shock absorber (ammortizzatori), je oh sealed circuit type de ne, te ohna nu maintenance di lod nahi aa",
+    "ur": "گاڑی کے شاک ابزاربر (ammortizzatori)، اگر وہ سیلڈ سرکٹ (circuito sigillato) والے ہوں، تو انہیں مینٹیننس کی ضرورت نہیں ہوتی۔",
+    "hi": "गाड़ी के शॉक एब्जॉर्बर (ammortizzatori), अगर वे सील्ड सर्किट (circuito sigillato) वाले हैं, तो उन्हें मेंटेनेंस की जरूरत नहीं होती।"
+  },
+  "b:25386": {
+    "en": "If the power steering malfunctions, the steering becomes \"heavy\".",
+    "pa": "Je power steering kharab ho jave, te steering \"bhari\" ho jandi aa",
+    "ur": "اگر پاور اسٹیرنگ (power steering) خراب ہو جائے، تو اسٹیرنگ \"بھاری\" ہو جاتا ہے۔",
+    "hi": "अगर पावर स्टीयरिंग (power steering) खराब हो जाए, तो स्टीयरिंग \"भारी\" हो जाता है।"
+  },
+  "b:25387": {
+    "en": "If a tyre (pneumatico) punctures, the steering pulls in the direction of the punctured wheel.",
+    "pa": "Je kise tyre (pneumatico) vich puncture ho jave, te steering puncture wale pahiye di direction vich khichdi aa",
+    "ur": "اگر ٹائر (pneumatico) پنکچر ہو جائے، تو اسٹیرنگ پنکچر والے پہیے کی سمت میں کھنچتا ہے۔",
+    "hi": "अगर टायर (pneumatico) पंचर हो जाए, तो स्टीयरिंग पंचर वाले पहिए की दिशा में खिंचता है।"
+  },
+  "b:25388": {
+    "en": "To guarantee the safety of traffic (circolazione), it is necessary to periodically check for any abnormal play in the steering.",
+    "pa": "Traffic (circolazione) di safety nu guarantee karan layi, zaroori aa ke sterzo (steering) vich koi ajeeb jeha play (giochi anomali) na hove, ehnu time-time te check karna chahida aa",
+    "ur": "ٹریفک (circolazione) کی حفاظت کو یقینی بنانے کے لیے، اسٹیرنگ میں غیر معمولی لچک (play) کی باقاعدگی سے جانچ کرنا ضروری ہے۔",
+    "hi": "ट्रैफ़िक (circolazione) की सुरक्षा सुनिश्चित करने के लिए, स्टीयरिंग में किसी भी असामान्य ढीलेपन (play) की समय-समय पर जाँच करना ज़रूरी है।"
+  },
+  "b:25389": {
+    "en": "The \"hardness\" of the steering can be a sign of insufficient pressure in the tyres (pneumatici).",
+    "pa": "Steering di \"hardness\" (durezza) tyre (pneumatici) de pressure di kami di nishani ho sakdi aa",
+    "ur": "اسٹیرنگ کا \"سخت\" ہونا ٹائروں (pneumatici) میں ہوا کے کم پریشر کی نشانی ہو سکتا ہے۔",
+    "hi": "स्टीयरिंग का \"कड़ा\" होना टायर (pneumatici) में हवा का कम दबाव होने का संकेत हो सकता है।"
+  },
+  "b:25390": {
+    "en": "The hydraulic power steering does not work if the engine is off.",
+    "pa": "Je engine band aa, te hydraulic power steering kamm nahi kardi",
+    "ur": "اگر انجن بند ہو تو ہائیڈرولک پاور اسٹیرنگ کام نہیں کرتا ہے۔",
+    "hi": "अगर इंजन बंद है तो हाइड्रोलिक पावर स्टीयरिंग काम नहीं करता है।"
+  },
+  "b:25391": {
+    "en": "Excessive play in the steering makes the vehicle's path imprecise.",
+    "pa": "Steering vich zyada play hon karke gaddi da rasta (traiettoria) sahi nahi rehnda",
+    "ur": "اسٹیرنگ میں بہت زیادہ لچک (play) گاڑی کے راستے کو غیر درست بنا دیتی ہے۔",
+    "hi": "स्टीयरिंग में बहुत ज़्यादा ढीलापन (play) गाड़ी के रास्ते को गलत बना देता है।"
+  },
+  "b:25392": {
+    "en": "Wheel alignment affects the precision of the steering.",
+    "pa": "Wheels di convergence da steering di precision te asar painda aa",
+    "ur": "پہیوں کا ایلمنٹ (alignment) اسٹیئرنگ کی درستگی پر اثر انداز ہوتا ہے۔",
+    "hi": "पहियों का एलाइनमेंट (alignment) स्टीयरिंग की सटीकता पर असर डालता है।"
+  },
+  "b:25393": {
+    "en": "If the steering vibrates, it is good to have the balancing of the front wheels checked.",
+    "pa": "Je steering vibrate kardi aa, te agle wheels di bilanciatura (balancing) check karwauna changa aa",
+    "ur": "اگر اسٹیئرنگ وائبریٹ (vibrate) کرے تو اگلے پہیوں کی بیلنسنگ (balancing) چیک کروانا بہتر ہے۔",
+    "hi": "अगर स्टीयरिंग वाइब्रेट (vibrate) करे तो अगले पहियों की बैलेंसिंग (balancing) चेक करवाना अच्छा है।"
+  },
+  "b:25394": {
+    "en": "Power steering helps to control the vehicle's path if a tyre (pneumatico) punctures.",
+    "pa": "Power steering tyre (pneumatico) puncture hon de case vich gaddi da rasta control karan vich madad kardi aa",
+    "ur": "اگر ٹائر (pneumatico) پنکچر ہو جائے تو پاور اسٹیئرنگ گاڑی کے راستے کو کنٹرول کرنے میں مدد دیتا ہے۔",
+    "hi": "अगर टायर (pneumatico) पंचर हो जाए तो पावर स्टीयरिंग गाड़ी के रास्ते को कंट्रोल करने में मदद करता है।"
+  },
+  "b:25395": {
+    "en": "Power steering improves the braking action of the vehicle.",
+    "pa": "Power steering gaddi di braking action nu behtar banaunda aa",
+    "ur": "پاور اسٹیئرنگ گاڑی کے بریک لگانے کی صلاحیت کو بہتر بناتا ہے۔",
+    "hi": "पावर स्टीयरिंग गाड़ी के ब्रेक लगाने की क्षमता को बेहतर बनाता है।"
+  },
+  "b:25396": {
+    "en": "In case of a tyre (pneumatico) puncture, the steering pulls in the opposite direction to that of the punctured wheel.",
+    "pa": "Je tyre (pneumatico) puncture ho jave, te steering us tyre di ulte direction vich khichdi aa",
+    "ur": "ٹائر (pneumatico) پنکچر ہونے کی صورت میں، اسٹیئرنگ پنکچر والے پہیے کی مخالف سمت میں کھینچتا ہے۔",
+    "hi": "टायर (pneumatico) पंचर होने की स्थिति में, स्टीयरिंग पंचर वाले पहिए की विपरीत दिशा में खिंचता है।"
+  },
+  "b:25397": {
+    "en": "If the steering vibrates, the balancing of the rear wheels must be checked.",
+    "pa": "Je steering vibrate kardi aa, te pichle wheels di bilanciatura (balancing) check karwauni chahidi aa",
+    "ur": "اگر اسٹیئرنگ وائبریٹ (vibrate) کرے تو پچھلے پہیوں کی بیلنسنگ (balancing) چیک کروانی چاہیے۔",
+    "hi": "अगर स्टीयरिंग वाइब्रेट (vibrate) करे तो पिछले पहियों की बैलेंसिंग (balancing) चेक करवानी चाहिए।"
+  },
+  "b:25398": {
+    "en": "A breakdown of the power steering shows itself by the steering being too easy to move.",
+    "pa": "Power steering kharab hon da pata is naal lagda aa ke steering bohot zyada aasani naal ghum jandi aa",
+    "ur": "پاور اسٹیرنگ کے خراب ہونے کا پتہ اس بات سے چلتا ہے کہ اسٹیرنگ بہت زیادہ آسانی سے گھومنے لگتا ہے۔",
+    "hi": "पावर स्टीयरिंग के खराब होने का पता इस बात से चलता है कि स्टीयरिंग बहुत आसानी से घूमने लगता है।"
+  },
+  "b:25399": {
+    "en": "The steering wheel must be held at its bottom part, with both hands under the spokes.",
+    "pa": "Steering wheel nu thalle wala hissa fadna chahida aa, dono hathan naal spokes de thalle.",
+    "ur": "اسٹیرنگ وہیل کو اس کے نچلے حصے سے پکڑنا چاہیے، دونوں ہاتھ سپوکس (spokes) کے نیچے ہونے چاہئیں۔",
+    "hi": "स्टीयरिंग व्हील को उसके निचले हिस्से से पकड़ना चाहिए, दोनों हाथ स्पोक्स (spokes) के नीचे होने चाहिए।"
+  },
+  "b:25400": {
+    "en": "The steering wheel cannot be adjusted in height.",
+    "pa": "Steering wheel di height adjust nahi ki sakdi",
+    "ur": "اسٹیرنگ وہیل کی اونچائی کو ایڈجسٹ نہیں کیا جا سکتا۔",
+    "hi": "स्टीयरिंग व्हील की ऊंचाई को एडजस्ट नहीं किया जा सकता।"
+  },
+  "b:25401": {
+    "en": "The precision of the steering is not affected by bad conditions of the suspension of the vehicle and the shock absorbers.",
+    "pa": "Steering di precision te gaddi da suspension te shock absorber di kharab halat da koi asar nahi painda",
+    "ur": "اسٹیئرنگ کی درستگی گاڑی کے سسپنشن (suspension of the vehicle) اور شاک ابزاربر (shock absorbers) کی خراب حالت سے متاثر نہیں ہوتی۔",
+    "hi": "स्टीयरिंग की सटीकता गाड़ी के सस्पेंशन (suspension of the vehicle) और शॉक एब्जॉर्बर (shock absorbers) की खराब हालत से प्रभावित नहीं होती है।"
+  },
+  "b:25402": {
+    "en": "The precision of the steering is affected by low lubrication oil pressure.",
+    "pa": "Steering di precision (precisione) lubrication oil de ghatt pressure (pressione) karke mutasir hundi aa",
+    "ur": "اسٹیئرنگ کی درستگی لیوبرییکیشن آئل کے کم پریشر سے متاثر ہوتی ہے۔",
+    "hi": "स्टीयरिंग की सटीकता लुब्रिकेशन ऑयल के कम प्रेशर से प्रभावित होती है।"
+  },
+  "b:25403": {
+    "en": "The precision of the steering is affected by excessive temperature of the coolant liquid.",
+    "pa": "Steering di precision te coolant liquid de zyada temperature da asar painda aa",
+    "ur": "اسٹیئرنگ کی درستگی کولنٹ مائع (coolant liquid) کے بہت زیادہ درجہ حرارت سے متاثر ہوتی ہے۔",
+    "hi": "स्टीयरिंग की सटीकता कूलेंट लिक्विड के बहुत अधिक तापमान से प्रभावित होती है।"
+  },
+  "b:25404": {
+    "en": "A damaged silencer (marmitta) increases the noise pollution produced by motor vehicles.",
+    "pa": "Kharaab marmitta (silencer) motor vehicles ton hon wala shor da pollution vadhaunda aa",
+    "ur": "خراب سائلنسر (marmitta) موٹر گاڑیوں سے ہونے والے شور کے آلودگی کو بڑھاتا ہے۔",
+    "hi": "खराब साइलेंसर (marmitta) मोटर वाहनों से होने वाले शोर के प्रदूषण को बढ़ाता है।"
+  },
+  "b:25405": {
+    "en": "A damaged silencer (marmitta) must be replaced with another one of the type approved for that type of vehicle.",
+    "pa": "Kharaab marmitta (silencer) nu us qism di gaddi layi approved type de dooje marmitta naal badalna zaroori aa",
+    "ur": "خراب سائلنسر (marmitta) کو اس گاڑی کے لیے منظور شدہ قسم کے دوسرے سائلنسر سے بدلنا ضروری ہے۔",
+    "hi": "खराब साइलेंसर (marmitta) को उस तरह के वाहन के लिए मंजूर किए गए साइलेंसर से बदलना चाहिए।"
+  },
+  "b:25406": {
+    "en": "The exhaust system (impianto di scarico) aims to direct exhaust gases outside after reducing their toxicity.",
+    "pa": "Impianto di scarico (exhaust system) da maqsad exhaust gases di toxicity ghataun ton baad unna nu bahar nikalna aa",
+    "ur": "ایگزاسٹ سسٹم (impianto di scarico) کا مقصد گیسوں کی زہریلا پن کم کرنے کے بعد انہیں باہر نکالنا ہے۔",
+    "hi": "एग्जॉस्ट सिस्टम (impianto di scarico) का मकसद गैसों की ज़हरीलापन कम करने के बाद उन्हें बाहर निकालना है।"
+  },
+  "b:25407": {
+    "en": "The exhaust system (impianto di scarico) aims to direct exhaust gases outside after reducing their pressure.",
+    "pa": "Exhaust system (impianto di scarico) da maqsad exhaust gases nu bahar nikalna aa, pressure ghataun ton baad",
+    "ur": "ایگزاسٹ سسٹم (impianto di scarico) کا مقصد گیسوں کا پریشر کم کرنے کے بعد انہیں باہر نکالنا ہے۔",
+    "hi": "एग्जॉस्ट सिस्टम (impianto di scarico) का मकसद गैसों का प्रेशर कम करने के बाद उन्हें बाहर निकालना है।"
+  },
+  "b:25408": {
+    "en": "The exhaust system (impianto di scarico) aims to direct exhaust gases outside after reducing their temperature.",
+    "pa": "Impianto di scarico (exhaust system) da maqsad exhaust gases da temperature ghataun ton baad ohna nu bahar nikalna aa",
+    "ur": "ایگزاسٹ سسٹم (impianto di scarico) کا مقصد گیسوں کا درجہ حرارت کم کرنے کے بعد انہیں باہر نکالنا ہے۔",
+    "hi": "एग्जॉस्ट सिस्टम (impianto di scarico) का मकसद गैसों का तापमान कम करने के बाद उन्हें बाहर निकालना है।"
+  },
+  "b:25409": {
+    "en": "The exhaust system (impianto di scarico) aims to reduce the noise of the vehicle.",
+    "pa": "Impianto di scarico (exhaust system) da maqsad gaddi da shor ghatauna aa",
+    "ur": "ایگزاسٹ سسٹم (impianto di scarico) کا مقصد گاڑی کا شور کم کرنا ہے۔",
+    "hi": "एग्जॉस्ट सिस्टम (impianto di scarico) का मकसद वाहन का शोर कम करना है।"
+  },
+  "b:25410": {
+    "en": "The exhaust system is used to reduce air pollution caused by the vehicle's exhaust gases.",
+    "pa": "Exhaust system da maqsad gaddi de exhaust gases karke hon wali hawa di pollution nu ghatauna aa",
+    "ur": "ایگزاسٹ سسٹم کا مقصد گاڑی کے دھوئیں سے ہونے والی فضائی آلودگی کو کم کرنا ہے۔",
+    "hi": "एग्जॉस्ट सिस्टम का काम गाड़ी के धुएं से होने वाले वायु प्रदूषण को कम करना है।"
+  },
+  "b:25411": {
+    "en": "The exhaust system must be completely replaced every time the lubricant is changed.",
+    "pa": "Exhaust system nu har vaari lubricant badlan vele poori tarah badalna zaroori aa",
+    "ur": "ہر بار لیوبریکنٹ (lubricant) تبدیل کرتے وقت ایگزاسٹ سسٹم کو مکمل طور پر تبدیل کرنا ضروری ہے۔",
+    "hi": "हर बार लुब्रिकेंट (lubricant) बदलने पर एग्जॉस्ट सिस्टम को पूरी तरह से बदलना ज़रूरी है।"
+  },
+  "b:25412": {
+    "en": "The exhaust system of electric vehicles needs more frequent maintenance compared to that of vehicles with a petrol engine (motore a scoppio).",
+    "pa": "Electric vehicles da exhaust system, petrol engine (motore a scoppio) waliyan gaddiyan de muqable zyada aksar maintenance mangda aa",
+    "ur": "الیکٹرک گاڑیوں کے ایگزاسٹ سسٹم کو پٹرول انجن (motore a scoppio) والی گاڑیوں کے مقابلے میں زیادہ بار دیکھ بھال کی ضرورت ہوتی ہے۔",
+    "hi": "इलेक्ट्रिक गाड़ियों के एग्जॉस्ट सिस्टम को पेट्रोल इंजन (motore a scoppio) वाली गाड़ियों के मुकाबले ज़्यादा बार मेंटेनेंस की ज़रूरत होती है।"
+  },
+  "b:25413": {
+    "en": "Outside of built-up areas (centri abitati), vehicles can drive even without a silencer.",
+    "pa": "Shehri ilaqa (centri abitati) ton bahar, gaddiyan silencer ton baghair vi chal sakdiyan ne",
+    "ur": "آبادی کے علاقوں (centri abitati) سے باہر، گاڑیاں بغیر سائلنسر کے بھی چل سکتی ہیں۔",
+    "hi": "आबादी वाले क्षेत्रों (centri abitati) के बाहर, गाड़ियाँ बिना साइलेंसर के भी चल सकती हैं।"
+  },
+  "b:25414": {
+    "en": "If the silencer exhaust pipe gets a hole and you do not intend to replace it soon, you can repair it by wrapping it with glass wool and insulating tape.",
+    "pa": "Je silenziatore di scarico (tubo di scarico) vich ched ho jave te je tusi ohnu jaldi badlan da irada nahi rakhde, te ohnu glass wool te insulating tape naal lapet ke theek kita ja sakda aa",
+    "ur": "اگر سائلنسر کے ایگزاسٹ پائپ میں سوراخ ہو جائے اور آپ اسے جلد تبدیل نہیں کرنا چاہتے، تو آپ اسے گلاس وول (glass wool) اور انسولیشن ٹیپ سے لپیٹ کر ٹھیک کر سکتے ہیں۔",
+    "hi": "अगर साइलेंसर के एग्जॉस्ट पाइप में छेद हो जाए और आप उसे जल्द बदलने का इरादा नहीं रखते, तो आप उसे ग्लास वूल (glass wool) और इंसुलेशन टेप से लपेटकर ठीक कर सकते हैं।"
+  },
+  "b:25415": {
+    "en": "Replacing the exhaust pipe can also be done personally, without going to an authorized workshop.",
+    "pa": "Exhaust pipe badalna khud vi kita ja sakda aa, kise authorized workshop nu gaye baghair",
+    "ur": "آپ خود بھی ایگزاسٹ پائپ (tubo di scarico) تبدیل کر سکتے ہیں، کسی منظور شدہ ورکشاپ پر جائے بغیر۔",
+    "hi": "एग्जॉस्ट पाइप को खुद भी बदला जा सकता है, किसी अधिकृत (authorized) वर्कशॉप में जाए बिना।"
+  },
+  "b:25416": {
+    "en": "It is possible to modify the exhaust system (impianto di scarico), as long as you self-certify that this does not cause an increase in fuel consumption.",
+    "pa": "Impianto di scarico (exhaust system) nu badalna mumkin aa, bas eh self-certify karna zaroori aa ke is naal fuel consumption zyada nahi hundi.",
+    "ur": "ایگزاسٹ سسٹم (impianto di scarico) میں تبدیلی کرنا ممکن ہے، بشرطیکہ آپ خود یہ سرٹیفائی کریں کہ اس سے ایندھن کے استعمال میں اضافہ نہیں ہوگا۔",
+    "hi": "एग्जॉस्ट सिस्टम (impianto di scarico) में बदलाव करना मुमकिन है, बशर्ते आप खुद यह सर्टिफिकेट दें कि इससे ईंधन (fuel) की खपत नहीं बढ़ेगी।"
+  },
+  "b:25417": {
+    "en": "Tampering with the exhaust system (impianto di scarico) does not result in any penalty, as long as you only drive in urban centres.",
+    "pa": "Exhaust system (impianto di scarico) naal chher-char karan da koi fine nahi painda, bas shart eh aa ke sirf shehar de andar hi gaddi chalayi jaye",
+    "ur": "ایگزاسٹ سسٹم (impianto di scarico) کے ساتھ چھیڑ چھاڑ کرنے پر کوئی جرمانہ نہیں ہوگا، بشرطیکہ آپ صرف شہر کے علاقوں میں گاڑی چلائیں۔",
+    "hi": "एग्जॉस्ट सिस्टम (impianto di scarico) के साथ छेड़छाड़ करने पर कोई जुर्माना नहीं लगेगा, बशर्ते आप केवल शहरों के अंदर गाड़ी चलाएं।"
+  },
+  "b:25419": {
+    "en": "On two-wheeled motor vehicles, it is possible to turn off the engine also using the emergency switch located on the handlebar.",
+    "pa": "Do pahiyan waliyan motor gaddiyan vich engine handlebar te lage emergency switch naal vi band kar sakde ne",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ہینڈل پر لگے ایمرجنسی سوئچ کے ذریعے بھی انجن بند کرنا ممکن ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, हैंडल पर लगे इमरजेंसी स्विच के ज़रिए भी इंजन बंद करना मुमकिन है।"
+  },
+  "b:25420": {
+    "en": "On two-wheeled motor vehicles, to be able to start the engine, it is necessary that the emergency switch located on the handlebar is positioned on ON/Start.",
+    "pa": "Do-pahiya motor vehicles vich, engine start karan layi, zaroori aa ke handlebar te laggaya hoya emergency switch ON/Avviamento te hove",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، انجن اسٹارٹ کرنے کے لیے ضروری ہے کہ ہینڈل پر لگا ایمرجنسی سوئچ ON/Start پر ہو۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, इंजन स्टार्ट करने के लिए यह ज़रूरी है कि हैंडल पर लगा इमरजेंसी स्विच ON/Start पर हो।"
+  },
+  "b:25421": {
+    "en": "On two-wheeled motor vehicles, the emergency switch allows the engine to be turned off without taking your hands off the handlebar.",
+    "pa": "Do-pahiya motor vehicles vich, emergency switch engine band karan di ijazat denda aa, bina hath handlebar ton hataaye.",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ایمرجنسی سوئچ ہینڈل سے ہاتھ ہٹائے بغیر انجن بند کرنے کی اجازت دیتا ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, इमरजेंसी स्विच हैंडल से हाथ हटाए बिना इंजन बंद करने की सुविधा देता है।"
+  },
+  "b:25422": {
+    "en": "On two-wheeled motor vehicles, the emergency switch allows the engine to be turned off if you stop on steep roads while your hands are busy on the control levers.",
+    "pa": "Do pahiyan waliyan motor gaddiyan vich, emergency switch engine band karan di ijazat dinda aa je tusi dhalan waliyan sadkan te ruk jao te tuhade hath control levers te masroof hon.",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ایمرجنسی سوئچ انجن بند کرنے کی اجازت دیتا ہے اگر آپ ڈھلوان والی سڑکوں پر رک جائیں اور آپ کے ہاتھ کنٹرول لیورز پر ہوں گے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, इमरजेंसी स्विच इंजन बंद करने की सुविधा देता है अगर आप ढलान वाली सड़कों पर रुकते हैं और आपके हाथ कंट्रोल लीवर पर हों।"
+  },
+  "b:25423": {
+    "en": "The emergency switch found on two-wheeled motor vehicles, if faulty, must be repaired as soon as possible.",
+    "pa": "Do-pahiya motor vehicles vich jo emergency switch (interruttore di emergenza) lagga hunda aa, je oh kharab hove, te ohnu jald ton jald theek kar dena chahida aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں لگا ایمرجنسی سوئچ، اگر خراب ہو، تو اسے جلد از جلد ٹھیک کرنا چاہیے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में लगा इमरजेंसी स्विच, अगर खराब हो, तो उसे जल्द से जल्द ठीक करना चाहिए।"
+  },
+  "b:25424": {
+    "en": "On a motorcycle (motociclo), for turning off the engine in ordinary situations, it is preferable to use the ignition key instead of the emergency switch.",
+    "pa": "Motorcycle te, aam halatan vich engine band karan layi, emergency switch di bajaye ignition key istemal karna zyada changa aa",
+    "ur": "موٹر سائیکل (motociclo) پر، عام حالات میں انجن بند کرنے کے لیے، ایمرجنسی سوئچ کے بجائے اگنیشن چابی کا استعمال کرنا بہتر ہے۔",
+    "hi": "मोटरसाइकिल (motociclo) पर, सामान्य स्थितियों में इंजन बंद करने के लिए, इमरजेंसी स्विच के बजाय इग्निशन चाबी का उपयोग करना बेहतर है।"
+  },
+  "b:25425": {
+    "en": "In two-wheeled motor vehicles, the emergency switch on the handlebar replaces the key ignition device.",
+    "pa": "Do-pahiya motor vehicles vich, handlebar te laggaya emergency switch chabi wala ignition device replace kar dinda aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ہینڈل پر لگا ایمرجنسی سوئچ چابی والے اسٹارٹ کرنے والے آلے کی جگہ لے لیتا ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, हैंडल पर लगा इमरजेंसी स्विच चाबी वाले इग्निशन डिवाइस की जगह ले लेता है।"
+  },
+  "b:25426": {
+    "en": "To make it easier to turn off the engine, two-wheeled motor vehicles are equipped with an emergency switch on the gear lever.",
+    "pa": "Engine band karna asaan banaun layi, do pahiyaan waliyan motor vehicles de gear lever di pedivella (crank) te ikk emergency switch lagaya hoya aa",
+    "ur": "انجن بند کرنے میں آسانی کے لیے، دو پہیوں والی موٹر گاڑیوں میں گیئر لیور پر ایک ایمرجنسی سوئچ لگا ہوتا ہے۔",
+    "hi": "इंजन बंद करने में आसानी के लिए, दो पहियों वाले मोटर वाहनों में गियर लीवर पर एक इमरजेंसी स्विच लगा होता है।"
+  },
+  "b:25427": {
+    "en": "In two-wheeled motor vehicles, the emergency switch allows the wheels to lock instantly.",
+    "pa": "Do pahiyan waliyan motor gaddiyan vich, emergency switch wheels nu foran lock kar sakda aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ایمرجنسی سوئچ پہیوں کو فوراً جام کرنے کی اجازت دیتا ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, इमरजेंसी स्विच पहियों को तुरंत लॉक करने की अनुमति देता है।"
+  },
+  "b:25428": {
+    "en": "The emergency switch on the side stand is used to turn off the motorcycle engine on sloping roads.",
+    "pa": "Side stand te laggaya hoya emergency switch, dhalan waliyan sadkan te motorcycle da engine band karan layi kamm aaunda aa",
+    "ur": "سائیڈ اسٹینڈ پر لگا ایمرجنسی سوئچ ڈھلوان سڑکوں پر موٹر سائیکل کا انجن بند کرنے کے لیے استعمال ہوتا ہے۔",
+    "hi": "साइड स्टैंड पर लगा इमरजेंसी स्विच ढलान वाली सड़कों पर मोटरसाइकिल का इंजन बंद करने के लिए इस्तेमाल किया जाता है।"
+  },
+  "b:25429": {
+    "en": "To make it easier to turn off the engine, two-wheeled motor vehicles are equipped with an emergency switch that can be used by pressing with the right foot.",
+    "pa": "Engine band karna asaan banaun layi, do pahiyaan waliyan motor gaddiyan vich ikk emergency switch lagaya hoya aa jisnu sajje pair naal daba ke chalaya ja sakda aa",
+    "ur": "انجن بند کرنے میں آسانی کے لیے، دو پہیوں والی موٹر گاڑیوں میں ایک ایمرجنسی سوئچ لگا ہوتا ہے جسے دائیں (destro) پاؤں کے دباؤ سے استعمال کیا جا سکتا ہے۔",
+    "hi": "इंजन बंद करने में आसानी के लिए, दो पहियों वाले मोटर वाहनों में एक इमरजेंसी स्विच लगा होता है जिसे दाईं (destro) पैर के दबाव से इस्तेमाल किया जा सकता है।"
+  },
+  "b:25430": {
+    "en": "In two-wheeled motor vehicles, the emergency switch has the function of a parking brake (freno di stazionamento).",
+    "pa": "Do pahiyaan waliyan motor gaddiyan vich, emergency switch da kamm handbrake (freno di stazionamento) varga hunda aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ایمرجنسی سوئچ کا کام ہینڈ بریک (freno di stazionamento) کا ہوتا ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, इमरजेंसी स्विच का काम हैंडब्रेक (freno di stazionamento) का होता है।"
+  },
+  "b:25431": {
+    "en": "On two-wheeled motor vehicles, the emergency switch is connected to the vehicle's anti-theft device.",
+    "pa": "Do-pahiya motor vehicles vich, emergency switch vehicle de antifurto (anti-theft) device naal juri hoyi aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ایمرجنسی سوئچ (emergency switch) گاڑی کے اینٹی تھیفٹ (antifurto) سسٹم سے جڑا ہوتا ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, इमरजेंसी स्विच (emergency switch) गाड़ी के एंटी-थेफ्ट (antifurto) सिस्टम से जुड़ा होता है।"
+  },
+  "b:25432": {
+    "en": "For the safety of traffic, it is advisable to periodically check the wear (usura) of the transmission chain on two-wheeled motor vehicles.",
+    "pa": "Traffic di safety layi, do pahiyaan waliyan motor gaddiyan vich transmission chain di ghisao (usura) da periodic check karna chahida aa",
+    "ur": "ٹریفک (circolazione) کی حفاظت کے لیے، دو پہیوں والی موٹر گاڑیوں میں ٹرانسمیشن چین کے گھساؤ (usura) کو وقفے وقفے سے چیک کرنا ضروری ہے۔",
+    "hi": "ट्रैफ़िक (circolazione) की सुरक्षा के लिए, दो पहियों वाले मोटर वाहनों में ट्रांसमिशन चेन के घिसाव (usura) की समय-समय पर जाँच करना ज़रूरी है।"
+  },
+  "b:25433": {
+    "en": "The transmission chain of two-wheeled motor vehicles, if not lubricated, can be subject to breaking.",
+    "pa": "Do-pahiya motor vehicles di transmission chain, je lubrification na kiti jave, te tutt sakdi aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں کی ٹرانسمیشن چین، اگر چکنائی (lubrication) نہ دی جائے، تو ٹوٹ سکتی ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों की ट्रांसमिशन चेन, अगर उसमें लुब्रिकेशन (lubrication) न किया जाए, तो टूट सकती है।"
+  },
+  "b:25434": {
+    "en": "In two-wheeled motor vehicles, the transmission chain connects the engine sprocket to the wheel sprocket.",
+    "pa": "Do-pahiya motor vehicles vich, transmission chain engine sprocket nu pahiye de corona naal jorrdi aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ٹرانسمیشن چین انجن کے پگین (pignone) کو پہیے کے کورونا (corona) سے جوڑتی ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, ट्रांसमिशन चेन इंजन के स्प्रोकेट (pignone) को पहिए के स्प्रोकेट (corona) से जोड़ती है।"
+  },
+  "b:25435": {
+    "en": "For safety, in two-wheeled motor vehicles, it is advisable to periodically check that the transmission chain is well lubricated.",
+    "pa": "Safety layi, do pahiyaan waliyan motor gaddiyan vich, eh check karna zaroori aa ke transmission chain changi tarah lubricated hove",
+    "ur": "حفاظت کے لیے، دو پہیوں والی موٹر گاڑیوں میں، یہ چیک کرنا ضروری ہے کہ ٹرانسمیشن چین میں اچھی طرح چکنائی (lubrication) موجود ہو۔",
+    "hi": "सुरक्षा के लिए, दो पहियों वाले मोटर वाहनों में, यह समय-समय पर जाँच करना ज़रूरी है कि ट्रांसमिशन चेन में अच्छी तरह लुब्रिकेशन (lubrication) हो।"
+  },
+  "b:25436": {
+    "en": "In two-wheeled motor vehicles, it is advisable to periodically check the correct tension of the transmission chain.",
+    "pa": "Do-pahiya motor vehicles vich, transmission chain di sahi tension samay-samay te check karna chahida aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ٹرانسمیشن چین کے صحیح تناؤ (tension) کو وقفے وقفے سے چیک کرنا ضروری ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, ट्रांसमिशन चेन के सही तनाव (tension) की समय-समय पर जाँच करना ज़रूरी है।"
+  },
+  "b:25437": {
+    "en": "In two-wheeled motor vehicles, the sudden breaking of the transmission chain can cause the rear wheel to lock, resulting in loss of control of the vehicle.",
+    "pa": "Do pahiyaan waliyan motor gaddiyan vich, transmission chain da achanak tutt jana pichhla pahiya lock kar sakda aa, jis naal gaddi da control kho sakda aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ٹرانسمیشن چین کے اچانک ٹوٹنے سے پچھلا پہیہ جام ہو سکتا ہے، جس کے نتیجے میں گاڑی کا کنٹرول کھو سکتا ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, ट्रांसमिशन चेन के अचानक टूटने से पिछला पहिया जाम हो सकता है, जिससे वाहन का कंट्रोल खो सकता है।"
+  },
+  "b:25438": {
+    "en": "In two-wheeled motor vehicles, if the drive chain shows signs of wear, it must be replaced.",
+    "pa": "Do-pahiya motor vehicles vich, je transmission chain vich ghisao de nishan dikhan, te ohnu badalna zaroori aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، اگر ڈرائیو چین (catena di trasmissione) میں گھساؤ (usura) کے نشانات نظر آئیں تو اسے بدلنا ضروری ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, अगर ड्राइव चेन (catena di trasmissione) में घिसाव (usura) के निशान दिखें, तो उसे बदलना ज़रूरी है।"
+  },
+  "b:25439": {
+    "en": "In two-wheeled motor vehicles, the drive chain does not need lubrication because it is made of self-lubricating steel.",
+    "pa": "Do pahiyaan waliyan motor gaddiyan vich, transmission chain nu lubrication di lod nahi hai kyunke eh self-lubricating steel ton bani hoyi aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ڈرائیو چین کو چکنائی (lubrificazione) کی ضرورت نہیں ہوتی کیونکہ یہ خود چکنائی والے سٹیل سے بنی ہوتی ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, ड्राइव चेन को लुब्रिकेशन (lubrificazione) की ज़रूरत नहीं होती क्योंकि यह सेल्फ-लुब्रिकेटिंग स्टील से बनी होती है।"
+  },
+  "b:25440": {
+    "en": "In two-wheeled motor vehicles, the breaking of the drive chain affects the driving speed, but not safety.",
+    "pa": "Do-pahiya motor vehicles vich, transmission chain tuttan naal speed te asar painda aa, par safety te nahi",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ڈرائیو چین کا ٹوٹنا گاڑی کی رفتار پر اثر ڈالتا ہے، لیکن حفاظت پر نہیں۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, ड्राइव चेन का टूटना गाड़ी की स्पीड पर असर डालता है, लेकिन सुरक्षा पर नहीं।"
+  },
+  "b:25441": {
+    "en": "In two-wheeled motor vehicles, if the drive chain shows signs of wear, it must be reinforced with suitable iron wire.",
+    "pa": "Do pahiyaan waliyan motor gaddiyan vich, je transmission chain te ghisao de nishaan dikhan, te ohnu sahi qism de lohay de taar naal mazboot karna zaroori aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، اگر ڈرائیو چین میں گھساؤ کے نشانات نظر آئیں تو اسے مناسب لوہے کے تار سے مضبوط کرنا ضروری ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, अगर ड्राइव चेन में घिसाव के निशान दिखें, तो उसे सही लोहे के तार से मज़बूत करना ज़रूरी है।"
+  },
+  "b:25442": {
+    "en": "In two-wheeled motor vehicles, if the drive chain is replaced due to wear, it is never necessary to also replace the engine sprocket and the wheel sprocket.",
+    "pa": "Do-pahiya motor vehicles vich, je ghisao (usura) karke transmission chain badli jave, te engine da pignone te wheel di corona badalna kadi vi zaroori nahi aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، اگر گھساؤ (usura) کی وجہ سے ڈرائیو چین بدلی جائے، تو انجن کا پینین (pignone motore) اور پہیے کا کورونا (corona) بدلنا کبھی بھی ضروری نہیں ہوتا۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, अगर घिसाव (usura) की वजह से ड्राइव चेन बदली जाए, तो इंजन का पिगोन (pignone motore) और पहिए का कोरोना (corona) बदलना कभी भी ज़रूरी नहीं होता है।"
+  },
+  "b:25443": {
+    "en": "In two-wheeled motor vehicles, it is not necessary to periodically check the tension of the drive chain, because it is equipped with an automatic tensioner.",
+    "pa": "Do-pahiya motor vehicles vich transmission chain di tension da periodic check karna zaroori nahi aa, kyunke is vich automatic tensioner laga hoya aa",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ڈرائیو چین کے تناؤ (tensione) کو وقفے وقفے سے چیک کرنا ضروری نہیں ہے، کیونکہ اس میں خودکار ٹینشنر (tenditore automatico) لگا ہوتا ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, ड्राइव चेन के टेंशन (tensione) को समय-समय पर चेक करना ज़रूरी नहीं है, क्योंकि इसमें ऑटोमैटिक टेंशनर (tenditore automatico) लगा होता है।"
+  },
+  "b:25444": {
+    "en": "On two-wheeled motor vehicles, the transmission chain must be cleaned with a degreaser, but absolutely must not be lubricated so that the gearbox does not slip.",
+    "pa": "Do pahiya motor vehicles vich, transmission chain nu degreaser naal saaf karna zaroori aa, par gearbox nu slip hon ton bachan layi isnu bilkul vi lubricate nahi karna chahida",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ٹرانسمیشن چین (catena di trasmissione) کو ڈیگریزر سے صاف کرنا چاہیے، لیکن اسے بالکل بھی چکنائی (lubricated) نہیں لگانی چاہیے تاکہ گیئر باکس پھسل نہ جائے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, ट्रांसमिशन चेन (catena di trasmissione) को डीग्रीज़र से साफ करना चाहिए, लेकिन इसे बिल्कुल भी लुब्रिकेट (lubricated) नहीं करना चाहिए ताकि गियरबॉक्स फिसले नहीं।"
+  },
+  "b:25445": {
+    "en": "On two-wheeled motor vehicles, it is possible to replace the engine sprocket and the wheel crown in order to change the transmission ratio.",
+    "pa": "Do pahiya motor vehicles vich, engine da pignone te wheel di corona badal sakde ne taakay transmission ratio badli ja sakke",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، ٹرانسمیشن ریشو (rapporto di trasmissione) بدلنے کے لیے انجن کا پینین (pignone) اور پہیے کا کرونا (corona) تبدیل کرنا ممکن ہے۔",
+    "hi": "दो पहियों वाले मोटर वाहनों में, ट्रांसमिशन रेशियो (rapporto di trasmissione) बदलने के लिए इंजन का पिग्नन (pignone) और पहिए का क्राउन (corona) बदलना संभव है।"
+  },
+  "b:25446": {
+    "en": "On two-wheeled motor vehicles, the oil level must be checked with the vehicle perfectly horizontal, with the wheels on the ground and not on the stand",
+    "pa": "Do pahiya motor vehicles vich, oil da level check karna zaroori aa jadon vehicle bilkul horizontal hove, pahiye zameen te hon te stand te na hove",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، آئل کا لیول اس وقت چیک کرنا چاہیے جب گاڑی بالکل سیدھی ہو، پہیے زمین پر ہوں اور وہ اسٹینڈ پر نہ ہو",
+    "hi": "दो पहियों वाले मोटर वाहनों में, तेल का लेवल तब चेक करना चाहिए जब वाहन बिल्कुल सीधा हो, पहिए जमीन पर हों और वह स्टैंड पर न हो"
+  },
+  "b:25447": {
+    "en": "On motorcycles, it is necessary to periodically check the engine oil and brake fluid levels",
+    "pa": "Motorcycle te engine oil te brake fluid de levels nu vaqe-vaqe check karna zaroori aa",
+    "ur": "موٹر سائیکل (motocicli) پر، انجن کے آئل اور بریک کے مائع (liquido freni) کا لیول وقفے وقفے سے چیک کرنا ضروری ہے",
+    "hi": "मोटरसाइकिल (motocicli) पर, इंजन के तेल और ब्रेक फ्लूइड के लेवल को समय-समय पर चेक करना ज़रूरी है"
+  },
+  "b:25448": {
+    "en": "On motorcycles, the brake fluid level is checked by looking at the specific transparent container",
+    "pa": "Motorcycle te, brake fluid da level check karan layi khaas transparent vaschetta (container) nu dekhna painda aa",
+    "ur": "موٹر سائیکل (motocicli) پر، بریک کے مائع (liquido freni) کا لیول اس کے مخصوص شفاف ڈبے کو دیکھ کر چیک کیا جاتا ہے",
+    "hi": "मोटरसाइकिल (motocicli) पर, ब्रेक फ्लूइड का लेवल उसके खास पारदर्शी डिब्बे को देखकर चेक किया जाता है"
+  },
+  "b:25449": {
+    "en": "In some motorcycle engines, the engine oil level can be checked through a specific small window located on the engine sump",
+    "pa": "Kujh motorcycle engine vich, engine oil da level engine coppa (sump) te lagi ikk khaas choti window (finestrella) rahi check kita ja sakda aa",
+    "ur": "موٹر سائیکل (motocicli) کے کچھ انجنوں میں، انجن آئل کا لیول انجن کے نیچے والے حصے پر موجود ایک خاص چھوٹی کھڑکی سے چیک کیا جا سکتا ہے",
+    "hi": "मोटरसाइकिल (motocicli) के कुछ इंजन में, इंजन ऑयल का लेवल इंजन के नीचे वाले हिस्से पर बनी एक खास छोटी खिड़की से चेक किया जा सकता है"
+  },
+  "b:25450": {
+    "en": "On motorcycles, the lubricant level must be checked with the vehicle on flat ground and after turning off the engine for a few minutes",
+    "pa": "Motorcycle te, lubricant da level gaddi nu sapat (piano) jagah te rakh ke te engine band karan de kujh mint baad check karna chahida aa",
+    "ur": "موٹر سائیکل (motocicli) پر، لیوبریکنٹ (lubrificante) کا لیول اس وقت چیک کرنا چاہیے جب گاڑی ہموار زمین پر ہو اور انجن بند کیے ہوئے چند منٹ گزر چکے ہوں",
+    "hi": "मोटरसाइकिल (motocicli) पर, लुब्रिकेंट (lubrificante) का लेवल तब चेक करना चाहिए जब वाहन समतल जमीन पर हो और इंजन बंद किए हुए कुछ मिनट हो चुके हों"
+  },
+  "b:25451": {
+    "en": "On two-wheeled motor vehicles, there are no liquids that need a level check because the tanks are sealed",
+    "pa": "Do-pahiya motor vehicles te koi vi liquids nahi hunde jina de levels check karna zaroori aa, kyunke tanks sealed ne",
+    "ur": "دو پہیوں والی موٹر گاڑیوں میں، کوئی بھی مائع (liquidi) ایسا نہیں ہے جس کا لیول چیک کرنا ضروری ہو کیونکہ ٹینک بند (sealed) ہوتے ہیں",
+    "hi": "दो पहियों वाले मोटर वाहनों में, कोई भी लिक्विड ऐसा नहीं है जिसका लेवल चेक करना ज़रूरी हो क्योंकि टैंक सील (sealed) होते हैं"
+  },
+  "b:25452": {
+    "en": "On motorcycles, the engine oil level must be checked with the engine running at idle and the motorcycle placed on the stand.",
+    "pa": "Motorcycle te, engine oil da level engine chalaude hoye idle te te motorcycle nu stand te rakh ke check karna zaroori aa",
+    "ur": "موٹر سائیکل پر، انجن آئل کا لیول انجن کو اسٹارٹ رکھ کر اور موٹر سائیکل کو اسٹینڈ پر کھڑا کر کے چیک کرنا چاہیے۔",
+    "hi": "मोटरसाइकिल पर, इंजन ऑयल का लेवल इंजन चालू रखकर और मोटरसाइकिल को स्टैंड पर खड़ा करके चेक करना चाहिए।"
+  },
+  "b:25453": {
+    "en": "Motorcycles are not equipped with a brake fluid tank because the braking is purely mechanical.",
+    "pa": "Motorcycle vich brake fluid da tank nahi hunda kyunke braking poori tarah mechanical type di aa",
+    "ur": "موٹر سائیکلوں میں بریک آئل کا ٹینک نہیں ہوتا کیونکہ بریک مکمل طور پر میکانیکل ہوتے ہیں۔",
+    "hi": "मोटरसाइकिल में ब्रेक फ्लूइड टैंक नहीं होता क्योंकि ब्रेकिंग पूरी तरह से मैकेनिकल होती है।"
+  },
+  "b:25454": {
+    "en": "On air-cooled motorcycles, the coolant level can be checked through a special small window located between the engine fins.",
+    "pa": "Air-cooled motorcycle-an te, coolant da level engine di alettature (fins) de vichkar lage ikk khaas chote window ton check kita ja sakda aa",
+    "ur": "ایئر کولڈ (air-cooled) موٹر سائیکلوں پر، کولنٹ کا لیول انجن کے فنز (fins) کے درمیان موجود ایک خاص چھوٹی کھڑکی سے چیک کیا جا سکتا ہے۔",
+    "hi": "एयर-कूल्ड (air-cooled) मोटरसाइकिलों पर, कूलेंट का लेवल इंजन के फिन्स (fins) के बीच बनी एक खास छोटी खिड़की से चेक किया जा सकता है।"
+  },
+  "b:31011": {
+    "en": "Getting distracted while driving can cause road accidents that can lead to serious consequences",
+    "pa": "Gaddi chalaunde hoye dhyan bhatakna road accident kar sakda aa jis de nateeje bohot gambhir ho sakde ne",
+    "ur": "ڈرائیونگ کے دوران دھیان بٹنے سے سڑک کے حادثات ہو سکتے ہیں جن کے سنگین نتائج ہو سکتے ہیں",
+    "hi": "ड्राइविंग के दौरान ध्यान भटकने से सड़क दुर्घटनाएं हो सकती हैं जिनके गंभीर परिणाम हो सकते हैं"
+  },
+  "b:31012": {
+    "en": "When crossing an intersection, it is necessary to maintain maximum concentration while driving",
+    "pa": "Jadon chowk cross kar rahe ho, te gaddi chalande waqt poora dhyan rakhna zaroori aa",
+    "ur": "جب چوراہا (incrocio) پار کر رہے ہوں، تو ڈرائیونگ کے دوران پوری توجہ برقرار رکھنا ضروری ہے",
+    "hi": "चौराहा (incrocio) पार करते समय, ड्राइविंग के दौरान पूरी एकाग्रता बनाए रखना ज़रूरी है"
+  },
+  "b:31013": {
+    "en": "It is dangerous, while driving, to look away from the road, even for a few milliseconds",
+    "pa": "Gaddi chalaunde hoye, sadak ton nazar hatauna khatra aa, bhaven sirf kujh milliseconds layi hi kyun na hove",
+    "ur": "ڈرائیونگ کے دوران، سڑک سے نظر ہٹانا خطرناک ہے، چاہے صرف چند ملی سیکنڈ کے لیے ہی کیوں نہ ہو",
+    "hi": "ड्राइविंग के दौरान, सड़क से नज़र हटाना खतरनाक है, चाहे कुछ मिलीसेकंड के लिए ही क्यों न हो"
+  },
+  "b:31014": {
+    "en": "To prevent the risk of accidents, the driver must carefully evaluate the behavior of other road users",
+    "pa": "Accident da khatra rokne layi, driver nu sadak de dooje users de behavior nu dhyan naal check karna chahida aa",
+    "ur": "حادثات کے خطرے سے بچنے کے لیے، ڈرائیور کو سڑک استعمال کرنے والے دوسرے لوگوں کے رویے کا غور سے جائزہ لینا چاہیے",
+    "hi": "दुर्घटना के जोखिम को रोकने के लिए, ड्राइवर को सड़क के अन्य उपयोगकर्ताओं के व्यवहार का ध्यान से मूल्यांकन करना चाहिए"
+  },
+  "b:31015": {
+    "en": "While driving, noticing a danger and the driver's reaction to it are affected by environmental conditions.",
+    "pa": "Gaddi chalaunde hoye, khatre da pata lagna te us te driver di reaction mausam te aas-paas diyan halatan naal badal sakdi aa",
+    "ur": "ڈرائیونگ کے دوران، خطرے کو محسوس کرنا اور اس پر ڈرائیور کا ردعمل ماحولیاتی حالات سے متاثر ہوتا ہے۔",
+    "hi": "गाड़ी चलाते समय, खतरे को महसूस करना और उस पर चालक (conducente) का रिएक्शन पर्यावरण की स्थितियों से प्रभावित होता है।"
+  },
+  "b:31016": {
+    "en": "Anxiety can reduce the ability to pay attention to dangers.",
+    "pa": "Anxiety khatre (pericoli) vall dhyan den di salahiyat nu ghatt sakdi aa",
+    "ur": "بے چینی خطرات پر توجہ دینے کی صلاحیت کو کم کر سکتی ہے۔",
+    "hi": "घबराहट खतरों पर ध्यान देने की क्षमता को कम कर सकती है।"
+  },
+  "b:31017": {
+    "en": "A driver must consider that they are not always able to correctly judge their own driving skills.",
+    "pa": "Driver nu eh soch ke rakhna chahida aa ke oh hamesha apni driving di kabliyat da sahi andaza nahi la sakda",
+    "ur": "ڈرائیور کو یہ بات ذہن میں رکھنی چاہیے کہ وہ ہمیشہ اپنی ڈرائیونگ کی صلاحیتوں کا صحیح اندازہ لگانے کے قابل نہیں ہوتا۔",
+    "hi": "एक चालक (conducente) को यह सोचना चाहिए कि वह हमेशा अपनी ड्राइविंग क्षमता का सही अंदाजा नहीं लगा पाता है।"
+  },
+  "b:31018": {
+    "en": "When driving, the ability to pay attention can also be affected by listening to music at a very high volume.",
+    "pa": "Jadon gaddi chala rahe ho, te dhyan den di salahiyat bahut zyada volume te music sunan naal vi mutasir ho sakdi aa",
+    "ur": "گاڑی چلاتے وقت، بہت اونچی آواز میں موسیقی سننے سے بھی توجہ دینے کی صلاحیت متاثر ہو سکتی ہے۔",
+    "hi": "गाड़ी चलाते समय, बहुत तेज़ आवाज़ में संगीत सुनने से भी ध्यान देने की क्षमता प्रभावित हो सकती है।"
+  },
+  "b:31019": {
+    "en": "Talking heatedly with other people inside the vehicle can negatively affect driving behaviour.",
+    "pa": "Gaddi de andar dooje lokan naal gusse vich gallan karna driving de behaviour nu bura asar paa sakda aa",
+    "ur": "گاڑی میں موجود دوسرے لوگوں کے ساتھ جوش و خروش سے بات کرنا ڈرائیونگ کے رویے پر برا اثر ڈال سکتا ہے۔",
+    "hi": "गाड़ी के अंदर दूसरे लोगों के साथ गुस्से में या ज़ोर से बात करने से ड्राइविंग के व्यवहार पर बुरा असर पड़ सकता है।"
+  },
+  "b:31020": {
+    "en": "If you are not sure about crossing an intersection (incrocio) safely, you must stop and wait for all vehicles that could cause a danger of collision to pass.",
+    "pa": "Je tuhanu yakeen nahi aa ke tusi chowk (incrocio) poori tarah safety naal cross kar sakde ho, te zaroori aa ke ruk jao te saariyan gaddiyan de nikal jaan da intezar karo jinna naal collision da khatra ho sakda aa",
+    "ur": "اگر آپ کو یقین نہ ہو کہ چوراہا (incrocio) کو مکمل طور پر حفاظت سے پار کرنا ہے، تو رکنا (arrestarsi) اور ان تمام گاڑیوں کے گزرنے کا انتظار کرنا ضروری ہے جن سے ٹکرانے کا خطرہ ہو سکتا ہے۔",
+    "hi": "अगर आप चौराहे (incrocio) को पूरी तरह से सुरक्षित रूप से पार करने के बारे में पक्का नहीं हैं, तो रुकना (arrestarsi) और उन सभी वाहनों के गुजरने का इंतज़ार करना ज़रूरी है जिनसे टकराने का खतरा हो सकता है।"
+  },
+  "b:31021": {
+    "en": "The presence of passengers making noise on board the vehicle can affect the concentration of the driver.",
+    "pa": "Gaddi de andar shor machaun wale passengers di maujoodgi driver di concentration nu mutasir kar sakdi aa",
+    "ur": "گاڑی میں شور مچانے والے مسافروں کی موجودگی ڈرائیور کی توجہ کو متاثر کر سکتی ہے۔",
+    "hi": "गाड़ी में शोर मचाने वाले यात्रियों की मौजूदगी ड्राइवर की एकाग्रता (concentration) को प्रभावित कर सकती है।"
+  },
+  "b:31022": {
+    "en": "While driving, the driver must pay attention both to the users in front of their vehicle and to those at the sides of the road.",
+    "pa": "Gaddi chalaunde hoye driver nu dhyan dena chahida aa, apni gaddi de agge aan wal vi te sadak de kinaray te aan wal vi",
+    "ur": "ڈرائیونگ کے دوران ڈرائیور کو اپنی گاڑی کے سامنے موجود لوگوں اور سڑک کے کناروں پر موجود لوگوں، دونوں پر توجہ دینی چاہیے۔",
+    "hi": "ड्राइविंग के दौरान चालक को अपने वाहन के सामने मौजूद लोगों और सड़क के किनारों पर मौजूद लोगों, दोनों पर ध्यान देना चाहिए।"
+  },
+  "b:31023": {
+    "en": "Focusing your attention on the instructions of the satellite navigator can represent an element of distraction while driving.",
+    "pa": "Satellite navigator di instructions te apna dhyan lagana driving de waqt distraction da sabab ban sakda aa",
+    "ur": "سیٹلائٹ نیویگیٹر (satellite navigator) کی ہدایات پر اپنی توجہ مرکوز کرنا ڈرائیونگ کے دوران توجہ بھٹکنے کا باعث بن سکتا ہے۔",
+    "hi": "सैटेलाइट नेविगेटर (satellite navigator) के निर्देशों पर अपना ध्यान केंद्रित करना ड्राइविंग के दौरान ध्यान भटकने का कारण बन सकता है।"
+  },
+  "b:31024": {
+    "en": "The driver must never overestimate their own driving skill.",
+    "pa": "Driver nu kadi vi apni driving skill nu zyada nahi samajhna chahida",
+    "ur": "ڈرائیور کو کبھی بھی اپنی ڈرائیونگ کی مہارت کو ضرورت سے زیادہ نہیں سمجھنا چاہیے۔",
+    "hi": "चालक को कभी भी अपनी ड्राइविंग स्किल को ज़रूरत से ज़्यादा नहीं समझना चाहिए।"
+  },
+  "b:31025": {
+    "en": "The traffic rules are established to guarantee greater driving safety for all road users.",
+    "pa": "Traffic de rules is layi banaye gaye ne taakay sadak de saare users layi driving di zyada safety guarantee ki ja sake",
+    "ur": "ٹریفک (traffic) کے قوانین تمام سڑک استعمال کرنے والوں کے لیے ڈرائیونگ کی زیادہ حفاظت کو یقینی بنانے کے لیے بنائے گئے ہیں۔",
+    "hi": "ट्रैफ़िक (traffic) के नियम सड़क के सभी उपयोगकर्ताओं के लिए ड्राइविंग की अधिक सुरक्षा सुनिश्चित करने के लिए बनाए गए हैं।"
+  },
+  "b:31026": {
+    "en": "Respecting the traffic rules allows limiting the risks connected to driving all vehicles, both motorized ones and those without a motor.",
+    "pa": "Traffic de rules di respect karan naal saare vehicles—chahe engine wale hon, ya engine ton baghair hon—nu chalaun naal jude khatre ghatt kar sakde ne",
+    "ur": "ٹریفک (traffic) کے قوانین پر عمل کرنے سے تمام گاڑیوں، چاہے وہ انجن والی ہوں یا بغیر انجن کے، ڈرائیونگ سے متعلق خطرات کو کم کرنے میں مدد ملتی ہے۔",
+    "hi": "ट्रैफ़िक (traffic) के नियमों का पालन करने से सभी वाहनों, चाहे वे मोटर वाले हों या बिना मोटर वाले, ड्राइविंग से जुड़े जोखिमों को कम करने में मदद मिलती है।"
+  },
+  "b:31027": {
+    "en": "Following the rules allows you to limit the obstruction to traffic.",
+    "pa": "Rules di pabandi karan naal traffic vich rukawat nu ghatt kar sakde ne",
+    "ur": "قواعد کی پابندی کرنے سے ٹریفک میں رکاوٹ کو کم کرنے میں مدد ملتی ہے۔",
+    "hi": "नियमों का पालन करने से ट्रैफ़िक में रुकावट को कम करने में मदद मिलती है।"
+  },
+  "b:31028": {
+    "en": "Using a mobile phone while driving is dangerous because it reduces attention to the road.",
+    "pa": "Gaddi chalaunde hoye mobile phone istemal karna khatra aa kyunke eh sadak vall attention ghatt janda aa",
+    "ur": "گاڑی چلاتے وقت موبائل فون کا استعمال کرنا خطرناک ہے کیونکہ اس سے سڑک پر توجہ کم ہو جاتی ہے۔",
+    "hi": "गाड़ी चलाते समय मोबाइल फोन का इस्तेमाल करना खतरनाक है क्योंकि इससे सड़क पर ध्यान कम हो जाता है।"
+  },
+  "b:31029": {
+    "en": "Using a mobile phone while driving, even with a hands-free system, can reduce attention to the road.",
+    "pa": "Gaddi chalaunde hoye mobile phone istemal karna, bhaven hands-free (viva-voce) system naal vi hove, sadak vall dhyan ghatt kar sakda aa",
+    "ur": "گاڑی چلاتے وقت موبائل فون کا استعمال کرنا، چاہے وہ ہینڈز فری (hands-free) سسٹم پر ہی کیوں نہ ہو، سڑک پر توجہ کم کر سکتا ہے۔",
+    "hi": "गाड़ी चलाते समय मोबाइल फोन का इस्तेमाल करना, चाहे वह हैंड्स-फ्री (hands-free) सिस्टम पर ही क्यों न हो, सड़क पर ध्यान कम कर सकता है।"
+  },
+  "b:31030": {
+    "en": "Distraction while driving is one of the main causes of road accidents.",
+    "pa": "Gaddi chalaunde waqt dhyan bhatakna road accidentan de vadhian kaaranan vichon ikk aa",
+    "ur": "گاڑی چلاتے وقت دھیان بٹنا سڑک کے حادثات کی بڑی وجوہات میں سے ایک ہے۔",
+    "hi": "गाड़ी चलाते समय ध्यान भटकना सड़क दुर्घटनाओं के मुख्य कारणों में से एक है।"
+  },
+  "b:31031": {
+    "en": "Attention while driving decreases when you are tired.",
+    "pa": "Jadon thakkay hoye hon, te gaddi chalaunde hoye dhyan ghatt janda aa",
+    "ur": "تھکن کی وجہ سے گاڑی چلاتے وقت توجہ کم ہو جاتی ہے۔",
+    "hi": "थकान होने पर गाड़ी चलाते समय ध्यान कम हो जाता है।"
+  },
+  "b:31032": {
+    "en": "Setting the satellite navigator while driving reduces attention to the road.",
+    "pa": "Gaddi chalaunde hoye satellite navigator set karna sadak vall dhyan ghataunda aa",
+    "ur": "گاڑی چلاتے وقت سیٹلائٹ نیویگیٹر (satellite navigator) سیٹ کرنا سڑک پر توجہ کم کر دیتا ہے۔",
+    "hi": "गाड़ी चलाते समय सैटेलाइट नेविगेटर (satellite navigator) सेट करने से सड़क पर ध्यान कम हो जाता है।"
+  },
+  "b:31033": {
+    "en": "You can \"train\" your attention when driving.",
+    "pa": "Driving de waqt attention nu \"train\" kita ja sakda aa",
+    "ur": "آپ ڈرائیونگ پر توجہ کو \"تربیت\" دے سکتے ہیں",
+    "hi": "आप ड्राइविंग के दौरान अपने ध्यान को \"ट्रेन\" (अभ्यास से बेहतर) कर सकते हैं।"
+  },
+  "b:31034": {
+    "en": "Our senses cannot catch all the stimuli present in the environment",
+    "pa": "Sadiyan senses mahol vich maujood saare stimuli nu nahi samajh sakdiyan",
+    "ur": "ہمارے حواس ارد گرد کے ماحول میں موجود تمام چیزوں کو محسوس نہیں کر سکتے",
+    "hi": "हमारी इंद्रियां आसपास के माहौल में मौजूद सभी चीजों को महसूस नहीं कर सकतीं"
+  },
+  "b:31035": {
+    "en": "Emotions influence our attention",
+    "pa": "Emotions saadi attention nu asar dindiyan ne",
+    "ur": "جذبات ہماری توجہ پر اثر انداز ہوتے ہیں",
+    "hi": "भावनाएं हमारे ध्यान पर असर डालती हैं"
+  },
+  "b:31036": {
+    "en": "Sometimes we expose ourselves to situations that are more risky than those we are able to manage",
+    "pa": "Kayi vaar asin ajehiyan situations vich fass sakde aan jo ohna ton zyada khatra waliyan ne jinna nu asin sambhaal sakde aan",
+    "ur": "کبھی کبھی ہم خود کو ایسی خطرناک صورتحال میں ڈال دیتے ہیں جنہیں سنبھالنا ہمارے بس میں نہیں ہوتا",
+    "hi": "कभी-कभी हम खुद को ऐसी जोखिम भरी स्थितियों में डाल देते हैं जिन्हें संभालना हमारे बस में नहीं होता"
+  },
+  "b:31037": {
+    "en": "The driver can look away from the road when they believe there is no imminent danger of an accident",
+    "pa": "Driver sadak ton apni nazar hata sakda aa jadon ohnu lagda aa ke accident da koi fouri khatra nahi aa",
+    "ur": "ڈرائیور سڑک سے نظر ہٹا سکتا ہے جب اسے لگے کہ حادثہ ہونے کا کوئی فوری خطرہ نہیں ہے",
+    "hi": "चालक सड़क से नज़र हटा सकता है जब उसे लगे कि दुर्घटना होने का कोई तुरंत खतरा नहीं है"
+  },
+  "b:31038": {
+    "en": "Near an intersection, a driver can stop and, while waiting for other vehicles to pass, can send a quick message with a mobile phone",
+    "pa": "Chowk de kol ikk driver ruk sakda aa te, doojiyan gaddiyan de nikalne di udeek karde hoye, mobile phone naal ikk chota jeha message bhej sakda aa",
+    "ur": "چوراہے کے قریب، ایک ڈرائیور رک سکتا ہے اور، دوسرے گاڑیوں کے گزرنے کا انتظار کرتے ہوئے، موبائل فون سے ایک تیز میسج بھیج سکتا ہے",
+    "hi": "चौराहे के पास, एक चालक रुक सकता है और, अन्य वाहनों के गुजरने का इंतज़ार करते समय, मोबाइल फोन से एक छोटा मैसेज भेज सकता है"
+  },
+  "b:31039": {
+    "en": "A driver who wants to pass first at an intersection must arrive there faster.",
+    "pa": "Driver jo chowk vich pehlan nikalna chaunda aa, usnu chowk te zyada tezi naal pahunchna chahida aa",
+    "ur": "وہ ڈرائیور جو چوراہے (incrocio) پر سب سے پہلے گزرنا چاہتا ہے، اسے وہاں زیادہ تیزی سے پہنچنا چاہیے۔",
+    "hi": "एक चालक जो चौराहे (incrocio) पर सबसे पहले निकलना चाहता है, उसे वहां ज्यादा तेजी से पहुंचना चाहिए।"
+  },
+  "b:31040": {
+    "en": "While driving, if the driver thinks there is no immediate danger, they can dial a phone number using a mobile phone without stopping.",
+    "pa": "Gaddi chalande hoye, je driver nu lagda aa ke koi fouri khatra (pericolo imminente) nahi aa, te oh gaddi rokay baghair mobile naal phone number dial kar sakda aa",
+    "ur": "گاڑی چلاتے وقت، اگر ڈرائیور کو لگے کہ کوئی فوری خطرہ نہیں ہے، تو وہ بغیر رکے موبائل فون سے فون نمبر ڈائل کر سکتا ہے۔",
+    "hi": "गाड़ी चलाते समय, अगर चालक को लगता है कि कोई तुरंत खतरा नहीं है, तो वह बिना रुके मोबाइल फोन से फोन नंबर डायल कर सकता है।"
+  },
+  "b:31041": {
+    "en": "The behaviour of other road users is irrelevant for safe driving.",
+    "pa": "Dooje road users da behavior safe driving layi koi farq nahi paunda",
+    "ur": "سڑک استعمال کرنے والے دوسرے لوگوں کا رویہ محفوظ ڈرائیونگ کے لیے غیر اہم ہے۔",
+    "hi": "सड़क इस्तेमाल करने वाले अन्य लोगों का व्यवहार सुरक्षित ड्राइविंग के लिए महत्वहीन है।"
+  },
+  "b:31042": {
+    "en": "A driver can ignore the behaviour of other road users if they do not follow the rules of the highway code.",
+    "pa": "Driver doojeyan road users de behaviour nu nazar-andaz kar sakda aa, je oh road rules di palan nahi kar rahe.",
+    "ur": "ایک ڈرائیور سڑک کے دوسرے استعمال کرنے والوں کے رویے کو نظر انداز کر سکتا ہے، اگر وہ ٹریفک قوانین کی پابندی نہیں کرتے۔",
+    "hi": "एक चालक सड़क इस्तेमाल करने वाले अन्य लोगों के व्यवहार को नजरअंदाज कर सकता है, अगर वे ट्रैफिक नियमों का पालन नहीं करते हैं।"
+  },
+  "b:31043": {
+    "en": "While driving, the perception of danger and the driver's subsequent reaction are not influenced by environmental conditions.",
+    "pa": "Gaddi chalande waqt, khatre da ehsas te us ton baad driver da reaction, mahol diyan conditions ton mutasir nahi hunda",
+    "ur": "گاڑی چلاتے وقت، خطرے کا احساس اور اس کے بعد ڈرائیور کا ردعمل ماحول کے حالات سے متاثر نہیں ہوتا ہے۔",
+    "hi": "गाड़ी चलाते समय, खतरे का अहसास और उसके बाद चालक की प्रतिक्रिया पर्यावरण की स्थितियों से प्रभावित नहीं होती है।"
+  },
+  "b:31044": {
+    "en": "A driver must always underestimate dangerous situations so as not to be overwhelmed by anxiety while driving.",
+    "pa": "Driver nu hamesha khatre waliyan situations nu underestimate karna chahida aa, taakay driving karde waqt anxiety (fikar) zyada na ho jave",
+    "ur": "ایک ڈرائیور کو ہمیشہ خطرے کی صورتحال کو کم سمجھنا چاہیے تاکہ گاڑی چلاتے وقت وہ پریشانی (anxiety) کا شکار نہ ہو۔",
+    "hi": "एक चालक को हमेशा खतरे की स्थितियों को कम आंकना चाहिए ताकि गाड़ी चलाते समय वह घबराहट (anxiety) का शिकार न हो।"
+  },
+  "b:31045": {
+    "en": "The driver must accept passengers' requests to drive faster.",
+    "pa": "Driver nu passengers di gaddi zyada speed naal chalaun di request manni chahidi aa",
+    "ur": "ڈرائیور کو مسافروں کی تیز گاڑی چلانے کی درخواست ماننی چاہیے۔",
+    "hi": "ड्राइवर को यात्रियों के तेज़ गाड़ी चलाने के अनुरोध को मानना चाहिए।"
+  },
+  "b:31046": {
+    "en": "The driver must focus mainly on the stretch of road no more than three metres in front of their vehicle.",
+    "pa": "Driver nu zyada dhyan apni gaddi de agge teen meter ton zyada na hon wali sadak de hisse te dena chahida aa",
+    "ur": "ڈرائیور کو بنیادی طور پر اپنے گاڑی کے سامنے تین میٹر سے زیادہ نہ ہونے والے سڑک کے حصے پر توجہ دینی چاہیے۔",
+    "hi": "ड्राइवर को मुख्य रूप से अपनी गाड़ी के सामने सड़क के उस हिस्से पर ध्यान देना चाहिए जो तीन मीटर से ज़्यादा न हो।"
+  },
+  "b:31047": {
+    "en": "While the vehicle is moving, the driver can set up the navigator at any time.",
+    "pa": "Jadon gaddi chal rahi hove, driver kise vi vele navigator set kar sakda aa",
+    "ur": "جب گاڑی چل رہی ہو، تو ڈرائیور کسی بھی وقت نیویگیٹر سیٹ کر سکتا ہے۔",
+    "hi": "जब गाड़ी चल रही हो, तो ड्राइवर किसी भी समय नेविगेटर सेट कर सकता है।"
+  },
+  "b:31048": {
+    "en": "The rearview mirror placed on the right side (lato destro) of the vehicle must be used only by experienced drivers.",
+    "pa": "Gaddi di sajji side (lato destro) wala rearview mirror sirf experienced driver hi istemal kar sakde ne",
+    "ur": "گاڑی کے دائیں طرف (lato destro) لگا ہوا ریئر ویو مرر صرف تجربہ کار ڈرائیوروں کو استعمال کرنا چاہیے۔",
+    "hi": "गाड़ी के दाईं तरफ (lato destro) लगा हुआ रियर व्यू मिरर केवल अनुभवी ड्राइवरों द्वारा इस्तेमाल किया जाना चाहिए।"
+  },
+  "b:31049": {
+    "en": "The rearview mirrors must be adjusted while the vehicle is moving.",
+    "pa": "Rearview mirrors nu odon adjust karna chahida aa jadon gaddi chal rahi hove",
+    "ur": "ریئر ویو مرر گاڑی چلتے ہوئے ایڈجسٹ کرنے چاہئیں۔",
+    "hi": "रियर व्यू मिरर गाड़ी चलते समय एडजस्ट किए जाने चाहिए।"
+  },
+  "b:31050": {
+    "en": "Respecting the traffic (circolazione) rules is important only if breaking them results in a high fine.",
+    "pa": "Traffic (circolazione) de rules di pabandi sirf os vele zaroori aa jadon ohna nu todan naal vadda fine (sanzione economica) dena paye",
+    "ur": "ٹریفک (circolazione) کے قوانین کا احترام کرنا صرف اس صورت میں اہم ہے اگر ان کی خلاف ورزی پر بھاری جرمانہ ہو۔",
+    "hi": "ट्रैफ़िक (circolazione) के नियमों का पालन करना केवल तभी महत्वपूर्ण है जब उन्हें तोड़ने पर भारी जुर्माना भरना पड़े।"
+  },
+  "b:31051": {
+    "en": "Following the traffic rules is important for vulnerable users, but not for motor vehicle drivers.",
+    "pa": "Traffic de rules di pabandi kamzor users layi zaroori aa, par gaddi de driveran layi nahi",
+    "ur": "ٹریفک کے قوانین پر عمل کرنا کمزور صارفین کے لیے اہم ہے، لیکن موٹر گاڑی کے ڈرائیوروں کے لیے نہیں۔",
+    "hi": "ट्रैफ़िक के नियमों का पालन करना कमज़ोर उपयोगकर्ताओं के लिए ज़रूरी है, लेकिन मोटर गाड़ी के चालकों के लिए नहीं।"
+  },
+  "b:31052": {
+    "en": "Following the traffic rules is important when traffic is very heavy, but not when traffic is flowing smoothly.",
+    "pa": "Traffic de rules di pabandi zaroori aa jadon traffic bahut zyada intense hove, par jadon traffic smoothly chal reha hove odon zaroori nahi aa",
+    "ur": "ٹریفک کے قوانین پر عمل کرنا اس وقت اہم ہے جب ٹریفک بہت زیادہ ہو، لیکن اس وقت نہیں جب ٹریفک آسانی سے چل رہی ہو۔",
+    "hi": "ट्रैफ़िक के नियमों का पालन करना तब ज़रूरी है जब ट्रैफ़िक बहुत ज़्यादा हो, लेकिन तब नहीं जब ट्रैफ़िक आसानी से चल रही हो।"
+  },
+  "b:31053": {
+    "en": "The overtaking ban may not be followed if you have been in a queue behind a slow vehicle for more than 10 minutes and you believe you can overtake without danger.",
+    "pa": "Overtake karan di pabandi (divieto di sorpasso) nu nahi mannya ja sakda je tusi 10 mint ton zyada der ton kise slow gaddi de pichhe qatar vich ho te tuhanu lage ke tusi bina kise khatre de overtake kar sakde ho",
+    "ur": "اوورٹیک کرنے کی ممانعت کو نظر انداز کیا جا سکتا ہے اگر آپ 10 منٹ سے زیادہ وقت سے ایک سست گاڑی کے پیچھے لائن میں ہوں اور آپ کو لگے کہ آپ بغیر کسی خطرے کے اوورٹیک کر سکتے ہیں۔",
+    "hi": "ओवरटेक करने की मनाही को तब नहीं माना जा सकता अगर आप 10 मिनट से ज़्यादा समय से एक धीमी गाड़ी के पीछे लाइन में हैं और आपको लगता है कि आप बिना किसी खतरे के ओवरटेक कर सकते हैं।"
+  },
+  "b:31054": {
+    "en": "Staying in the correct position on the carriageway is a secondary rule that can, if necessary, be ignored.",
+    "pa": "Carreggiata te apni sahi position da khayal rakhna ik secondary rule aa jisnu, je zaroorat paye, nazar-andaz kita ja sakda aa",
+    "ur": "کیرج وے پر صحیح پوزیشن میں رہنا ایک ثانوی قاعدہ ہے جسے ضرورت پڑنے پر نظر انداز کیا جا سکتا ہے۔",
+    "hi": "कैरिजवे पर सही स्थिति में रहना एक सेकेंडरी नियम है जिसे ज़रूरत पड़ने पर नज़रअंदाज़ किया जा सकता है।"
+  },
+  "b:31055": {
+    "en": "Paying attention while driving is important only when performing dangerous manoeuvres such as, for example, an overtaking.",
+    "pa": "Driving te dhyan dena sirf odon zaroori aa jadon khatre waliyan manovra (manovre) kitiyan ja rahiya hon, jiven ke, misal de taur te, overtake karna (sorpasso)",
+    "ur": "ڈرائیونگ کے دوران توجہ دینا صرف اس وقت اہم ہے جب خطرناک کام کیے جا رہے ہوں جیسے کہ، مثال کے طور پر، اوورٹیک کرنا۔",
+    "hi": "ड्राइविंग करते समय ध्यान देना केवल तभी ज़रूरी है जब खतरनाक काम किए जा रहे हों जैसे कि, उदाहरण के लिए, ओवरटेक करना।"
+  },
+  "b:31056": {
+    "en": "Drinking a high-alcohol liqueur allows you to improve attention about 10 minutes after drinking it.",
+    "pa": "Zyada alcohol wala liqueur peen naal, peen de takreeban 10 mint baad attention behtar ho jandi aa",
+    "ur": "زیادہ الکحل والا لیکر پینے سے پینے کے تقریباً 10 منٹ بعد توجہ بہتر ہو جاتی ہے۔",
+    "hi": "ज़्यादा अल्कोहल वाला लिकर पीने से उसे पीने के लगभग 10 मिनट बाद ध्यान बेहतर हो जाता है।"
+  },
+  "b:31057": {
+    "en": "Manually tuning the car radio does not cause loss of attention to the road, because it is a task that one is used to doing.",
+    "pa": "Car radio nu manually tune karan naal sadak vall dhyan ghatt nahi janda, kyunke eh ikk aisa kamm aa jis di aadat pai gayi aa",
+    "ur": "کار ریڈیو کو ہاتھ سے سیٹ کرنے سے سڑک پر توجہ کم نہیں ہوتی، کیونکہ یہ ایک ایسا کام ہے جس کی انسان کو عادت ہوتی ہے۔",
+    "hi": "कार रेडियो को हाथ से सेट करने से सड़क पर ध्यान नहीं भटकता, क्योंकि यह एक ऐसा काम है जिसकी आदत हो जाती है।"
+  },
+  "b:31058": {
+    "en": "If you have been slightly intoxicated, you can still drive safely.",
+    "pa": "Je thora jeha nasha (ebbrezza lieve) hoye, te vi tusi safety naal gaddi chala sakde o",
+    "ur": "اگر آپ تھوڑے سے نشے میں ہوں، تب بھی آپ حفاظت سے گاڑی چلا سکتے ہیں۔",
+    "hi": "अगर आप थोड़े से नशे में हैं, तो भी आप सुरक्षित रूप से गाड़ी चला सकते हैं।"
+  },
+  "b:31059": {
+    "en": "The amount of attention that can be paid to the road while driving is unlimited.",
+    "pa": "Gaddi chalaunde hoye sadak vall ditta jaan wala dhyan (attenzione) ki hadd ton bahar (illimitata) aa",
+    "ur": "گاڑی چلاتے وقت سڑک پر دی جانے والی توجہ کی مقدار لامحدود ہوتی ہے۔",
+    "hi": "गाड़ी चलाते समय सड़क पर दिए जाने वाले ध्यान की मात्रा असीमित होती है।"
+  },
+  "b:31060": {
+    "en": "With 0.5 grams of alcohol per litre of blood, one can concentrate better.",
+    "pa": "Khoon vich 0.5 gramm per litre alcool naal banda zyada changi tarah concentrate kar sakda aa",
+    "ur": "خون میں 0.5 گرام فی لیٹر الکحل کے ساتھ، انسان بہتر طریقے سے توجہ مرکوز کر سکتا ہے۔",
+    "hi": "खून में 0.5 ग्राम प्रति लीटर अल्कोहल होने पर, इंसान बेहतर तरीके से ध्यान लगा सकता है।"
+  },
+  "b:31061": {
+    "en": "Our senses are able to catch all the stimuli present in the environment.",
+    "pa": "Sadiyan senses mahol vich maujood saare stimuli nu pakar sakdiyan ne",
+    "ur": "ہمارے حواس (senses) ماحول میں موجود تمام چیزوں کو محسوس کرنے کے قابل ہوتے ہیں۔",
+    "hi": "हमारी इंद्रियां (senses) पर्यावरण में मौजूद सभी चीजों को महसूस करने में सक्षम होती हैं।"
+  },
+  "b:31062": {
+    "en": "Our senses are able to perceive stimuli of any intensity.",
+    "pa": "Sadiyan senses kise vi intensity de stimuli nu mehsoos karan de qabil ne",
+    "ur": "ہمارے حواس (senses) کسی بھی شدت کی چیزوں کو محسوس کرنے کے قابل ہوتے ہیں۔",
+    "hi": "हमारी इंद्रियां (senses) किसी भी तीव्रता वाली चीजों को महसूस करने में सक्षम होती हैं।"
+  },
+  "b:31063": {
+    "en": "In heavy traffic, stress can help the driver stay alert",
+    "pa": "Heavy traffic di halat vich, stress driver nu alert rehn vich madad kar sakda aa",
+    "ur": "زیادہ ٹریفک میں، اسٹریس (stress) ڈرائیور کو ہوشیار رہنے میں مدد دے سکتا ہے",
+    "hi": "भारी ट्रैफिक में, तनाव (stress) ड्राइवर को सतर्क रहने में मदद कर सकता है"
+  },
+  "b:31064": {
+    "en": "Hearing is not an important sense when driving",
+    "pa": "Gaddi chalaunde vele sun-na koi zaroori sense nahi aa",
+    "ur": "ڈرائیونگ کرتے وقت سننے کی حس اہم نہیں ہے",
+    "hi": "गाड़ी चलाते समय सुनने की शक्ति महत्वपूर्ण नहीं है"
+  }
+}
