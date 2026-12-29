@@ -51,9 +51,21 @@ Other one-off jobs run the same way, e.g. lessons:
 `docker compose run --rm -T api node --import tsx src/import/lessons.ts`, or making an admin:
 `docker compose run --rm -T api node --import tsx src/scripts/make-admin.ts <email>`.
 
+## Question translations
+
+English, Punjabi, Urdu and Hindi for all 16,150 B, C and CQC questions went live on 2026-12-29 from
+`apps/api/content/questions/` (importer: `src/import/translations.ts`, about 5 minutes). It only
+fills what is missing, so corrections made in the dashboard are kept; `--force` overwrites them.
+Pashto is held back until a Pashto speaker has checked it: remove `ps` from the files you upload
+(the 15 hand-written questions in `official-b-01` have it). Once the importer is in the API image:
+`docker compose run --rm -T api node --import tsx src/import/translations.ts`.
+
+To undo the first import: empty `question_translations` and set `questions.explanation_it` to null
+(both were empty before), or restore `backups/before-translations-2026-12-29/`.
+
 ## Lesson videos
 
-The instructor's lesson videos (Urdu, Patente B) live in `deploy/storage/videos/<licence>/chapter-NN/`
+The instructor's lesson videos (Urdu, Patente B and C) live in `deploy/storage/videos/<licence>/chapter-NN/`
 (`NN` = the chapter's position in that licence's syllabus), which the API container sees as
 `storage/videos`. After adding, renaming or removing files, register them:
 
@@ -78,7 +90,7 @@ plenty; it saves learners mobile data). Per file, in a throwaway ffmpeg containe
   instead of `-c:v copy`.
 
 Keep the file name, check the length matches, then run the import above. The untouched originals
-of the first 158 files are in `/opt/hhpatente-video-originals/` (outside the deploy folder, so
+are in `/opt/hhpatente-video-originals/videos/` (outside the deploy folder, so
 deploys never delete them).
 
 ## Backups

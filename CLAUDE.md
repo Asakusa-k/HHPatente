@@ -103,7 +103,7 @@ Add a dependency to one package: `pnpm --filter @hhpatente/web add <pkg>`. For t
   Ministry sets its exam start date; to switch, flip `active` on `b`/`ab2024` in `sources.ts` and
   re-run. Its figures are recovered from the current B list by wording (`figures.ts`); figures
   without a confident match are listed in `storage/official/ab2024-unmatched-figures.json`.
-  `AB_2024_CHAPTERS` in `sources.ts` also records how many exam questions each chapter contributes. Only Italian is imported; translations into en/pa/ur/hi are our own work. The import removes the dev sample chapter.
+  `AB_2024_CHAPTERS` in `sources.ts` also records how many exam questions each chapter contributes. Only Italian is imported; translations into en/pa/ur/hi are our own work. They are in `apps/api/content/questions/` (B, C, CQC; loaded with `pnpm content:translations` in `apps/api`, see `docs/deploy.md`); Pashto waits for a native check. The import removes the dev sample chapter.
 - Never copy content, media, translations or artwork from other apps (e.g. the PBK reference app);
   only the Ministry's official lists and our own material go into the database.
 
@@ -125,6 +125,9 @@ Each upload replaces all files on the site.
 
 ## Paid access and lessons
 
+- **Online payments are hidden since 2026-12-29** (`ONLINE_PAYMENTS` in `packages/shared/src/access.ts`):
+  an admin gives access on the Users page, and locked screens say "ask the admin". Don't show prices
+  or buy buttons while it is off. The setup below is kept for later.
 - Study content is paid **per licence, 30 days per purchase**, through RevenueCat (web, App
   Store, Google Play); see `docs/payments.md`. Our API keeps access in `licence_access` (from the
   RevenueCat webhook or an admin) and locks content with `requireLicence` (402 `locked`). The
@@ -133,7 +136,7 @@ Each upload replaces all files on the site.
   Markdown subset parsed by `parseLesson` in `@hhpatente/shared`, plus an optional video URL).
   Admins edit them in the dashboard (Translations → Lesson). Lesson drafts need review by the
   instructor before learners rely on them.
-- Lesson videos (the instructor's own, Urdu for Patente B) are files in `VIDEO_DIR`
+- Lesson videos (the instructor's own, Urdu, for Patente B and C) are files in `VIDEO_DIR`
   (`<licence>/chapter-NN/*.mp4`), registered in `chapter_videos` by `pnpm content:videos`
   (order, pages and titles parsed from the file names in `src/import/video-files.ts`). The lesson
   response carries them with signed links that expire (`src/lib/video-links.ts`); `GET
