@@ -26,7 +26,11 @@ export function parseVideoFileName(fileName: string): VideoFileInfo {
     .replace(/\.mp4$/i, "")
     // Copy markers such as "(1)" added by downloads.
     .replace(/\s*\(\d\)\s*$/, "")
-    .replace(/_/g, " ");
+    .replace(/_/g, " ")
+    // "12to16" and "35to 46" are ranges.
+    .replace(/(\d)\s*to\s*(\d)/gi, "$1-$2")
+    // "page 109 & chapter 4 (110,111)": one video running into the next chapter.
+    .replace(/(\d)\s*\)?\s*&\s*ch(?:apter)?\s*#?\s*\d+\s*(?:page\s*)?\(?\s*(\d)/gi, "$1,$2");
 
   const match = PAGE_KEYWORD.exec(name) ?? PAGE_PARENS.exec(name);
   const digits = match?.[1] ?? "";

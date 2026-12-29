@@ -39,6 +39,18 @@ describe("parseVideoFileName", () => {
       "Patente B In Urdu HindiII Ch 20 page 818 IIPerdita di punti sulla patente  IILearn with Ayesha.mp4",
       { pages: "818", firstPage: 818, title: "Perdita di punti sulla patente" },
     ],
+    [
+      "Patente C_CE In Urdu HindiI Chapter 1 page (12to16) II Learn with Ayesha.mp4",
+      { pages: "12–16", firstPage: 12, title: null },
+    ],
+    [
+      "Patente C_CE In Urdu HindiI Chapter 2 page (35to 46)II Learn with Ayesha.mp4",
+      { pages: "35–46", firstPage: 35, title: null },
+    ],
+    [
+      "Patente C_CE In Urdu HindiI Chapter 3 page 109 & chapter 4 (110,111) II Learn with Ayesha.mp4",
+      { pages: "109–111", firstPage: 109, title: null },
+    ],
     ["No pages at all.mp4", { pages: null, firstPage: null, title: null }],
   ])("%s", (name, expected) => {
     expect(parseVideoFileName(name)).toEqual(expected);
