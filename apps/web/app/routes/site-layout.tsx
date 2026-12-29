@@ -39,7 +39,7 @@ export default function SiteLayout() {
         </NavLink>
       ))}
       <NavLink to={href("/prices")} className={link}>
-        {w.nav.prices}
+        {w.nav.access}
       </NavLink>
       <NavLink to={href("/italian-a2")} className={link}>
         {w.nav.italianA2}

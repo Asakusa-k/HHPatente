@@ -6,6 +6,7 @@ import { BuyButton } from "~/components/licence-pass";
 import { RecentExams } from "~/components/recent-exams";
 import { useHasAccess, useProgress } from "~/lib/api";
 import { useAuth } from "~/lib/auth";
+import { accessPageName, paymentsEnabled } from "~/lib/billing";
 import { useI18n } from "~/lib/i18n";
 import { TILE_ICONS } from "~/lib/icons";
 import { LICENCE_ICON } from "~/lib/licence-icons";
@@ -43,7 +44,7 @@ export default function Home() {
   const { user } = useAuth();
   const p = useProgress().data;
   const { hasAccess, until } = useHasAccess();
-  const label = (tile: Section) => (tile === "prices" ? t.prices : t.tiles[tile]);
+  const label = (tile: Section) => (tile === "prices" ? accessPageName(t) : t.tiles[tile]);
   const LicenceIcon = LICENCE_ICON[licence];
 
   return (
@@ -90,16 +91,22 @@ export default function Home() {
         ) : (
           <>
             <p className="text-lg font-bold text-navy">
-              {format(t.lockedTitle, { licence: t.licences[licence] })}
+              {format(paymentsEnabled ? t.lockedTitle : t.notOpenYet, {
+                licence: t.licences[licence],
+              })}
             </p>
-            <p className="mt-1 text-sm text-slate-600">{t.noSubscription}</p>
-            <BuyButton licence={licence} className="mt-auto pt-5" />
-            <Link
-              to="/prices"
-              className="mt-3 text-center text-sm font-semibold text-navy-light hover:text-navy"
-            >
-              {t.prices}
-            </Link>
+            {paymentsEnabled ? (
+              <p className="mt-1 text-sm text-slate-600">{t.noSubscription}</p>
+            ) : null}
+            <BuyButton licence={licence} className="mt-5" />
+            {paymentsEnabled ? (
+              <Link
+                to="/prices"
+                className="mt-3 text-center text-sm font-semibold text-navy-light hover:text-navy"
+              >
+                {t.prices}
+              </Link>
+            ) : null}
           </>
         )}
       </section>

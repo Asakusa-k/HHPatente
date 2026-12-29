@@ -1,4 +1,10 @@
-import { ACCESS_PRODUCT_IDS, type Access, type LicenceCategory } from "@hhpatente/shared";
+import {
+  ACCESS_PRODUCT_IDS,
+  type Access,
+  type LicenceCategory,
+  type Messages,
+  ONLINE_PAYMENTS,
+} from "@hhpatente/shared";
 import type { Package, Purchases } from "@revenuecat/purchases-js";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
@@ -9,10 +15,15 @@ import { useAuth } from "./auth";
  * Web payments through RevenueCat Web Billing. RevenueCat's app user id is our user id, so a
  * purchase here unlocks the mobile apps too (and the other way round). Our API learns about
  * purchases from RevenueCat's webhook; this page then waits for /v1/me/access to show them.
+ *
+ * Off while ONLINE_PAYMENTS is false: learners ask the admin for access instead.
  */
 const API_KEY = import.meta.env.VITE_REVENUECAT_WEB_API_KEY as string | undefined;
 
-export const paymentsEnabled = Boolean(API_KEY);
+export const paymentsEnabled = ONLINE_PAYMENTS && Boolean(API_KEY);
+
+/** Name of the /prices page: without online payments it only shows which licences are open. */
+export const accessPageName = (t: Messages) => (paymentsEnabled ? t.prices : t.access);
 
 /** The RevenueCat SDK is large (~1 MB), so it is only downloaded when a payment screen needs it. */
 const loadSdk = () => import("@revenuecat/purchases-js");

@@ -15,6 +15,7 @@ import { Navigate, NavLink, Outlet, useLocation } from "react-router";
 import { Dropdown } from "~/components/dropdown";
 import { StateView } from "~/components/state-view";
 import { authClient, useAuth } from "~/lib/auth";
+import { accessPageName } from "~/lib/billing";
 import { useI18n } from "~/lib/i18n";
 import { TILE_ICONS } from "~/lib/icons";
 import { usePrefs } from "~/lib/prefs";
@@ -153,7 +154,7 @@ function NavItems() {
   const { isAdmin } = useAuth();
   const { t } = useI18n();
   const label = (tile: TileKey | "home" | "prices") =>
-    tile === "home" ? t.home : tile === "prices" ? t.prices : t.tiles[tile];
+    tile === "home" ? t.home : tile === "prices" ? accessPageName(t) : t.tiles[tile];
   const navLink = ({ isActive }: { isActive: boolean }) =>
     `flex items-center gap-3 rounded-xl px-4 py-2.5 transition ${isActive ? "bg-white/15 text-white" : "text-white/75 hover:bg-white/10"}`;
 

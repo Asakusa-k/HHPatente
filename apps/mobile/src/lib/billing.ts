@@ -1,4 +1,9 @@
-import { type Access, type LicenceCategory, licenceFromProductId } from "@hhpatente/shared";
+import {
+  type Access,
+  type LicenceCategory,
+  licenceFromProductId,
+  ONLINE_PAYMENTS,
+} from "@hhpatente/shared";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { Platform } from "react-native";
@@ -13,13 +18,15 @@ import { useAuth } from "./auth";
  *
  * Real purchases need a development or store build: in Expo Go the SDK runs in RevenueCat's
  * preview mode (screens work, purchases don't).
+ *
+ * Off while ONLINE_PAYMENTS is false: learners ask the admin for access instead.
  */
 const API_KEY = Platform.select({
   ios: process.env.EXPO_PUBLIC_REVENUECAT_IOS_KEY,
   android: process.env.EXPO_PUBLIC_REVENUECAT_ANDROID_KEY,
 });
 
-export const paymentsEnabled = Boolean(API_KEY);
+export const paymentsEnabled = ONLINE_PAYMENTS && Boolean(API_KEY);
 
 let configuredFor: string | null = null;
 

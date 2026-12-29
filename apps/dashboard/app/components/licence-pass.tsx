@@ -1,14 +1,47 @@
 import { EXAM_RULES, formatAccessPrice, type LicenceCategory } from "@hhpatente/shared";
-import { Check, LockOpen, Plus, ShieldCheck } from "lucide-react";
-import { useHasAccess } from "~/lib/api";
+import { Check, LockOpen, Plus, RefreshCw, ShieldCheck } from "lucide-react";
+import { useAccess, useHasAccess } from "~/lib/api";
+import { useAuth } from "~/lib/auth";
 import { paymentsEnabled, useBuyLicence, useLicencePackage } from "~/lib/billing";
 import { useI18n } from "~/lib/i18n";
 import { LICENCE_ICON } from "~/lib/licence-icons";
 import { usePrefs } from "~/lib/prefs";
 
 /**
+ * How to get access while there are no online payments: ask the admin, who needs the email of
+ * the learner's account. "Check again" shows access the admin has just given.
+ */
+export function AskAdmin({ className = "" }: { className?: string }) {
+  const { t } = useI18n();
+  const { user } = useAuth();
+  const access = useAccess();
+  return (
+    <div className={`rounded-2xl bg-slate-100 p-5 text-navy ${className}`}>
+      <p className="text-lg font-bold">{t.askAdmin}</p>
+      <p className="mt-1 text-sm text-slate-600">{t.askAdminText}</p>
+      <p className="mt-3 rounded-xl bg-white px-3 py-2.5 text-center font-semibold break-all select-all">
+        <bdi dir="ltr">{user?.email}</bdi>
+      </p>
+      <button
+        type="button"
+        disabled={access.isFetching}
+        onClick={() => access.refetch()}
+        className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-navy py-3 font-bold text-white transition hover:bg-navy-light disabled:opacity-60"
+      >
+        <RefreshCw
+          className={`size-4 ${access.isFetching ? "motion-safe:animate-spin" : ""}`}
+          aria-hidden="true"
+        />
+        {t.checkAgain}
+      </button>
+    </div>
+  );
+}
+
+/**
  * Buy button for one licence pass. The price comes from RevenueCat (falls back to our list price
- * while it loads); learners who already have access see "add 30 days" instead.
+ * while it loads); learners who already have access see "add 30 days" instead. Without online
+ * payments it tells them to ask the admin.
  */
 export function BuyButton({
   licence,
@@ -19,7 +52,7 @@ export function BuyButton({
 }) {
   const { t, format } = useI18n();
   const { locale } = usePrefs();
-  const { hasAccess } = useHasAccess(licence);
+  const { hasAccess, until } = useHasAccess(licence);
   const pkg = useLicencePackage(licence);
   const { buy, state } = useBuyLicence(licence);
   const busy = state === "paying" || state === "confirming";
@@ -27,13 +60,10 @@ export function BuyButton({
     pkg.data?.webBillingProduct.currentPrice.formattedPrice ?? formatAccessPrice(locale);
 
   if (!paymentsEnabled) {
-    return (
-      <p
-        className={`rounded-xl bg-slate-100 py-3 text-center font-semibold text-slate-500 ${className}`}
-      >
-        {t.paymentsSoon}
-      </p>
-    );
+    if (!hasAccess) return <AskAdmin className={className} />;
+    return until ? (
+      <p className={`text-sm text-slate-500 ${className}`}>{t.askAdminExtend}</p>
+    ) : null;
   }
   return (
     <div className={className}>
@@ -62,7 +92,7 @@ export function BuyButton({
   );
 }
 
-/** The list of what a pass includes, with the "no subscription" and payment notes. */
+/** The list of what access includes, with the payment notes when learners pay online. */
 export function PassIncludes() {
   const { t } = useI18n();
   return (
@@ -78,16 +108,20 @@ export function PassIncludes() {
           </li>
         ))}
       </ul>
-      <p className="mt-4 text-sm text-slate-500">{t.noSubscription}</p>
-      <p className="mt-1 flex items-center gap-1.5 text-sm text-slate-500">
-        <ShieldCheck className="size-4" aria-hidden="true" />
-        {t.securePayment}
-      </p>
+      {paymentsEnabled ? (
+        <>
+          <p className="mt-4 text-sm text-slate-500">{t.noSubscription}</p>
+          <p className="mt-1 flex items-center gap-1.5 text-sm text-slate-500">
+            <ShieldCheck className="size-4" aria-hidden="true" />
+            {t.securePayment}
+          </p>
+        </>
+      ) : null}
     </div>
   );
 }
 
-/** A licence pass card: icon, name, price, exam facts, access status and the buy button. */
+/** A licence card: icon, name, exam facts and access status, plus price and buy button if sold online. */
 export function PassCard({ licence, highlight }: { licence: LicenceCategory; highlight: boolean }) {
   const { t, format } = useI18n();
   const { locale } = usePrefs();
@@ -113,12 +147,14 @@ export function PassCard({ licence, highlight }: { licence: LicenceCategory; hig
         ) : null}
       </div>
       <h2 className="mt-4 text-lg font-bold text-navy">{t.licences[licence]}</h2>
-      <p className="mt-3">
-        <span className="text-3xl font-extrabold text-navy" dir="ltr">
-          {price}
-        </span>
-        <span className="ms-1 text-sm text-slate-500">{t.for30Days}</span>
-      </p>
+      {paymentsEnabled ? (
+        <p className="mt-3">
+          <span className="text-3xl font-extrabold text-navy" dir="ltr">
+            {price}
+          </span>
+          <span className="ms-1 text-sm text-slate-500">{t.for30Days}</span>
+        </p>
+      ) : null}
       <p className="mt-2 text-sm text-slate-500">
         {format(t.examIntro, {
           questions: rules.questionCount,
@@ -131,7 +167,11 @@ export function PassCard({ licence, highlight }: { licence: LicenceCategory; hig
           {format(t.accessUntil, { date: new Date(until).toLocaleDateString(locale) })}
         </p>
       ) : null}
-      <BuyButton licence={licence} className="mt-auto pt-5" />
+      {paymentsEnabled ? (
+        <BuyButton licence={licence} className="mt-auto pt-5" />
+      ) : hasAccess === false ? (
+        <p className="mt-auto pt-5 text-sm font-semibold text-slate-500">{t.askAdmin}</p>
+      ) : null}
     </div>
   );
 }

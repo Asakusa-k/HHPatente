@@ -1,5 +1,15 @@
 # Payments: unlocking a licence
 
+> **Online payments are hidden (client's decision, 2026-12-29).** Learners can't buy: an admin opens
+> a licence by hand on the dashboard's **Users** page, and the locked screens in the dashboard and
+> the app say "Ask the admin for access" with the learner's account email and a "Check again"
+> button. The website's `/prices` page explains how to ask and shows no price.
+>
+> The switch is `ONLINE_PAYMENTS` in `packages/shared/src/access.ts`. To bring buying back: set it
+> to `true`, pass `VITE_REVENUECAT_WEB_API_KEY` in `deploy/deploy-dashboard.sh` (and the app keys
+> for app builds), and put prices back on the website (its old text is in git, before this
+> change). The RevenueCat webhook in the API still works. Everything below describes that setup.
+
 Everything a learner studies (theory, chapter practice, mock exams, mistakes, road signs) is
 locked per licence. One payment unlocks one licence for **30 days** on the web dashboard and in
 the apps alike. Buying again while access is running adds 30 days on top. The public website stays
@@ -20,7 +30,7 @@ Android app (Google Play)                  ─┘                              �
 - Our API is the source of truth for access. It grants access when RevenueCat reports a purchase
   and takes it away on a refund. `requireLicence` (API middleware) answers **402
   `{ error: "locked", licence }`** for locked content. Admins can open everything.
-- Admins can give or remove access by hand on the dashboard's **Users** page (support, testing).
+- Admins can give access (any number of days) or end it by hand on the dashboard's **Users** page.
 
 ## Products
 
@@ -63,9 +73,9 @@ don't matter.
   €0.99), attached to the `hh_access` packages (AM and D have no web product: not offered).
 - **Webhook "H&H API"** → `https://api.hhpatente.com/v1/webhooks/revenuecat`; its Authorization
   value lives only in the server's `deploy/api.env` (test event answered 200).
-- The dashboard is built with the Web Billing **sandbox** key (`deploy/deploy-dashboard.sh`):
-  checkout takes Stripe test cards. To take real money: activate the live Stripe account, then
-  swap in RevenueCat's production Web Billing key there and redeploy.
+- Until 2026-12-29 the dashboard was built with the Web Billing **sandbox** key (Stripe test
+  cards). To take real money: activate the live Stripe account and build with RevenueCat's
+  production Web Billing key.
 - Not yet: App Store and Play Store apps.
 
 ## Setup checklist (accounts are yours to create)
@@ -81,7 +91,7 @@ don't matter.
 5. **Keys** (public SDK keys, safe in the client):
    - Dashboard: `VITE_REVENUECAT_WEB_API_KEY` (Web Billing key).
    - App: `EXPO_PUBLIC_REVENUECAT_IOS_KEY`, `EXPO_PUBLIC_REVENUECAT_ANDROID_KEY`.
-     Until a key is set, the locked screens say "payments open soon".
+     Without a key, or with `ONLINE_PAYMENTS` off, the locked screens say "ask the admin".
 6. **App builds:** real in-app purchases need a development or store build (EAS). In Expo Go the
    RevenueCat SDK runs in preview mode: screens work, purchases don't.
 

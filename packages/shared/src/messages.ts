@@ -65,10 +65,21 @@ export interface Messages {
   lockedText: string;
   unlockFor: string;
   unlock: string;
-  paymentsSoon: string;
   purchaseFailed: string;
   confirmingPurchase: string;
   accessUntil: string;
+  /**
+   * Shown instead of the payment texts while ONLINE_PAYMENTS is off. In Urdu and Pashto, start a
+   * text that would begin with Latin letters with \u200f, or phones lay it out left to right.
+   */
+  access: string;
+  accessSubtitle: string;
+  notOpenYet: string;
+  accessText: string;
+  askAdmin: string;
+  askAdminText: string;
+  askAdminExtend: string;
+  checkAgain: string;
   lessonNotReady: string;
   lessonInItalian: string;
   practiseChapter: string;
@@ -204,10 +215,19 @@ const it: Messages = {
     "Un solo pagamento apre tutto per {licence} per 30 giorni: teoria, esercizi per capitolo, simulazioni d'esame, errori e segnali. Vale sul web e nell'app.",
   unlockFor: "Sblocca a {price}",
   unlock: "Sblocca per 30 giorni",
-  paymentsSoon: "I pagamenti saranno attivi a breve.",
   purchaseFailed: "Il pagamento non è andato a buon fine. Riprova.",
   confirmingPurchase: "Pagamento ricevuto. Sblocco in corso…",
   accessUntil: "Sbloccata fino al {date}",
+  access: "Accesso",
+  accessSubtitle: "Le patenti aperte per il tuo account.",
+  notOpenYet: "{licence}: non ancora attiva",
+  accessText:
+    "Con l'accesso a {licence} puoi aprire tutto: teoria, esercizi per capitolo, simulazioni d'esame, errori e segnali. Vale sul web e nell'app.",
+  askAdmin: "Chiedi l'accesso all'amministratore",
+  askAdminText:
+    "L'amministratore di H&H Patente lo attiva per il tuo account. Comunica questa email:",
+  askAdminExtend: "Ti servono altri giorni? Chiedi all'amministratore di H&H Patente.",
+  checkAgain: "Controlla di nuovo",
   lessonNotReady: "Questa lezione è in preparazione. Puoi già esercitarti con le domande.",
   lessonInItalian: "Lezione in italiano.",
   practiseChapter: "Esercitati su questo capitolo",
@@ -349,10 +369,18 @@ const en: Messages = {
     "One payment opens everything for {licence} for 30 days: theory, chapter practice, mock exams, your mistakes and road signs. Works on the web and in the app.",
   unlockFor: "Unlock for {price}",
   unlock: "Unlock for 30 days",
-  paymentsSoon: "Payments open soon.",
   purchaseFailed: "The payment didn't go through. Please try again.",
   confirmingPurchase: "Payment received. Unlocking…",
   accessUntil: "Unlocked until {date}",
+  access: "Access",
+  accessSubtitle: "The licences that are open for your account.",
+  notOpenYet: "{licence} is not open yet",
+  accessText:
+    "With access to {licence} you can open everything: theory, chapter practice, mock exams, your mistakes and road signs. Works on the web and in the app.",
+  askAdmin: "Ask the admin for access",
+  askAdminText: "The H&H Patente admin opens it for your account. Give them this email:",
+  askAdminExtend: "Need more days? Ask the H&H Patente admin.",
+  checkAgain: "Check again",
   lessonNotReady: "This lesson is being written. You can already practise the questions.",
   lessonInItalian: "Not translated into your language yet. Here is the Italian lesson.",
   practiseChapter: "Practise this chapter",
@@ -494,10 +522,18 @@ const pa: Messages = {
     "Ikk payment naal {licence} layi sab kujh 30 dinan layi khul janda aa: theory, chapter di practice, mock imtihan, tuhadiyan ghaltiyan te sadak de nishan. Web te app dohan te chalda aa.",
   unlockFor: "{price} vich kholo",
   unlock: "30 dinan layi kholo",
-  paymentsSoon: "Payment jaldi shuru hovegi.",
   purchaseFailed: "Payment nahi hoyi. Pher koshish karo.",
   confirmingPurchase: "Payment mil gayi. Khol rahe aan…",
   accessUntil: "{date} tak khulla",
+  access: "Access",
+  accessSubtitle: "Tuhade account layi khulle licence.",
+  notOpenYet: "{licence} haje nahi khulla",
+  accessText:
+    "{licence} di access naal sab kujh khul janda aa: theory, chapter di practice, mock imtihan, tuhadiyan ghaltiyan te sadak de nishan. Web te app dohan te chalda aa.",
+  askAdmin: "Access layi admin nu kaho",
+  askAdminText: "H&H Patente da admin tuhade account layi khol dega. Ohnu eh email dasso:",
+  askAdminExtend: "Hor din chahide ne? H&H Patente de admin nu kaho.",
+  checkAgain: "Dobara check karo",
   lessonNotReady: "Eh sabaq likheya ja reha aa. Tusi sawalan di practice hune kar sakde o.",
   lessonInItalian: "Haje tuhadi boli vich tarjuma nahi hoya. Eh Italian sabaq aa.",
   practiseChapter: "Is chapter di practice karo",
@@ -640,10 +676,18 @@ const ur: Messages = {
     "ایک ادائیگی سے {licence} کے لیے سب کچھ 30 دن کے لیے کھل جاتا ہے: تھیوری، باب وار مشق، مشقی امتحانات، آپ کی غلطیاں اور سڑک کے نشانات۔ ویب اور ایپ دونوں پر چلتا ہے۔",
   unlockFor: "{price} میں اَن لاک کریں",
   unlock: "30 دن کے لیے اَن لاک کریں",
-  paymentsSoon: "ادائیگی جلد شروع ہوگی۔",
   purchaseFailed: "ادائیگی نہیں ہو سکی۔ دوبارہ کوشش کریں۔",
   confirmingPurchase: "ادائیگی موصول ہو گئی۔ اَن لاک ہو رہا ہے…",
   accessUntil: "{date} تک اَن لاک",
+  access: "رسائی",
+  accessSubtitle: "آپ کے اکاؤنٹ کے لیے کھلے لائسنس۔",
+  notOpenYet: "\u200f{licence} ابھی نہیں کھلا",
+  accessText:
+    "رسائی ملنے پر {licence} کے لیے سب کچھ کھل جاتا ہے: تھیوری، باب وار مشق، مشقی امتحانات، آپ کی غلطیاں اور سڑک کے نشانات۔ ویب اور ایپ دونوں پر چلتا ہے۔",
+  askAdmin: "رسائی کے لیے ایڈمن سے کہیں",
+  askAdminText: "آپ کے اکاؤنٹ کے لیے اسے H&H Patente کا ایڈمن کھولے گا۔ انہیں یہ ای میل بتائیں:",
+  askAdminExtend: "مزید دن چاہییں؟ H&H Patente کے ایڈمن سے کہیں۔",
+  checkAgain: "دوبارہ چیک کریں",
   lessonNotReady: "یہ سبق لکھا جا رہا ہے۔ آپ سوالات کی مشق ابھی سے کر سکتے ہیں۔",
   lessonInItalian: "ابھی آپ کی زبان میں ترجمہ نہیں ہوا۔ یہ اطالوی سبق ہے۔",
   practiseChapter: "اس باب کی مشق کریں",
@@ -785,10 +829,18 @@ const hi: Messages = {
     "एक भुगतान से {licence} के लिए सब कुछ 30 दिनों के लिए खुल जाता है: थ्योरी, अध्याय अभ्यास, अभ्यास परीक्षाएँ, आपकी गलतियाँ और सड़क संकेत। वेब और ऐप दोनों पर चलता है।",
   unlockFor: "{price} में अनलॉक करें",
   unlock: "30 दिनों के लिए अनलॉक करें",
-  paymentsSoon: "भुगतान जल्द शुरू होंगे।",
   purchaseFailed: "भुगतान नहीं हुआ। फिर से कोशिश करें।",
   confirmingPurchase: "भुगतान मिल गया। अनलॉक हो रहा है…",
   accessUntil: "{date} तक अनलॉक",
+  access: "एक्सेस",
+  accessSubtitle: "आपके अकाउंट के लिए खुले लाइसेंस।",
+  notOpenYet: "{licence} अभी नहीं खुला है",
+  accessText:
+    "{licence} का एक्सेस मिलने पर सब कुछ खुल जाता है: थ्योरी, अध्याय अभ्यास, अभ्यास परीक्षाएँ, आपकी गलतियाँ और सड़क संकेत। वेब और ऐप दोनों पर चलता है।",
+  askAdmin: "एक्सेस के लिए एडमिन से कहें",
+  askAdminText: "H&H Patente के एडमिन इसे आपके अकाउंट के लिए खोल देंगे। उन्हें यह ईमेल बताएँ:",
+  askAdminExtend: "और दिन चाहिए? H&H Patente के एडमिन से कहें।",
+  checkAgain: "फिर से जाँचें",
   lessonNotReady: "यह पाठ लिखा जा रहा है। आप प्रश्नों का अभ्यास अभी से कर सकते हैं।",
   lessonInItalian: "अभी आपकी भाषा में अनुवाद नहीं हुआ है। यह इतालवी पाठ है।",
   practiseChapter: "इस अध्याय का अभ्यास करें",
@@ -930,10 +982,18 @@ const ps: Messages = {
     "یوه تادیه د {licence} لپاره هر څه 30 ورځو لپاره پرانیزي: تیوري، د فصلونو تمرین، د تمرین ازموینې، ستاسو تېروتنې او د سړک نښې. په ویب او اپ دواړو کې کار کوي.",
   unlockFor: "په {price} خلاص کړئ",
   unlock: "د 30 ورځو لپاره خلاص کړئ",
-  paymentsSoon: "تادیه به ژر پیل شي.",
   purchaseFailed: "تادیه ونه شوه. بیا هڅه وکړئ.",
   confirmingPurchase: "تادیه ترلاسه شوه. خلاصېږي…",
   accessUntil: "تر {date} پورې خلاص",
+  access: "لاسرسی",
+  accessSubtitle: "ستاسو د حساب لپاره خلاص جوازونه.",
+  notOpenYet: "\u200f{licence} لا نه دی خلاص",
+  accessText:
+    "د {licence} په لاسرسي سره هر څه خلاصېږي: تیوري، د فصلونو تمرین، د تمرین ازموینې، ستاسو تېروتنې او د سړک نښې. په ویب او اپ دواړو کې کار کوي.",
+  askAdmin: "د لاسرسي لپاره اډمین ته ووایاست",
+  askAdminText: "د H&H Patente اډمین به یې ستاسو د حساب لپاره خلاص کړي. دا برېښنالیک ورته ووایاست:",
+  askAdminExtend: "نورې ورځې غواړئ؟ د H&H Patente اډمین ته ووایاست.",
+  checkAgain: "بیا یې وګورئ",
   lessonNotReady: "دا لوست لیکل کېږي. تاسو لا دمخه د پوښتنو تمرین کولی شئ.",
   lessonInItalian: "لا ستاسو په ژبه نه دی ژباړل شوی. دا ایټالوي لوست دی.",
   practiseChapter: "د دې فصل تمرین وکړئ",

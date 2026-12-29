@@ -11,7 +11,7 @@ export interface WebMessages {
   nav: {
     home: string;
     italianA2: string;
-    prices: string;
+    access: string;
     books: string;
     app: string;
     contact: string;
@@ -48,7 +48,8 @@ export interface WebMessages {
     openWeb: string;
   };
   books: { title: string; text: string };
-  prices: {
+  /** The /prices page: an admin opens access by hand, so it explains how to ask. */
+  access: {
     title: string;
     subtitle: string;
     popular: string;
@@ -58,6 +59,7 @@ export interface WebMessages {
     faq: { q: string; a: string }[];
     cta: string;
     ctaTitle: string;
+    ctaText: string;
   };
   italianA2: {
     title: string;
@@ -87,7 +89,7 @@ const en: WebMessages = {
   nav: {
     home: "Home",
     italianA2: "Italian A2",
-    prices: "Prices",
+    access: "Get access",
     books: "Books",
     app: "App",
     contact: "Contact",
@@ -225,16 +227,15 @@ const en: WebMessages = {
   },
   notFound: "Page not found.",
   comingSoon: "Coming soon",
-  prices: {
-    title: "Simple prices, no subscription",
-    subtitle:
-      "Choose your licence and unlock everything for 30 days. Pay once by card; nothing renews by itself.",
+  access: {
+    title: "How to get access",
+    subtitle: "Create your account, then ask the H&H Patente admin to open your licence.",
     popular: "Most chosen",
     whyTitle: "Why learners choose H&H Patente",
     reasons: [
       {
-        title: "Cheaper than one lesson",
-        text: "For less than a coffee you get a whole month of preparation with the real exam questions.",
+        title: "The official questions",
+        text: "You practise with the questions from the Ministry's official lists, the same as in the real exam.",
       },
       {
         title: "In your language",
@@ -245,19 +246,15 @@ const en: WebMessages = {
         text: "Timed mock exams and your list of mistakes show you exactly what to review before the exam.",
       },
     ],
-    faqTitle: "Questions about paying",
+    faqTitle: "Questions about access",
     faq: [
       {
-        q: "Is it a subscription?",
-        a: "No. You pay once and get 30 days of access. Nothing renews by itself.",
+        q: "How do I get access?",
+        a: "Create an account with your email in the app or on the web. Then ask the H&H Patente admin to open your licence and give them the email of your account.",
       },
       {
         q: "What if I need more time?",
-        a: "Buy again whenever you want: 30 more days are added to the days you have left.",
-      },
-      {
-        q: "How do I pay?",
-        a: "By card through Stripe's secure checkout, on the web or in the app. You get a receipt by email.",
+        a: "Ask the admin: the new days are added to the days you have left.",
       },
       {
         q: "Does it work on my phone and computer?",
@@ -265,7 +262,8 @@ const en: WebMessages = {
       },
     ],
     cta: "Start studying",
-    ctaTitle: "Start today for less than a coffee",
+    ctaTitle: "Start today",
+    ctaText: "Create your account and ask the admin for access.",
   },
 };
 
@@ -276,7 +274,7 @@ const it: WebMessages = {
   nav: {
     home: "Home",
     italianA2: "Italiano A2",
-    prices: "Prezzi",
+    access: "Accesso",
     books: "Libri",
     app: "App",
     contact: "Contatti",
@@ -414,16 +412,16 @@ const it: WebMessages = {
   },
   notFound: "Pagina non trovata.",
   comingSoon: "Prossimamente",
-  prices: {
-    title: "Prezzi semplici, senza abbonamento",
+  access: {
+    title: "Come ottenere l'accesso",
     subtitle:
-      "Scegli la tua patente e sblocca tutto per 30 giorni. Paghi una volta con la carta; niente si rinnova da solo.",
+      "Crea il tuo account, poi chiedi all'amministratore di H&H Patente di attivare la tua patente.",
     popular: "La più scelta",
     whyTitle: "Perché scegliere H&H Patente",
     reasons: [
       {
-        title: "Costa meno di una lezione",
-        text: "Con meno di un caffè hai un mese intero di preparazione con i veri quiz d'esame.",
+        title: "Le domande ufficiali",
+        text: "Ti eserciti con le domande delle liste ufficiali del Ministero, le stesse dell'esame vero.",
       },
       {
         title: "Nella tua lingua",
@@ -434,19 +432,15 @@ const it: WebMessages = {
         text: "Simulazioni a tempo e la lista dei tuoi errori ti mostrano cosa ripassare prima dell'esame.",
       },
     ],
-    faqTitle: "Domande sul pagamento",
+    faqTitle: "Domande sull'accesso",
     faq: [
       {
-        q: "È un abbonamento?",
-        a: "No. Paghi una volta e hai 30 giorni di accesso. Niente si rinnova da solo.",
+        q: "Come ottengo l'accesso?",
+        a: "Crea un account con la tua email nell'app o sul web. Poi chiedi all'amministratore di H&H Patente di attivare la tua patente e comunica l'email del tuo account.",
       },
       {
         q: "E se mi serve più tempo?",
-        a: "Riacquista quando vuoi: altri 30 giorni si aggiungono a quelli che ti restano.",
-      },
-      {
-        q: "Come pago?",
-        a: "Con la carta, nel checkout sicuro di Stripe, sul web o nell'app. Ricevi la ricevuta via email.",
+        a: "Chiedi all'amministratore: i nuovi giorni si aggiungono a quelli che ti restano.",
       },
       {
         q: "Funziona su telefono e computer?",
@@ -454,7 +448,8 @@ const it: WebMessages = {
       },
     ],
     cta: "Inizia a studiare",
-    ctaTitle: "Inizia oggi con meno di un caffè",
+    ctaTitle: "Inizia oggi",
+    ctaText: "Crea il tuo account e chiedi l'accesso all'amministratore.",
   },
 };
 
@@ -465,7 +460,7 @@ const pa: WebMessages = {
   nav: {
     home: "Home",
     italianA2: "Italian A2",
-    prices: "Keemtan",
+    access: "Access",
     books: "Kitaban",
     app: "App",
     contact: "Contact",
@@ -602,16 +597,15 @@ const pa: WebMessages = {
   },
   notFound: "Page nahi labheya.",
   comingSoon: "Jaldi aa reha aa",
-  prices: {
-    title: "Saadiyan keemtan, koi subscription nahi",
-    subtitle:
-      "Apna licence chuno te 30 dinan layi sab kujh kholo. Ikk vaari card naal payment; kujh vi aape renew nahi hunda.",
+  access: {
+    title: "Access kiwen milda aa",
+    subtitle: "Apna account banao, pher H&H Patente de admin nu kaho ke tuhada licence khol deve.",
     popular: "Sab ton vadh chuneya",
     whyTitle: "Lok H&H Patente kyon chunde ne",
     reasons: [
       {
-        title: "Ikk class ton vi sasta",
-        text: "Ikk chaa ton ghatt paise vich asli imtihan de sawalan naal pura mahina tiyari.",
+        title: "Official sawal",
+        text: "Tusi Ministry diyan official listan de sawalan naal practice karde o, jehre asli imtihan vich aunde ne.",
       },
       {
         title: "Tuhadi boli vich",
@@ -622,19 +616,15 @@ const pa: WebMessages = {
         text: "Time wale mock imtihan te ghaltiyan di list dassdi aa ke imtihan ton pehlan ki dohrauna aa.",
       },
     ],
-    faqTitle: "Payment bare sawal",
+    faqTitle: "Access bare sawal",
     faq: [
       {
-        q: "Ki eh subscription aa?",
-        a: "Nahi. Ikk vaari payment te 30 din di access. Kujh vi aape renew nahi hunda.",
+        q: "Access kiwen milugi?",
+        a: "App vich ya web te apni email naal account banao. Pher H&H Patente de admin nu kaho ke tuhada licence khol deve, te ohnu apne account di email dasso.",
       },
       {
         q: "Je hor time chahida hove?",
-        a: "Jadon marzi pher khareedo: 30 hor din tuhade bache dinan naal jud jaange.",
-      },
-      {
-        q: "Payment kiwen karni aa?",
-        a: "Card naal, Stripe de mehfooz checkout vich, web te ya app vich. Receipt email te aa jaandi aa.",
+        a: "Admin nu kaho: naye din tuhade bache dinan naal jud jaange.",
       },
       {
         q: "Ki phone te computer dohan te chalda aa?",
@@ -642,7 +632,8 @@ const pa: WebMessages = {
       },
     ],
     cta: "Parhai shuru karo",
-    ctaTitle: "Ajj hi shuru karo, ikk chaa ton vi sasta",
+    ctaTitle: "Ajj hi shuru karo",
+    ctaText: "Apna account banao te access layi admin nu kaho.",
   },
 };
 
@@ -653,7 +644,7 @@ const ur: WebMessages = {
   nav: {
     home: "ہوم",
     italianA2: "اطالوی A2",
-    prices: "قیمتیں",
+    access: "رسائی",
     books: "کتابیں",
     app: "ایپ",
     contact: "رابطہ",
@@ -785,16 +776,15 @@ const ur: WebMessages = {
   footer: { disclaimer: "سوالات اٹلی کی وزارتِ انفراسٹرکچر و ٹرانسپورٹ کی سرکاری فہرستوں سے۔" },
   notFound: "صفحہ نہیں ملا۔",
   comingSoon: "جلد آ رہا ہے",
-  prices: {
-    title: "آسان قیمتیں، کوئی سبسکرپشن نہیں",
-    subtitle:
-      "اپنا لائسنس منتخب کریں اور 30 دن کے لیے سب کچھ کھولیں۔ ایک بار کارڈ سے ادائیگی؛ کچھ بھی خود سے تجدید نہیں ہوتا۔",
+  access: {
+    title: "رسائی کیسے حاصل کریں",
+    subtitle: "اپنا اکاؤنٹ بنائیں، پھر H&H Patente کے ایڈمن سے اپنا لائسنس کھولنے کو کہیں۔",
     popular: "سب سے زیادہ منتخب",
     whyTitle: "لوگ H&H Patente کیوں منتخب کرتے ہیں",
     reasons: [
       {
-        title: "ایک کلاس سے بھی سستا",
-        text: "ایک چائے سے کم قیمت میں اصل امتحان کے سوالات کے ساتھ پورا مہینہ تیاری۔",
+        title: "سرکاری سوالات",
+        text: "آپ وزارت کی سرکاری فہرستوں کے سوالات سے مشق کرتے ہیں، وہی جو اصل امتحان میں آتے ہیں۔",
       },
       {
         title: "آپ کی زبان میں",
@@ -805,19 +795,15 @@ const ur: WebMessages = {
         text: "وقت والے ماک امتحان اور غلطیوں کی فہرست بتاتی ہے کہ امتحان سے پہلے کیا دہرانا ہے۔",
       },
     ],
-    faqTitle: "ادائیگی کے بارے میں سوالات",
+    faqTitle: "رسائی کے بارے میں سوالات",
     faq: [
       {
-        q: "کیا یہ سبسکرپشن ہے؟",
-        a: "نہیں۔ ایک بار ادائیگی اور 30 دن کی رسائی۔ کچھ بھی خود سے تجدید نہیں ہوتا۔",
+        q: "رسائی کیسے ملے گی؟",
+        a: "ایپ میں یا ویب پر اپنی ای میل سے اکاؤنٹ بنائیں۔ پھر H&H Patente کے ایڈمن سے اپنا لائسنس کھولنے کو کہیں اور انہیں اپنے اکاؤنٹ کی ای میل بتائیں۔",
       },
       {
         q: "اگر مزید وقت چاہیے ہو؟",
-        a: "جب چاہیں دوبارہ خریدیں: آپ کے باقی دنوں میں 30 دن مزید شامل ہو جائیں گے۔",
-      },
-      {
-        q: "ادائیگی کیسے کروں؟",
-        a: "کارڈ سے، Stripe کے محفوظ چیک آؤٹ میں، ویب پر یا ایپ میں۔ رسید ای میل پر آتی ہے۔",
+        a: "ایڈمن سے کہیں: نئے دن آپ کے باقی دنوں میں شامل ہو جائیں گے۔",
       },
       {
         q: "کیا یہ فون اور کمپیوٹر دونوں پر چلتا ہے؟",
@@ -825,7 +811,8 @@ const ur: WebMessages = {
       },
     ],
     cta: "پڑھائی شروع کریں",
-    ctaTitle: "آج ہی شروع کریں، ایک چائے سے بھی کم میں",
+    ctaTitle: "آج ہی شروع کریں",
+    ctaText: "اپنا اکاؤنٹ بنائیں اور رسائی کے لیے ایڈمن سے کہیں۔",
   },
 };
 
@@ -836,7 +823,7 @@ const hi: WebMessages = {
   nav: {
     home: "होम",
     italianA2: "इतालवी A2",
-    prices: "कीमतें",
+    access: "एक्सेस",
     books: "किताबें",
     app: "ऐप",
     contact: "संपर्क",
@@ -965,16 +952,15 @@ const hi: WebMessages = {
   footer: { disclaimer: "प्रश्न इटली के अवसंरचना और परिवहन मंत्रालय की आधिकारिक सूचियों से।" },
   notFound: "पृष्ठ नहीं मिला।",
   comingSoon: "जल्द आ रहा है",
-  prices: {
-    title: "आसान कीमतें, कोई सब्सक्रिप्शन नहीं",
-    subtitle:
-      "अपना लाइसेंस चुनें और 30 दिनों के लिए सब कुछ अनलॉक करें। एक बार कार्ड से भुगतान; कुछ भी अपने आप रिन्यू नहीं होता।",
+  access: {
+    title: "एक्सेस कैसे पाएँ",
+    subtitle: "अपना अकाउंट बनाएँ, फिर H&H Patente के एडमिन से अपना लाइसेंस खोलने को कहें।",
     popular: "सबसे ज़्यादा चुना गया",
     whyTitle: "लोग H&H Patente क्यों चुनते हैं",
     reasons: [
       {
-        title: "एक क्लास से भी सस्ता",
-        text: "एक चाय से कम कीमत में असली परीक्षा के प्रश्नों के साथ पूरा महीना तैयारी।",
+        title: "आधिकारिक प्रश्न",
+        text: "आप मंत्रालय की आधिकारिक सूचियों के प्रश्नों से अभ्यास करते हैं, वही जो असली परीक्षा में आते हैं।",
       },
       {
         title: "आपकी भाषा में",
@@ -985,16 +971,15 @@ const hi: WebMessages = {
         text: "समय वाले मॉक टेस्ट और गलतियों की सूची बताती है कि परीक्षा से पहले क्या दोहराना है।",
       },
     ],
-    faqTitle: "भुगतान के बारे में प्रश्न",
+    faqTitle: "एक्सेस के बारे में प्रश्न",
     faq: [
       {
-        q: "क्या यह सब्सक्रिप्शन है?",
-        a: "नहीं। एक बार भुगतान और 30 दिन की पहुँच। कुछ भी अपने आप रिन्यू नहीं होता।",
+        q: "एक्सेस कैसे मिलेगा?",
+        a: "ऐप में या वेब पर अपने ईमेल से अकाउंट बनाएँ। फिर H&H Patente के एडमिन से अपना लाइसेंस खोलने को कहें और उन्हें अपने अकाउंट का ईमेल बताएँ।",
       },
-      { q: "अगर और समय चाहिए?", a: "जब चाहें दोबारा खरीदें: आपके बचे दिनों में 30 दिन और जुड़ जाएंगे।" },
       {
-        q: "भुगतान कैसे करूँ?",
-        a: "कार्ड से, Stripe के सुरक्षित चेकआउट में, वेब पर या ऐप में। रसीद ईमेल पर आती है।",
+        q: "अगर और समय चाहिए?",
+        a: "एडमिन से कहें: नए दिन आपके बचे दिनों में जुड़ जाएंगे।",
       },
       {
         q: "क्या यह फ़ोन और कंप्यूटर दोनों पर चलता है?",
@@ -1002,7 +987,8 @@ const hi: WebMessages = {
       },
     ],
     cta: "पढ़ाई शुरू करें",
-    ctaTitle: "आज ही शुरू करें, एक चाय से भी कम में",
+    ctaTitle: "आज ही शुरू करें",
+    ctaText: "अपना अकाउंट बनाएँ और एक्सेस के लिए एडमिन से कहें।",
   },
 };
 
@@ -1013,7 +999,7 @@ const ps: WebMessages = {
   nav: {
     home: "کور",
     italianA2: "ایټالوي A2",
-    prices: "بیې",
+    access: "لاسرسی",
     books: "کتابونه",
     app: "اپ",
     contact: "اړیکه",
@@ -1142,16 +1128,15 @@ const ps: WebMessages = {
   footer: { disclaimer: "پوښتنې د ایټالیا د زیربنا او ټرانسپورټ وزارت له رسمي لېستونو څخه." },
   notFound: "پاڼه ونه موندل شوه.",
   comingSoon: "ژر راځي",
-  prices: {
-    title: "ساده بیې، هېڅ ګډون نشته",
-    subtitle:
-      "خپل جواز وټاکئ او ۳۰ ورځې هر څه خلاص کړئ. یو ځل په کارت تادیه؛ هېڅ شی پخپله نه تجدیدېږي.",
+  access: {
+    title: "لاسرسی څنګه ترلاسه کړئ",
+    subtitle: "خپل حساب جوړ کړئ، بیا د H&H Patente اډمین ته ووایاست چې ستاسو جواز خلاص کړي.",
     popular: "تر ټولو ډېر ټاکل شوی",
     whyTitle: "خلک ولې H&H Patente غوره کوي",
     reasons: [
       {
-        title: "له یوه درس هم ارزانه",
-        text: "د یوې چای څخه په لږه بیه د اصلي ازموینې له پوښتنو سره بشپړه میاشت چمتووالی.",
+        title: "رسمي پوښتنې",
+        text: "تاسو د وزارت د رسمي لېستونو له پوښتنو سره تمرین کوئ، هماغه چې په اصلي ازموینه کې راځي.",
       },
       {
         title: "ستاسو په ژبه",
@@ -1162,16 +1147,15 @@ const ps: WebMessages = {
         text: "وخت لرونکې ازمېښتي ازموینې او د تېروتنو لېست درښيي چې له ازموینې مخکې څه بیا وګورئ.",
       },
     ],
-    faqTitle: "د تادیې په اړه پوښتنې",
+    faqTitle: "د لاسرسي په اړه پوښتنې",
     faq: [
-      { q: "ایا دا ګډون دی؟", a: "نه. یو ځل تادیه او ۳۰ ورځې لاسرسی. هېڅ شی پخپله نه تجدیدېږي." },
       {
-        q: "که نور وخت ته اړتیا وي؟",
-        a: "هر وخت یې بیا واخلئ: ستاسو پاتې ورځو ته ۳۰ نورې ورځې زیاتېږي.",
+        q: "لاسرسی څنګه ترلاسه کړم؟",
+        a: "په اپ یا ویب کې په خپل برېښنالیک حساب جوړ کړئ. بیا د H&H Patente اډمین ته ووایاست چې ستاسو جواز خلاص کړي او د خپل حساب برېښنالیک ورته ووایاست.",
       },
       {
-        q: "څنګه تادیه وکړم؟",
-        a: "په کارت، د Stripe په خوندي چیک‌آوټ کې، په ویب یا اپ کې. رسید په بریښنالیک درځي.",
+        q: "که نور وخت ته اړتیا وي؟",
+        a: "اډمین ته ووایاست: نوې ورځې ستاسو پاتې ورځو ته زیاتېږي.",
       },
       {
         q: "ایا په تلیفون او کمپیوټر دواړو کار کوي؟",
@@ -1179,7 +1163,8 @@ const ps: WebMessages = {
       },
     ],
     cta: "زده کړه پیل کړئ",
-    ctaTitle: "نن پیل وکړئ، له یوې چای هم ارزانه",
+    ctaTitle: "نن پیل وکړئ",
+    ctaText: "خپل حساب جوړ کړئ او د لاسرسي لپاره اډمین ته ووایاست.",
   },
 };
 

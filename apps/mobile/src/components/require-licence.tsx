@@ -13,8 +13,8 @@ import { usePrefs } from "@/lib/prefs";
 import { colors, radius, shadow } from "@/lib/theme";
 
 /**
- * Paid content: shows `children` once the current licence is unlocked. Signed-out learners are
- * asked to sign in first (purchases belong to the account, so they work on the web too).
+ * Paid content: shows `children` once the current licence is open. Signed-out learners are asked
+ * to sign in first (access belongs to the account, so it works on the web too).
  */
 export function RequireLicence({ children }: { children: ReactNode }) {
   const { t } = useI18n();
@@ -41,12 +41,13 @@ export function RequireLicence({ children }: { children: ReactNode }) {
   if (hasAccess === undefined) {
     return <StateView error={access.error} onRetry={() => access.refetch()} />;
   }
-  return hasAccess ? children : <Paywall />;
+  if (hasAccess) return children;
+  return paymentsEnabled ? <Paywall /> : <AskAdmin />;
 }
 
 /**
  * For screens that draw their own `Screen` and header: renders `children` (the whole screen)
- * once unlocked, otherwise a screen with the section's header and the sign-in or paywall card.
+ * once unlocked, otherwise a screen with the section's header and the sign-in or access card.
  */
 export function LicenceScreen({
   title,
@@ -67,6 +68,44 @@ export function LicenceScreen({
   );
 }
 
+/**
+ * How to get access while there are no online payments: ask the admin, who needs the email of
+ * the learner's account. "Check again" shows access the admin has just given.
+ */
+function AskAdmin() {
+  const { t, format } = useI18n();
+  const { licence } = usePrefs();
+  const { user } = useAuth();
+  const { access } = useHasAccess();
+  const name = t.licences[licence];
+
+  return (
+    <ScrollView contentContainerStyle={styles.center}>
+      <View style={styles.card}>
+        <LockBadge />
+        <Text style={styles.title}>{format(t.notOpenYet, { licence: name })}</Text>
+        <Text style={styles.text}>{format(t.accessText, { licence: name })}</Text>
+        <View style={styles.ask}>
+          <Text style={styles.askTitle}>{t.askAdmin}</Text>
+          <Text style={styles.text}>{t.askAdminText}</Text>
+          <Text selectable style={styles.email}>
+            {user?.email}
+          </Text>
+        </View>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityState={{ disabled: access.isFetching, busy: access.isFetching }}
+          disabled={access.isFetching}
+          onPress={() => access.refetch()}
+          style={[styles.primary, access.isFetching && styles.disabled]}
+        >
+          <Text style={styles.primaryText}>{t.checkAgain}</Text>
+        </Pressable>
+      </View>
+    </ScrollView>
+  );
+}
+
 function Paywall() {
   const { t, format } = useI18n();
   const { licence } = usePrefs();
@@ -82,25 +121,21 @@ function Paywall() {
         <LockBadge />
         <Text style={styles.title}>{format(t.lockedTitle, { licence: name })}</Text>
         <Text style={styles.text}>{format(t.lockedText, { licence: name })}</Text>
-        {paymentsEnabled ? (
-          <Pressable
-            accessibilityRole="button"
-            accessibilityState={{ disabled: busy || !pkg.data }}
-            disabled={busy || !pkg.data}
-            onPress={() => pkg.data && buy(pkg.data)}
-            style={[styles.buy, (busy || !pkg.data) && styles.disabled]}
-          >
-            {busy ? (
-              <ActivityIndicator color={colors.white} />
-            ) : (
-              <Text style={styles.primaryText}>
-                {price ? format(t.unlockFor, { price }) : t.unlock}
-              </Text>
-            )}
-          </Pressable>
-        ) : (
-          <Text style={styles.soon}>{t.paymentsSoon}</Text>
-        )}
+        <Pressable
+          accessibilityRole="button"
+          accessibilityState={{ disabled: busy || !pkg.data }}
+          disabled={busy || !pkg.data}
+          onPress={() => pkg.data && buy(pkg.data)}
+          style={[styles.buy, (busy || !pkg.data) && styles.disabled]}
+        >
+          {busy ? (
+            <ActivityIndicator color={colors.white} />
+          ) : (
+            <Text style={styles.primaryText}>
+              {price ? format(t.unlockFor, { price }) : t.unlock}
+            </Text>
+          )}
+        </Pressable>
         {state === "confirming" ? <Text style={styles.ok}>{t.confirmingPurchase}</Text> : null}
         {state === "failed" || pkg.isError ? (
           <Text style={styles.error}>{t.purchaseFailed}</Text>
@@ -158,14 +193,20 @@ const styles = StyleSheet.create({
   },
   disabled: { opacity: 0.5 },
   primaryText: { color: colors.white, fontSize: 17, fontWeight: "700" },
-  soon: {
+  ask: {
     alignSelf: "stretch",
-    textAlign: "center",
     backgroundColor: colors.cardMuted,
     borderRadius: radius.button,
-    paddingVertical: 14,
-    color: colors.textMuted,
-    fontWeight: "600",
+    padding: 16,
+    gap: 8,
+  },
+  askTitle: { fontSize: 17, fontWeight: "700", color: colors.navy, textAlign: "center" },
+  email: {
+    fontSize: 16,
+    fontWeight: "700",
+    color: colors.navy,
+    textAlign: "center",
+    writingDirection: "ltr",
   },
   ok: { color: colors.success, fontWeight: "600", textAlign: "center" },
   error: { color: colors.danger, textAlign: "center" },

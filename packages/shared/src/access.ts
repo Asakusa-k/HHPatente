@@ -10,7 +10,14 @@ import { LICENCE_CATEGORIES, type LicenceCategory, licenceCategorySchema } from 
 export const ACCESS_DAYS = 30;
 
 /**
- * Price of one licence pass in euros, for pages that can't ask RevenueCat (the static website).
+ * Whether learners can buy access themselves (RevenueCat: Stripe, App Store, Google Play). Off:
+ * an admin gives access by hand on the dashboard's Users page, so the dashboard and the app hide
+ * prices and buy buttons and tell learners to ask the admin. See docs/payments.md.
+ */
+export const ONLINE_PAYMENTS: boolean = false;
+
+/**
+ * List price of one licence pass in euros, shown until RevenueCat answers with the real one.
  * The real price is set in RevenueCat and the stores; keep this in step with it.
  */
 export const ACCESS_PRICE_EUR = 0.99;

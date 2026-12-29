@@ -4,11 +4,12 @@ import { Link } from "react-router";
 import { BuyButton, PassIncludes } from "~/components/licence-pass";
 import { StateView } from "~/components/state-view";
 import { useHasAccess } from "~/lib/api";
+import { paymentsEnabled } from "~/lib/billing";
 import { useI18n } from "~/lib/i18n";
 import { LICENCE_ICON } from "~/lib/licence-icons";
 import { usePrefs } from "~/lib/prefs";
 
-/** Shows `children` when the learner has unlocked the current licence; otherwise the paywall. */
+/** Shows `children` when the current licence is open for the learner; otherwise how to open it. */
 export function RequireLicence({ children }: { children: ReactNode }) {
   const { hasAccess, access } = useHasAccess();
   if (hasAccess === undefined) {
@@ -29,20 +30,26 @@ function Paywall() {
         <span className="flex size-14 items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/20">
           <Lock className="size-7" aria-hidden="true" />
         </span>
-        <h2 className="mt-5 text-2xl font-extrabold">{format(t.lockedTitle, { licence: name })}</h2>
-        <p className="mt-3 text-white/80">{format(t.lockedText, { licence: name })}</p>
+        <h2 className="mt-5 text-2xl font-extrabold">
+          {format(paymentsEnabled ? t.lockedTitle : t.notOpenYet, { licence: name })}
+        </h2>
+        <p className="mt-3 text-white/80">
+          {format(paymentsEnabled ? t.lockedText : t.accessText, { licence: name })}
+        </p>
         <Icon className="mt-8 size-24 self-end opacity-10" aria-hidden="true" />
         <BuyButton licence={licence} className="mt-auto" />
-        <Link
-          to="/prices"
-          className="mt-3 text-center text-sm font-semibold text-white/70 hover:text-white"
-        >
-          {t.prices}
-        </Link>
+        {paymentsEnabled ? (
+          <Link
+            to="/prices"
+            className="mt-3 text-center text-sm font-semibold text-white/70 hover:text-white"
+          >
+            {t.prices}
+          </Link>
+        ) : null}
       </div>
       <div className="p-8">
         <PassIncludes />
-        <p className="mt-2 text-sm text-slate-500">{t.extendNote}</p>
+        {paymentsEnabled ? <p className="mt-2 text-sm text-slate-500">{t.extendNote}</p> : null}
       </div>
     </div>
   );

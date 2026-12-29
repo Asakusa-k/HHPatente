@@ -9,12 +9,8 @@ SERVER=root@169.58.127.143
 OUT=apps/dashboard/build/client
 
 rm -rf apps/dashboard/build
-# RevenueCat Web Billing *public* key (safe in the browser). This is the sandbox key: purchases
-# use Stripe test cards. Swap in the production key once the Stripe account is live.
-RC_WEB_KEY=rcb_sb_AIzwWocDYZunGkxOdTYnObkUh
-
-VITE_API_URL=https://api.hhpatente.com VITE_REVENUECAT_WEB_API_KEY=$RC_WEB_KEY \
-  pnpm --filter @hhpatente/dashboard build
+# No RevenueCat key: online payments are hidden, the admin gives access (docs/payments.md).
+VITE_API_URL=https://api.hhpatente.com pnpm --filter @hhpatente/dashboard build
 
 # Compressed copies for Caddy's `precompressed` (nothing is compressed on the fly).
 find "$OUT/static" -type f \( -name '*.js' -o -name '*.css' \) | while read -r f; do

@@ -1,5 +1,5 @@
-import { EXAM_RULES, formatAccessPrice, OFFERED_LICENCES } from "@hhpatente/shared";
-import { ArrowRight, Check, Globe, ShieldCheck, Sparkles, Timer } from "lucide-react";
+import { EXAM_RULES, OFFERED_LICENCES } from "@hhpatente/shared";
+import { ArrowRight, BadgeCheck, Check, Globe, Timer } from "lucide-react";
 import { LICENCE_ICON } from "~/lib/licence-icons";
 import { pageMeta } from "~/lib/meta";
 import { localeFromParam, SITE } from "~/lib/site";
@@ -9,7 +9,7 @@ import type { Route } from "./+types/prices";
 
 export function meta({ params, location }: Route.MetaArgs) {
   const locale = localeFromParam(params.lang) ?? "en";
-  const page = WEB_MESSAGES[locale].prices;
+  const page = WEB_MESSAGES[locale].access;
   return pageMeta({
     title: `${page.title} — H&H Patente`,
     description: page.subtitle,
@@ -18,13 +18,15 @@ export function meta({ params, location }: Route.MetaArgs) {
   });
 }
 
-const REASON_ICONS = [Sparkles, Globe, Timer];
+const REASON_ICONS = [BadgeCheck, Globe, Timer];
 
-/** Prices: one pass per licence, what it includes, why it's worth it, and payment questions. */
+/**
+ * How to get access: the licences, what access includes, why H&H Patente, and questions. An admin
+ * opens access by hand (ONLINE_PAYMENTS is off in @hhpatente/shared), so no prices or payment here.
+ */
 export default function Prices() {
-  const { w, t, locale, format } = useSite();
-  const p = w.prices;
-  const price = formatAccessPrice(locale);
+  const { w, t, format } = useSite();
+  const p = w.access;
 
   return (
     <>
@@ -32,16 +34,10 @@ export default function Prices() {
         <div className="mx-auto max-w-6xl px-4 py-16 text-center">
           <h1 className="text-4xl font-extrabold sm:text-5xl">{p.title}</h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-white/80">{p.subtitle}</p>
-          <div className="mt-6 flex flex-wrap justify-center gap-3 text-sm font-semibold">
-            <span className="flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 ring-1 ring-white/20">
-              <ShieldCheck className="size-4" aria-hidden="true" />
-              {t.securePayment}
-            </span>
-          </div>
         </div>
       </section>
 
-      {/* One card per licence pass */}
+      {/* One card per licence */}
       <section className="mx-auto -mt-8 max-w-6xl px-4">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {OFFERED_LICENCES.map((c) => {
@@ -65,12 +61,6 @@ export default function Prices() {
                 <p className="mt-1 flex-1 text-sm text-slate-500">
                   {w.licence.descriptions[c].drive}
                 </p>
-                <p className="mt-5">
-                  <span className="text-4xl font-extrabold text-navy" dir="ltr">
-                    {price}
-                  </span>
-                  <span className="ms-1 text-slate-500">{t.for30Days}</span>
-                </p>
                 <p className="mt-2 text-sm text-slate-500">
                   {format(t.examIntro, {
                     questions: rules.questionCount,
@@ -91,13 +81,12 @@ export default function Prices() {
         </div>
       </section>
 
-      {/* What every pass includes */}
+      {/* What access includes */}
       <section className="mx-auto max-w-6xl px-4 py-16">
         <div className="grid gap-8 rounded-3xl bg-white p-8 shadow-sm lg:grid-cols-[1fr_1.4fr] lg:p-10">
           <div>
             <h2 className="text-3xl font-extrabold text-navy">{t.included}</h2>
-            <p className="mt-3 text-slate-600">{t.pricesSubtitle}</p>
-            <p className="mt-4 text-sm text-slate-500">{t.extendNote}</p>
+            <p className="mt-3 text-slate-600">{w.appPage.sameAccount}</p>
           </div>
           <ul className="grid gap-3 sm:grid-cols-2">
             {t.passIncludes.map((item) => (
@@ -118,7 +107,7 @@ export default function Prices() {
           <h2 className="text-center text-3xl font-extrabold text-navy">{p.whyTitle}</h2>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {p.reasons.map((r, i) => {
-              const Icon = REASON_ICONS[i] ?? Sparkles;
+              const Icon = REASON_ICONS[i] ?? BadgeCheck;
               return (
                 <div key={r.title} className="rounded-3xl bg-slate-50 p-6">
                   <span className="flex size-12 items-center justify-center rounded-2xl bg-brand-green/10 text-brand-green">
@@ -133,7 +122,7 @@ export default function Prices() {
         </div>
       </section>
 
-      {/* Payment questions */}
+      {/* Questions about access */}
       <section className="mx-auto max-w-3xl px-4 py-16">
         <h2 className="mb-6 text-center text-3xl font-extrabold text-navy">{p.faqTitle}</h2>
         <div className="space-y-3">
@@ -154,9 +143,7 @@ export default function Prices() {
         <div className="flex flex-col items-center gap-6 rounded-3xl bg-gradient-to-br from-brand-green to-emerald-700 p-10 text-center text-white sm:flex-row sm:text-start">
           <div className="flex-1">
             <h2 className="text-2xl font-extrabold sm:text-3xl">{p.ctaTitle}</h2>
-            <p className="mt-2 text-white/80">
-              <span dir="ltr">{price}</span> {t.for30Days} · {t.noSubscription}
-            </p>
+            <p className="mt-2 text-white/80">{p.ctaText}</p>
           </div>
           <a
             href={SITE.dashboardUrl}

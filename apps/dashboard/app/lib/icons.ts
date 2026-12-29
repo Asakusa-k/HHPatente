@@ -1,4 +1,4 @@
-import type { Messages } from "@hhpatente/shared";
+import { type Messages, ONLINE_PAYMENTS } from "@hhpatente/shared";
 import {
   BookOpen,
   ChartLine,
@@ -6,6 +6,7 @@ import {
   CircleX,
   ClipboardCheck,
   House,
+  KeyRound,
   LibraryBig,
   type LucideIcon,
   Settings,
@@ -24,5 +25,5 @@ export const TILE_ICONS: Record<keyof Messages["tiles"] | "home" | "prices", Luc
   videos: CirclePlay,
   progress: ChartLine,
   settings: Settings,
-  prices: Tag,
+  prices: ONLINE_PAYMENTS ? Tag : KeyRound,
 };
